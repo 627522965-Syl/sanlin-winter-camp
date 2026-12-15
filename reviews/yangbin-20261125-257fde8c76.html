@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>杨斌 · 2026-11-25 训练复盘</title>
+<link rel="icon" href="data:,"><style>
+@font-face{font-family:Winter;src:local('Noto Sans SC'),local('NotoSansSC-VF.ttf');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--cy:#16d2c6;--li:#d7ff3f;--or:#ff9e47;--gr:#69e6ae;--danger:#ff7a6b;
+ --text:#f3f7fa;--muted:#9eb7c7;--surface:rgba(11,29,44,.78);--surface-solid:#0c1f30;--border:rgba(58,92,117,.45);--accent:var(--cy)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--text);font:400 14px/1.65 Winter,'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;
+ background:linear-gradient(#bcefff05 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,#bcefff05 1px,transparent 1px) 0 0/64px 64px,
+ radial-gradient(ellipse at 88% 4%,rgba(22,210,198,.16),transparent 44%),radial-gradient(ellipse at 14% 52%,rgba(215,255,63,.05),transparent 45%),radial-gradient(ellipse at 92% 96%,rgba(255,158,71,.07),transparent 42%),linear-gradient(155deg,#050b13 0%,#091827 52%,#06111e 100%)}
+h1,h2,h3,h4,p,ul{margin:0}h1,h2,h3,h4{line-height:1.3;font-weight:900}p{margin-top:6px;color:#c1d3df}
+a{color:var(--cy);text-decoration:none;font-weight:700}a:hover{color:var(--li)}:focus-visible{outline:2px solid var(--li);outline-offset:2px}
+small,.meta,.section-head>span{color:var(--muted);font-size:12px;font-weight:500}
+header,article,.kpi,.metric,.table-wrap,.day,.detail section,.detail .block{border-radius:16px;background:var(--surface);border:1px solid var(--border);box-shadow:inset 0 1px #ffffff0c,0 8px 24px #0002}
+header{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(110deg,#0d2437ee 35%,#0c383fee)}
+header:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-radial-gradient(circle at 76% 55%,transparent 0 35px,#41f6eb29 36px,transparent 37px),conic-gradient(from 215deg at 76% 55%,transparent 45%,#16d2c61a 54%,transparent 54%);mask-image:linear-gradient(90deg,transparent 32%,black)}
+header h1,.coach-head h2{background:linear-gradient(100deg,var(--li),#f7ffdd 65%,white);background-clip:text;color:transparent;width:fit-content}
+.section-head,.hero{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.section-head{margin-bottom:16px}
+.kpis,.metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:18px}
+.kpi,.metric,.day{position:relative;padding:18px;overflow:hidden;background:linear-gradient(145deg,#112c40cc,#091b2def)}
+.kpi:before,.metric:before,.day:before{content:'';position:absolute;top:0;left:16px;width:40%;height:3px;border-radius:4px;background:var(--accent);box-shadow:0 0 14px var(--accent)}
+:is(.kpi,.metric):nth-child(5n+2){--accent:var(--li)}:is(.kpi,.metric):nth-child(5n+3){--accent:var(--or)}:is(.kpi,.metric):nth-child(5n+4){--accent:var(--gr)}
+.kpi strong,.metric strong{display:block;color:var(--accent);font-size:32px;font-weight:900;line-height:1.35;margin:4px 0}
+.badge,.group-chip,.auto,.review-link,.back,.quality-flag{display:inline-flex;align-items:center;justify-content:center;line-height:1.5;padding:4px 10px;border-radius:99px;font-weight:700;font-size:12px;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 34%,transparent);background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.badge.good,.quality-ok{--accent:var(--gr);color:var(--gr)}.badge.warn,.quality-flag{--accent:var(--or)}.badge.low{--accent:var(--danger)}.badge.muted,.badge.missing{--accent:#bdd1e1}.badge.future{--accent:#bdcaff}.group-chip,.auto{--accent:var(--li)}.quality-flag{margin:3px;border-radius:8px}
+.review-link{white-space:nowrap;margin:4px;min-height:32px}.back{font-size:14px;min-height:42px;margin-bottom:16px;padding:0 16px}.review-link:hover,.back:hover{background:var(--cy);color:#061521}
+.table-wrap{overflow:auto;scroll-behavior:smooth;scrollbar-color:#35657b #081a29;margin-top:14px}table{border-spacing:0;width:100%;min-width:720px;text-align:left;font-size:13px}
+th,td{padding:14px 16px;vertical-align:top}th{background:#0d2234;position:sticky;top:0;z-index:1;color:#c2d8e6;white-space:nowrap}td{border-top:1px solid var(--border)}tbody tr:hover{background:#16d2c60c}td small,th small{display:block}
+@media(max-width:760px){.kpis,.metrics{grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.metric,.kpi{padding:12px}.kpi strong,.metric strong{font-size:25px}.kpi:last-child,.member .metric:last-child{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.review-link{min-height:40px}}
+
+.detail{max-width:1160px;margin:auto;padding:26px 28px 80px}.review{max-width:1020px;font-size:15px;line-height:1.85}
+.detail header,.detail section,.detail .block{padding:26px}.detail section,.detail .block{margin-top:18px}
+.detail h1{font-size:clamp(28px,3vw,42px);margin:10px 0}.detail h2{font-size:22px}.detail .meta{margin-top:8px}.hero{align-items:flex-start}
+.review .metrics{grid-template-columns:repeat(3,1fr)}.review .metric strong{font-size:23px}.review ul{padding-left:1.35em;color:#d5e5ed;margin-top:10px}li+li{margin-top:7px}li::marker,.coach-head span,time{color:var(--cy)}
+.review .coach{background:linear-gradient(130deg,#0a343bde,#0a1f30ed);border-left:4px solid var(--cy)}.coach-head h2{margin-top:8px;font-size:clamp(21px,2.2vw,29px);line-height:1.5}
+.coach-block{margin-top:20px;padding-top:18px;border-top:1px solid var(--border)}.coach-block h3{font-size:17px}
+.coach-block.next,.coach-block.limit,.insight{border-radius:12px;padding:16px;margin-top:16px}.coach-block.next{background:#16d2c616;border:1px solid #16d2c66b}.next h3{color:var(--cy)}
+.detail .alert,.coach-block.limit{background:#ff9e4710;border:1px solid #ff9e475c}.alert h2,.alert b,.limit h3{color:var(--or)}
+.chart-grid{display:grid;grid-template-columns:repeat(2,1fr);column-gap:14px}.chart-grid .chart:last-child:nth-child(odd){grid-column:1/-1}.chart-grid .chart:last-child:nth-child(odd) svg{max-height:320px}
+.chart{margin-top:14px;padding:16px;border-radius:12px;border:1px solid var(--border);background:linear-gradient(160deg,#071622,#0b2435)}.chart h4{font-size:16px}.chart small{margin-left:6px}.chart svg{display:block;width:100%;max-height:260px;margin:10px auto 0}.chart polyline,.chart rect{filter:drop-shadow(0 2px 4px #16d2c63d)}.chart circle:hover{stroke:white;cursor:crosshair}
+.timeline{list-style:none;margin:20px 0 0 6px;padding-left:20px;border-left:1px solid #16d2c671}.timeline li{position:relative;padding-bottom:14px}.timeline li:before{content:'';position:absolute;left:-25px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--cy);box-shadow:0 0 12px var(--cy)}
+@media(max-width:760px){.detail{padding:14px 12px 48px}.detail header,.detail section,.detail .block{padding:16px}.detail h2{font-size:19px}.chart-grid{grid-template-columns:1fr}.chart{padding:10px}.review .metrics{grid-template-columns:1fr 1fr}.review .metric strong{font-size:19px}.review{font-size:14px}.chart svg{max-height:none}.chart text{font-size:16px}.chart.weekly text{font-size:20px}}
+</style></head><body><main class="detail review">
+<a class="back" href="../member-yangbin.html">← 返回 杨斌 成长档案</a>
+<header><span class="auto">自动数据复盘 · auto-review</span><h1>2026-11-25 · 跑步复盘</h1><div class="meta">S组 · 截图 · 复盘ID yangbin-20261125-257fde8c76<br>0.50 km · 5:00 · HR 141</div><div class="metrics"><div class="metric"><span>距离</span><strong>0.50 km</strong></div><div class="metric"><span>时长</span><strong>5:00</strong></div><div class="metric"><span>平均配速</span><strong>待补</strong></div><div class="metric"><span>平均/最高心率</span><strong>141 / —</strong></div><div class="metric"><span>设备总平均步频</span><strong>— spm</strong></div><div class="metric"><span>计划</span><strong>未明确关联</strong></div></div></header>
+
+
+<section><h2>自动执行观察</h2><ul><li>未关联明确计划，保留原始时长供复核。</li><li>近期同类对照：2026-11-22 10.01 km · 6:06/km · HR 181/195；2026-11-24 8.00 km · 60:05 · 7:30/km · HR 157/185</li></ul></section>
+<section><h2>做得好</h2><ul><li>数据不足以评价技术优点。</li></ul></section>
+<section class="alert"><h2>限制与注意</h2><ul><li>未找到明确计划ID；同日课表只能作为候选匹配，不能自动判定完成。</li><li>缺整节RPE。</li><li>缺少活动 ID，保留现有来源供核对。</li></ul></section>
+
+<section><h2>已有人工成长记录</h2><ul><li>完成状态来自用户确认，训练量与强度保持待补。</li><li>本条按截图观测记录，设备分区缺项保持缺失。</li><li>本条仅记录完成状态，待上传数据后补充并与同次活动去重。</li><li>本条根据用户提供截图更新，设备显示值与摘要口径保留原样。</li></ul></section>
+<section><h2>自动下一步重点</h2><ul><li>补充整节 RPE、疼痛反馈。</li><li>对照相近配速下的心率、步频和末段控制。</li></ul></section>
+<section><h2>档案与来源</h2><p>结构化档案：Fitness/WinterCamp/Athletes/yangbin/review-log.jsonl</p><p>Markdown：Fitness/WinterCamp/Athletes/YangBin/reviews/yangbin-20261125-257fde8c76.md</p><p>原始来源：截图</p><ul><li>未提供原始截图路径。</li></ul></section>
+</main></body></html>
