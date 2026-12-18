@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T16:55:55.330642+08:00",
+  "generated_at": "2026-12-19T05:01:55.649483+08:00",
   "timezone": "Asia/Shanghai",
   "camp_start": "2026-11-23",
-  "today": "2026-12-15",
+  "today": "2026-12-19",
   "rules": {
     "activity_presence": "有记录",
     "plan_link": "记录明确带有planned_session_id",
@@ -26,7 +26,7 @@
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
-        "最近训练距今23天",
+        "最近训练距今27天",
         "无恢复数据",
         "无RPE",
         "无活动ID"
@@ -66,15 +66,15 @@
       "member_id": "huizi",
       "alias": "晖子",
       "group": "S+",
-      "latest_activity_date": "2026-12-14",
-      "latest_activity": "0.51 km · 16:01 · 31:20/km · HR 96/137",
-      "camp_km": 38.43,
-      "camp_activity_days": 16,
-      "camp_activity_count": 30,
+      "latest_activity_date": "2026-12-16",
+      "latest_activity": "5.01 km · 24:38 · 4:55/km · HR 149/167",
+      "camp_km": 43.44,
+      "camp_activity_days": 17,
+      "camp_activity_count": 31,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 16.03,
+      "recent_7d_km": 5.01,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 3,
+      "plan_linked_activities": 4,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
@@ -106,10 +106,10 @@
         },
         {
           "week_start": "2026-12-14",
-          "km": 0.0,
-          "activity_days": 1,
+          "km": 5.01,
+          "activity_days": 2,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 0
+          "linked_plan_days": 1
         }
       ]
     },
@@ -117,15 +117,15 @@
       "member_id": "yangbin",
       "alias": "杨斌",
       "group": "S",
-      "latest_activity_date": "2026-12-12",
-      "latest_activity": "10.72 km · 75:52 · 7:05/km · HR 166/183",
-      "camp_km": 56.7,
-      "camp_activity_days": 9,
-      "camp_activity_count": 13,
+      "latest_activity_date": "2026-12-16",
+      "latest_activity": "4.91 km · 32:35 · 6:39/km · HR 179/195",
+      "camp_km": 61.61,
+      "camp_activity_days": 10,
+      "camp_activity_count": 14,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 23.17,
+      "recent_7d_km": 4.91,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 6,
+      "plan_linked_activities": 7,
       "recovery_records": 3,
       "latest_recovery_date": "2026-12-10",
       "data_gaps": [
@@ -157,10 +157,10 @@
         },
         {
           "week_start": "2026-12-14",
-          "km": 0.0,
-          "activity_days": 0,
+          "km": 4.91,
+          "activity_days": 1,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 0
+          "linked_plan_days": 1
         }
       ]
     },
@@ -174,12 +174,13 @@
       "camp_activity_days": 10,
       "camp_activity_count": 14,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 5.02,
+      "recent_7d_km": 0.0,
       "recent_7d_unquantified_activity_count": 0,
       "plan_linked_activities": 3,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
+        "最近训练距今10天",
         "无恢复数据",
         "无RPE",
         "无活动ID"
@@ -231,7 +232,7 @@
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
-        "最近训练距今23天",
+        "最近训练距今27天",
         "无恢复数据",
         "无RPE",
         "无活动ID"
@@ -329,7 +330,7 @@
       "camp_activity_days": 4,
       "camp_activity_count": 6,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 17.56,
+      "recent_7d_km": 0.0,
       "recent_7d_unquantified_activity_count": 0,
       "plan_linked_activities": 4,
       "recovery_records": 0,
@@ -381,11 +382,12 @@
       "camp_activity_count": 6,
       "camp_unquantified_activity_count": 1,
       "recent_7d_km": 0.0,
-      "recent_7d_unquantified_activity_count": 1,
+      "recent_7d_unquantified_activity_count": 0,
       "plan_linked_activities": 4,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
+        "最近训练距今10天",
         "无恢复数据",
         "无RPE",
         "无活动ID"
@@ -425,19 +427,18 @@
       "member_id": "atang",
       "alias": "阿汤",
       "group": "A",
-      "latest_activity_date": "2026-12-01",
-      "latest_activity": "0.91 km · 4:59 · 5:29/km · HR 148/165",
-      "camp_km": 1.8,
-      "camp_activity_days": 2,
-      "camp_activity_count": 2,
+      "latest_activity_date": "2026-12-16",
+      "latest_activity": "5.01 km · 38:51 · 7:45/km · HR 163/174",
+      "camp_km": 6.81,
+      "camp_activity_days": 3,
+      "camp_activity_count": 3,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 0.0,
+      "recent_7d_km": 5.01,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 1,
+      "plan_linked_activities": 2,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
-        "最近训练距今14天",
         "无恢复数据",
         "无RPE",
         "无活动ID"
@@ -466,10 +467,10 @@
         },
         {
           "week_start": "2026-12-14",
-          "km": 0.0,
-          "activity_days": 0,
+          "km": 5.01,
+          "activity_days": 1,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 0
+          "linked_plan_days": 1
         }
       ]
     },
@@ -477,15 +478,15 @@
       "member_id": "gaofei",
       "alias": "高飞",
       "group": "S",
-      "latest_activity_date": "2026-12-12",
-      "latest_activity": "10.00 km · 71:18 · 7:08/km · HR 154/181",
-      "camp_km": 37.26,
-      "camp_activity_days": 7,
-      "camp_activity_count": 13,
+      "latest_activity_date": "2026-12-16",
+      "latest_activity": "3.20 km · 29:33 · 9:13/km · HR 136/158",
+      "camp_km": 43.07,
+      "camp_activity_days": 8,
+      "camp_activity_count": 16,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 14.71,
+      "recent_7d_km": 5.81,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 4,
+      "plan_linked_activities": 5,
       "recovery_records": 100,
       "latest_recovery_date": "2026-12-07",
       "data_gaps": [
@@ -516,15 +517,1406 @@
         },
         {
           "week_start": "2026-12-14",
-          "km": 0.0,
-          "activity_days": 0,
+          "km": 5.81,
+          "activity_days": 1,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 0
+          "linked_plan_days": 1
         }
       ]
     }
   ],
   "group_sessions": [
+    {
+      "date": "2026-12-16",
+      "planned_session_id": "wc90-20261216-024",
+      "title": "团练：受控稳态",
+      "details": "S+ 3×8分钟三区至低四区；S 3×6分钟；A 2×8分钟三区；B 3×4分钟轻松稳态或跑走。组间慢跑3分钟。",
+      "participants": [
+        {
+          "member_id": "gaofei",
+          "alias": "高飞",
+          "group": "S",
+          "records": [
+            {
+              "date": "2026-12-16",
+              "start_time_local": "2026-12-16 19:19:00",
+              "start_time_precision": "minute",
+              "type": "running",
+              "name": "上海 晚上跑步（5K 测前热身）",
+              "session_role": "warmup",
+              "planned_session_id": "wc90-20261216-024",
+              "status": "observed_screenshot_activity_user_confirmed",
+              "source": "用户提供的辣堡 App 截图，设备 Garmin Forerunner 955，结合队长说明",
+              "device": "Garmin Forerunner 955",
+              "screenshot_display_name": "Geoff",
+              "activity_id": null,
+              "distance_m": 600,
+              "duration_sec": 315,
+              "duration_display": "05:15",
+              "pace_sec_km": 524,
+              "fastest_km_pace_sec": null,
+              "displayed_fastest_km": "0'00\"",
+              "fastest_pace_sec": 153,
+              "avg_speed_kmh": 6.87,
+              "max_speed_kmh": 23.38,
+              "avg_hr_bpm": 142,
+              "max_hr_bpm": 160,
+              "avg_cadence_spm": 150,
+              "max_cadence_spm": null,
+              "avg_stride_cm": 81,
+              "max_stride_cm": 191,
+              "avg_vertical_oscillation_mm": 72,
+              "vertical_ratio_percent": 9.19,
+              "avg_ground_contact_time_ms": null,
+              "avg_power_w": 243,
+              "max_power_w": 798,
+              "calories_device_estimate": 59,
+              "elevation_gain_m": 2,
+              "elevation_loss_m": 1,
+              "temperature_c": 4,
+              "humidity_percent": 77,
+              "weather": "阴",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "hr_zone_source": "辣堡 App 心率六区截图（Garmin Forerunner 955），配置来源未显示；截图仅展示前 3 区，第 4–6 区未显示故保留 null（最高心率 160 bpm 未触及三区下界 169 bpm）。",
+              "zone2_comparable_to_team": true,
+              "zone2_share_percent": 33.0,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "<146 bpm",
+                  "duration_sec": 211,
+                  "share_percent": 67.0,
+                  "label": "积极恢复"
+                },
+                {
+                  "zone": 2,
+                  "range": "146–168 bpm",
+                  "duration_sec": 104,
+                  "share_percent": 33.0,
+                  "label": "有氧耐力"
+                },
+                {
+                  "zone": 3,
+                  "range": "169–183 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "有氧动力"
+                },
+                {
+                  "zone": 4,
+                  "range": "184–188 bpm",
+                  "duration_sec": null,
+                  "share_percent": null,
+                  "label": "乳酸阈值"
+                },
+                {
+                  "zone": 5,
+                  "range": "189–199 bpm",
+                  "duration_sec": null,
+                  "share_percent": null,
+                  "label": "无氧耐力"
+                },
+                {
+                  "zone": 6,
+                  "range": ">199 bpm",
+                  "duration_sec": null,
+                  "share_percent": null,
+                  "label": "无氧动力"
+                }
+              ],
+              "pace_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": ">5:21/km",
+                  "duration_sec": 258,
+                  "share_percent": 98.1
+                },
+                {
+                  "zone": 2,
+                  "range": "4:44–5:21/km",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 3,
+                  "range": "4:24–4:43/km",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 4,
+                  "range": "4:02–4:23/km",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 5,
+                  "range": "3:44–4:01/km",
+                  "duration_sec": 1,
+                  "share_percent": 0.4
+                },
+                {
+                  "zone": 6,
+                  "range": "<3:44/km",
+                  "duration_sec": 4,
+                  "share_percent": 1.5
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 0.6,
+                  "pace_sec": 524,
+                  "avg_hr_bpm": 142,
+                  "avg_cadence_spm": 150,
+                  "avg_stride_cm": 81,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 1,
+                  "duration_sec": 314
+                }
+              ],
+              "rpe": null,
+              "pain": null,
+              "training_effect": null,
+              "training_load": null,
+              "notes": "本人确认为 5K 测试前热身段。4°C 阴冷环境下仅录得 05:15 / 0.60 km（远少于 W04-v0.2 强制热身 15 分钟要求），且 19:25 随即开测，间隔约 1 分钟；中段 01:19 附近出现短暂急冲（2'33\"/km、步幅 191 cm、峰值功率 798 W）及前期停顿。单圈时长 05:14 与总计时 05:15 差 1 秒；不足 1 km 最快公里显示 0'00\"，按 null 处理。",
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/b85f138cff848ecd3d98.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/c68c2908002d6847e964.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/1fd94e0015f920809445.png"
+              ],
+              "_review_id": "gaofei-20261216-a9e010ec04"
+            },
+            {
+              "date": "2026-12-16",
+              "start_time_local": "2026-12-16 19:25:00",
+              "start_time_precision": "minute",
+              "type": "running",
+              "name": "上海 晚上跑步（5K 测试中止）",
+              "session_role": "group_5k_test_attempt",
+              "planned_session_id": "wc90-20261216-024",
+              "status": "observed_screenshot_activity_user_confirmed",
+              "source": "用户提供的辣堡 App 截图，设备 Garmin Forerunner 955，结合队长说明",
+              "device": "Garmin Forerunner 955",
+              "screenshot_display_name": "Geoff",
+              "activity_id": null,
+              "distance_m": 2010,
+              "duration_sec": 623,
+              "duration_display": "10:23",
+              "pace_sec_km": 310,
+              "fastest_km_pace_sec": 292,
+              "fastest_pace_sec": 214,
+              "avg_speed_kmh": 11.6,
+              "max_speed_kmh": 16.76,
+              "avg_hr_bpm": 177,
+              "max_hr_bpm": 186,
+              "avg_cadence_spm": 174,
+              "max_cadence_spm": 187,
+              "avg_stride_cm": 110,
+              "max_stride_cm": 140,
+              "avg_vertical_oscillation_mm": 85,
+              "vertical_ratio_percent": 7.8,
+              "avg_ground_contact_time_ms": 247,
+              "avg_flight_time_ms": 93,
+              "max_flight_time_ms": 113,
+              "avg_power_w": 387,
+              "max_power_w": 604,
+              "calories_device_estimate": 152,
+              "elevation_gain_m": 19,
+              "elevation_loss_m": 4,
+              "max_elevation_m": 12,
+              "min_elevation_m": -7,
+              "temperature_c": 4,
+              "humidity_percent": 75,
+              "weather": "阴",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "hr_zone_source": "辣堡 App 心率六区截图（Garmin Forerunner 955），配置来源未显示。",
+              "zone2_comparable_to_team": true,
+              "zone2_share_percent": 3.0,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "<146 bpm",
+                  "duration_sec": 30,
+                  "share_percent": 4.8,
+                  "label": "积极恢复"
+                },
+                {
+                  "zone": 2,
+                  "range": "146–168 bpm",
+                  "duration_sec": 19,
+                  "share_percent": 3.0,
+                  "label": "有氧耐力"
+                },
+                {
+                  "zone": 3,
+                  "range": "169–183 bpm",
+                  "duration_sec": 536,
+                  "share_percent": 85.9,
+                  "label": "有氧动力"
+                },
+                {
+                  "zone": 4,
+                  "range": "184–188 bpm",
+                  "duration_sec": 39,
+                  "share_percent": 6.3,
+                  "label": "乳酸阈值"
+                },
+                {
+                  "zone": 5,
+                  "range": "189–199 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "无氧耐力"
+                },
+                {
+                  "zone": 6,
+                  "range": ">199 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "无氧动力"
+                }
+              ],
+              "pace_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": ">5:21/km",
+                  "duration_sec": 179,
+                  "share_percent": 28.7
+                },
+                {
+                  "zone": 2,
+                  "range": "4:44–5:21/km",
+                  "duration_sec": 356,
+                  "share_percent": 57.0
+                },
+                {
+                  "zone": 3,
+                  "range": "4:24–4:43/km",
+                  "duration_sec": 15,
+                  "share_percent": 2.4
+                },
+                {
+                  "zone": 4,
+                  "range": "4:02–4:23/km",
+                  "duration_sec": 57,
+                  "share_percent": 9.1
+                },
+                {
+                  "zone": 5,
+                  "range": "3:44–4:01/km",
+                  "duration_sec": 16,
+                  "share_percent": 2.6
+                },
+                {
+                  "zone": 6,
+                  "range": "<3:44/km",
+                  "duration_sec": 1,
+                  "share_percent": 0.2
+                }
+              ],
+              "cadence_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "170以下",
+                  "duration_sec": 75,
+                  "share_percent": 12.1
+                },
+                {
+                  "zone": 2,
+                  "range": "171–175",
+                  "duration_sec": 188,
+                  "share_percent": 30.3
+                },
+                {
+                  "zone": 3,
+                  "range": "176–180",
+                  "duration_sec": 255,
+                  "share_percent": 41.0
+                },
+                {
+                  "zone": 4,
+                  "range": "181–185",
+                  "duration_sec": 84,
+                  "share_percent": 13.5
+                },
+                {
+                  "zone": 5,
+                  "range": "186–190",
+                  "duration_sec": 19,
+                  "share_percent": 3.1
+                },
+                {
+                  "zone": 6,
+                  "range": "191以上",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                }
+              ],
+              "surface_split": [
+                {
+                  "type": "uphill",
+                  "distance_m": 610,
+                  "duration_sec": 181,
+                  "share_percent": 29.1
+                },
+                {
+                  "type": "flat",
+                  "distance_m": 1240,
+                  "duration_sec": 390,
+                  "share_percent": 62.6
+                },
+                {
+                  "type": "downhill",
+                  "distance_m": 150,
+                  "duration_sec": 52,
+                  "share_percent": 8.3
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "pace_sec": 294,
+                  "avg_hr_bpm": 174,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 113,
+                  "elevation_gain_m": 12,
+                  "elevation_loss_m": 0,
+                  "cumulative_sec": 294
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "pace_sec": 325,
+                  "avg_hr_bpm": 179,
+                  "avg_cadence_spm": 172,
+                  "avg_stride_cm": 106,
+                  "elevation_gain_m": 8,
+                  "elevation_loss_m": 4,
+                  "cumulative_sec": 619
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 0.01,
+                  "pace_sec": 460,
+                  "avg_hr_bpm": 177,
+                  "avg_cadence_spm": 168,
+                  "avg_stride_cm": 90,
+                  "elevation_gain_m": 0,
+                  "elevation_loss_m": 0,
+                  "cumulative_sec": 622
+                }
+              ],
+              "lap_table_totals": {
+                "avg_hr_bpm": 176,
+                "elevation_gain_m": 20,
+                "elevation_loss_m": 4
+              },
+              "rpe": null,
+              "pain": null,
+              "training_effect": null,
+              "training_load": null,
+              "notes": "本人目标 5K 跑进 26 分以内（均速需 5'12\"/km），因前段起跑过快叠加持续上坡、热身不足，在第 2 公里跑崩中止（2.01 km、10:23），未加练测后稳态。概览平均心率 177 / 爬升 19 m，分段总计表显示心率 176 / 爬升 20 m，两套口径均保留；心率六区总计 10:24 比概览 10:23 多 1 秒。",
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/c12579419a16363952cd.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/2387585c4d6712ebaf19.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/d902625d23a6c21f8c6d.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/3747f2a61800fe526846.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/ab3c4db9e6ee8378449f.png"
+              ],
+              "_review_id": "gaofei-20261216-0f5c03b825"
+            },
+            {
+              "date": "2026-12-16",
+              "start_time_local": "2026-12-16 19:39:00",
+              "start_time_precision": "minute",
+              "type": "running",
+              "name": "上海 晚上跑步（测后陪跑放松有氧）",
+              "session_role": "post_session_extra",
+              "planned_session_id": "wc90-20261216-024",
+              "status": "observed_screenshot_activity_user_confirmed",
+              "source": "用户提供的辣堡 App 截图，设备 Garmin Forerunner 955，结合队长说明",
+              "device": "Garmin Forerunner 955",
+              "screenshot_display_name": "Geoff",
+              "activity_id": null,
+              "distance_m": 3200,
+              "duration_sec": 1773,
+              "duration_display": "29:33",
+              "pace_sec_km": 553,
+              "fastest_km_pace_sec": 491,
+              "avg_hr_bpm": 136,
+              "max_hr_bpm": 158,
+              "avg_cadence_spm": 144,
+              "max_cadence_spm": 195,
+              "avg_stride_cm": 70,
+              "max_stride_cm": null,
+              "avg_vertical_oscillation_mm": null,
+              "displayed_vertical_oscillation": "NaN",
+              "vertical_ratio_percent": null,
+              "avg_ground_contact_time_ms": 268,
+              "avg_power_w": 199,
+              "max_power_w": 514,
+              "calories_device_estimate": 251,
+              "elevation_gain_m": 24,
+              "elevation_loss_m": 16,
+              "max_elevation_m": 14,
+              "min_elevation_m": 0,
+              "temperature_c": 4,
+              "humidity_percent": 75,
+              "weather": "阴",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "hr_zone_source": "辣堡 App 心率六区截图（Garmin Forerunner 955），配置来源未显示。",
+              "zone2_comparable_to_team": true,
+              "zone2_share_percent": 38.0,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "<146 bpm",
+                  "duration_sec": 1099,
+                  "share_percent": 62.0,
+                  "label": "积极恢复"
+                },
+                {
+                  "zone": 2,
+                  "range": "146–168 bpm",
+                  "duration_sec": 675,
+                  "share_percent": 38.0,
+                  "label": "有氧耐力"
+                },
+                {
+                  "zone": 3,
+                  "range": "169–183 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "有氧动力"
+                },
+                {
+                  "zone": 4,
+                  "range": "184–188 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "乳酸阈值"
+                },
+                {
+                  "zone": 5,
+                  "range": "189–199 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "无氧耐力"
+                },
+                {
+                  "zone": 6,
+                  "range": ">199 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "无氧动力"
+                }
+              ],
+              "surface_split": [
+                {
+                  "type": "uphill",
+                  "distance_m": 990,
+                  "duration_sec": 600,
+                  "share_percent": 33.8
+                },
+                {
+                  "type": "flat",
+                  "distance_m": 1440,
+                  "duration_sec": 716,
+                  "share_percent": 40.4
+                },
+                {
+                  "type": "downhill",
+                  "distance_m": 770,
+                  "duration_sec": 457,
+                  "share_percent": 25.8
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "pace_sec": 520,
+                  "avg_hr_bpm": 146,
+                  "avg_cadence_spm": 168,
+                  "avg_stride_cm": 70,
+                  "elevation_gain_m": 7,
+                  "elevation_loss_m": 7,
+                  "cumulative_sec": 519
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "pace_sec": 648,
+                  "avg_hr_bpm": 128,
+                  "avg_cadence_spm": 116,
+                  "avg_stride_cm": 70,
+                  "elevation_gain_m": 14,
+                  "elevation_loss_m": 4,
+                  "cumulative_sec": 1167
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "pace_sec": 539,
+                  "avg_hr_bpm": 135,
+                  "avg_cadence_spm": 152,
+                  "avg_stride_cm": 69,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 4,
+                  "cumulative_sec": 1706
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 0.2,
+                  "pace_sec": 325,
+                  "avg_hr_bpm": 139,
+                  "avg_cadence_spm": 156,
+                  "avg_stride_cm": 85,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 2,
+                  "cumulative_sec": 1772
+                }
+              ],
+              "lap_table_totals": {
+                "avg_cadence_spm": 146,
+                "elevation_loss_m": 17
+              },
+              "rpe": null,
+              "pain": null,
+              "training_effect": null,
+              "training_load": null,
+              "notes": "本人确认为 5K 测试中止后带朋友跑的轻松有氧陪跑。全程跑走结合，100% 处于一区与二区，起到主动排酸恢复作用。垂直振幅截图显示 NaN，按 null 保留；原上传中存在 2 张重复截图已自动去重。概览平均步频 144 / 下降 16 m，圈表总计显示步频 146 / 下降 17 m。",
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/9da8ff92c59b56244183.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/051eb104724dbf5961d7.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-16/ff4b1bfe992396793d7d.png"
+              ],
+              "_review_id": "gaofei-20261216-cfcf1fdd0e"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        },
+        {
+          "member_id": "huizi",
+          "alias": "晖子",
+          "group": "S+",
+          "records": [
+            {
+              "date": "2026-12-16",
+              "start_time_local": "2026-12-16 19:23:00",
+              "start_time_precision": "minute",
+              "type": "running",
+              "name": "上海 晚上跑步（5K 有氧随意跑）",
+              "session_role": "group_5k_run",
+              "planned_session_id": "wc90-20261216-024",
+              "status": "observed_screenshot_activity_user_confirmed",
+              "source": "用户提供的辣堡 App 截图，设备 Garmin Forerunner 255，结合队长说明",
+              "device": "Garmin Forerunner 255",
+              "screenshot_display_name": "我爱、",
+              "activity_id": null,
+              "distance_m": 5010,
+              "duration_sec": 1478,
+              "duration_display": "24:38",
+              "pace_sec_km": 295,
+              "fastest_km_pace_sec": 279,
+              "fastest_pace_sec": 221,
+              "avg_speed_kmh": 12.21,
+              "max_speed_kmh": 16.26,
+              "avg_hr_bpm": 149,
+              "max_hr_bpm": 167,
+              "avg_cadence_spm": 158,
+              "max_cadence_spm": 164,
+              "avg_stride_cm": 129,
+              "max_stride_cm": 140,
+              "avg_vertical_oscillation_mm": 104,
+              "vertical_ratio_percent": 8.13,
+              "avg_ground_contact_time_ms": null,
+              "avg_power_w": 363,
+              "max_power_w": 468,
+              "calories_device_estimate": 320,
+              "elevation_gain_m": 16,
+              "elevation_loss_m": 16,
+              "temperature_c": 4,
+              "humidity_percent": 75,
+              "weather": "阴",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "hr_zone_source": "辣堡 App 心率六区截图（Garmin Forerunner 255），配置来源未显示。",
+              "zone2_comparable_to_team": true,
+              "zone2_share_percent": 72.6,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "<143 bpm",
+                  "duration_sec": 353,
+                  "share_percent": 23.9,
+                  "label": "积极恢复"
+                },
+                {
+                  "zone": 2,
+                  "range": "143–164 bpm",
+                  "duration_sec": 1074,
+                  "share_percent": 72.6,
+                  "label": "有氧耐力"
+                },
+                {
+                  "zone": 3,
+                  "range": "165–178 bpm",
+                  "duration_sec": 52,
+                  "share_percent": 3.5,
+                  "label": "有氧动力"
+                },
+                {
+                  "zone": 4,
+                  "range": "179–183 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "乳酸阈值"
+                },
+                {
+                  "zone": 5,
+                  "range": "184–193 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "无氧耐力"
+                },
+                {
+                  "zone": 6,
+                  "range": ">193 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "无氧动力"
+                }
+              ],
+              "pace_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": ">6:13/km",
+                  "duration_sec": 22,
+                  "share_percent": 1.5
+                },
+                {
+                  "zone": 2,
+                  "range": "5:29–6:13/km",
+                  "duration_sec": 9,
+                  "share_percent": 0.6
+                },
+                {
+                  "zone": 3,
+                  "range": "5:06–5:28/km",
+                  "duration_sec": 58,
+                  "share_percent": 4.0
+                },
+                {
+                  "zone": 4,
+                  "range": "4:40–5:05/km",
+                  "duration_sec": 1068,
+                  "share_percent": 74.0
+                },
+                {
+                  "zone": 5,
+                  "range": "4:20–4:39/km",
+                  "duration_sec": 283,
+                  "share_percent": 19.6
+                },
+                {
+                  "zone": 6,
+                  "range": "<4:20/km",
+                  "duration_sec": 4,
+                  "share_percent": 0.3
+                }
+              ],
+              "cadence_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "170以下",
+                  "duration_sec": 1467,
+                  "share_percent": 100.0
+                },
+                {
+                  "zone": 2,
+                  "range": "171–175",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 3,
+                  "range": "176–180",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 4,
+                  "range": "181–185",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 5,
+                  "range": "186–190",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 6,
+                  "range": "191以上",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "pace_sec": 330,
+                  "avg_hr_bpm": 129,
+                  "avg_cadence_spm": 152,
+                  "avg_stride_cm": 126,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 0,
+                  "cumulative_sec": 329
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "pace_sec": 294,
+                  "avg_hr_bpm": 148,
+                  "avg_cadence_spm": 160,
+                  "avg_stride_cm": 127,
+                  "elevation_gain_m": 7,
+                  "elevation_loss_m": 2,
+                  "cumulative_sec": 624
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "pace_sec": 290,
+                  "avg_hr_bpm": 153,
+                  "avg_cadence_spm": 160,
+                  "avg_stride_cm": 128,
+                  "elevation_gain_m": 0,
+                  "elevation_loss_m": 8,
+                  "cumulative_sec": 913
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "pace_sec": 282,
+                  "avg_hr_bpm": 158,
+                  "avg_cadence_spm": 160,
+                  "avg_stride_cm": 132,
+                  "elevation_gain_m": 3,
+                  "elevation_loss_m": 2,
+                  "cumulative_sec": 1196
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 1.0,
+                  "pace_sec": 279,
+                  "avg_hr_bpm": 161,
+                  "avg_cadence_spm": 162,
+                  "avg_stride_cm": 130,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 4,
+                  "cumulative_sec": 1475
+                },
+                {
+                  "lap": 6,
+                  "distance_km": 0.01,
+                  "pace_sec": 217,
+                  "avg_hr_bpm": 164,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 128,
+                  "elevation_gain_m": 0,
+                  "elevation_loss_m": 0,
+                  "cumulative_sec": 1477
+                }
+              ],
+              "five_km_blocks": [
+                "24:35 / 4:55"
+              ],
+              "lap_table_totals": {
+                "pace_sec_km": 294
+              },
+              "rpe": null,
+              "pain": null,
+              "training_effect": null,
+              "training_load": null,
+              "notes": "队长确认为随意完成 5K，未按全力测试执行，测后未加稳态。5 km 净计时 24:35（4'55\"/km），但 96.5% 时间处于一区与二区（HR 149/167），余量极大。原上传含 1 张重复截图已去重；概览配速 4'55\" 与圈表总计 4'54\" 差 1 秒，心率分区合计 24:39 比概览 24:38 多 1 秒；缺少爬升详情与触地时间页。",
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-16/dffc9c1e33a0abbc11e4.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-16/661c771c395db15c5f53.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-16/05482801b4c777bd8f8b.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-16/763e076e2373cadcac61.png"
+              ],
+              "_review_id": "huizi-20261216-94707f6fdd"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        },
+        {
+          "member_id": "atang",
+          "alias": "阿汤",
+          "group": "A",
+          "records": [
+            {
+              "date": "2026-12-16",
+              "start_time_local": "2026-12-16 19:23:00",
+              "start_time_precision": "minute",
+              "type": "running",
+              "name": "上海 晚上跑步（5K 团练跑）",
+              "session_role": "group_5k_run",
+              "planned_session_id": "wc90-20261216-024",
+              "status": "observed_screenshot_activity_user_confirmed",
+              "source": "用户提供的辣堡 App 截图，设备 HUAWEI WATCH GT 4，结合队长说明",
+              "device": "HUAWEI WATCH GT 4",
+              "screenshot_display_name": "银行理财",
+              "activity_id": null,
+              "distance_m": 5010,
+              "duration_sec": 2331,
+              "duration_display": "38:51",
+              "pace_sec_km": 465,
+              "fastest_km_pace_sec": 444,
+              "fastest_pace_sec": 384,
+              "avg_speed_kmh": 7.74,
+              "max_speed_kmh": 9.36,
+              "avg_hr_bpm": 163,
+              "max_hr_bpm": 174,
+              "avg_cadence_spm": 159,
+              "max_cadence_spm": 164,
+              "avg_stride_cm": 81,
+              "max_stride_cm": 94,
+              "avg_vertical_oscillation_mm": 99,
+              "vertical_ratio_percent": null,
+              "avg_ground_contact_time_ms": null,
+              "avg_power_w": null,
+              "power_displayed_w": 0,
+              "max_power_w": null,
+              "calories_device_estimate": 362,
+              "elevation_gain_m": 18,
+              "elevation_loss_m": 16,
+              "max_elevation_m": 9,
+              "min_elevation_m": 1,
+              "vo2_max": 32,
+              "training_effect": 3.2,
+              "aerobic_training_effect": 3.2,
+              "anaerobic_training_effect": 0.0,
+              "temperature_c": 4,
+              "humidity_percent": 75,
+              "weather": "阴",
+              "hr_zone_scheme": "HUAWEI_6_ZONE",
+              "hr_zone_source": "辣堡 App 心率六区截图（HUAWEI WATCH GT 4），配置来源未显示；分区边界（<129 / 129–147 / 148–158 / 159–163 / 164–171 / >171）相对 11-22 实测最高心率 195 bpm 可能偏低。",
+              "zone2_comparable_to_team": true,
+              "zone2_share_percent": 0.9,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "<129 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "积极恢复"
+                },
+                {
+                  "zone": 2,
+                  "range": "129–147 bpm",
+                  "duration_sec": 20,
+                  "share_percent": 0.9,
+                  "label": "有氧耐力"
+                },
+                {
+                  "zone": 3,
+                  "range": "148–158 bpm",
+                  "duration_sec": 368,
+                  "share_percent": 15.9,
+                  "label": "有氧动力"
+                },
+                {
+                  "zone": 4,
+                  "range": "159–163 bpm",
+                  "duration_sec": 820,
+                  "share_percent": 35.4,
+                  "label": "乳酸阈值"
+                },
+                {
+                  "zone": 5,
+                  "range": "164–171 bpm",
+                  "duration_sec": 885,
+                  "share_percent": 38.1,
+                  "label": "无氧耐力"
+                },
+                {
+                  "zone": 6,
+                  "range": ">171 bpm",
+                  "duration_sec": 225,
+                  "share_percent": 9.7,
+                  "label": "无氧动力"
+                }
+              ],
+              "pace_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": ">8:28/km",
+                  "duration_sec": 50,
+                  "share_percent": 2.2
+                },
+                {
+                  "zone": 2,
+                  "range": "7:29–8:28/km",
+                  "duration_sec": 1115,
+                  "share_percent": 48.9
+                },
+                {
+                  "zone": 3,
+                  "range": "6:58–7:28/km",
+                  "duration_sec": 600,
+                  "share_percent": 26.3
+                },
+                {
+                  "zone": 4,
+                  "range": "6:22–6:57/km",
+                  "duration_sec": 515,
+                  "share_percent": 22.6
+                },
+                {
+                  "zone": 5,
+                  "range": "5:55–6:21/km",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 6,
+                  "range": "<5:55/km",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                }
+              ],
+              "cadence_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "170以下",
+                  "duration_sec": 2280,
+                  "share_percent": 99.8
+                },
+                {
+                  "zone": 2,
+                  "range": "171–175",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 3,
+                  "range": "176–180",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 4,
+                  "range": "181–185",
+                  "duration_sec": 5,
+                  "share_percent": 0.2
+                },
+                {
+                  "zone": 5,
+                  "range": "186–190",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 6,
+                  "range": "191以上",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                }
+              ],
+              "surface_split": [
+                {
+                  "type": "uphill",
+                  "distance_m": 320,
+                  "duration_sec": 172,
+                  "share_percent": 7.4
+                },
+                {
+                  "type": "flat",
+                  "distance_m": 4280,
+                  "duration_sec": 1952,
+                  "share_percent": 84.4
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "pace_sec": 502,
+                  "avg_hr_bpm": 161,
+                  "avg_cadence_spm": 152,
+                  "avg_stride_cm": 78,
+                  "elevation_gain_m": 3,
+                  "elevation_loss_m": 0,
+                  "cumulative_sec": 502
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "pace_sec": 468,
+                  "avg_hr_bpm": 159,
+                  "avg_cadence_spm": 161,
+                  "avg_stride_cm": 79,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 7,
+                  "cumulative_sec": 970
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "pace_sec": 467,
+                  "avg_hr_bpm": 163,
+                  "avg_cadence_spm": 162,
+                  "avg_stride_cm": 78,
+                  "elevation_gain_m": 4,
+                  "elevation_loss_m": 1,
+                  "cumulative_sec": 1437
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "pace_sec": 444,
+                  "avg_hr_bpm": 167,
+                  "avg_cadence_spm": 161,
+                  "avg_stride_cm": 83,
+                  "elevation_gain_m": 4,
+                  "elevation_loss_m": 5,
+                  "cumulative_sec": 1881
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 1.0,
+                  "pace_sec": 445,
+                  "avg_hr_bpm": 168,
+                  "avg_cadence_spm": 160,
+                  "avg_stride_cm": 83,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 4,
+                  "cumulative_sec": 2326
+                },
+                {
+                  "lap": 6,
+                  "distance_km": 0.01,
+                  "pace_sec": 539,
+                  "avg_hr_bpm": 171,
+                  "avg_cadence_spm": 132,
+                  "avg_stride_cm": 84,
+                  "elevation_gain_m": 0,
+                  "elevation_loss_m": 0,
+                  "cumulative_sec": 2331
+                }
+              ],
+              "five_km_blocks": [
+                "38:46 / 7:45"
+              ],
+              "lap_table_totals": {
+                "avg_stride_cm": 80,
+                "elevation_gain_m": 17,
+                "elevation_loss_m": 17
+              },
+              "rpe": null,
+              "pain": null,
+              "training_load": null,
+              "notes": "队长确认为常规完成 5K，未按全力测试执行，测后未加稳态。12 月 1 日以来断档 15 天后的首份完整 5 公里连续跑，稳健负配速完成（5 km 净计时 38:46）。华为表平均功率显示 0 W，按 null 保留；概览步幅 81 cm / 爬升 18 m / 下降 16 m 与圈表总计 80 cm / 17 m / 17 m 存在 1 单位差；心率区间合计 38:38 少于总计时 38:51 约 13 秒；坡度图底行下坡被轻微裁切，仅记录完整可见的上坡与平路。",
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-16/94458a008079a4fc96dc.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-16/2e05414bd1582f72693d.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-16/ffba6592c18252d69e4f.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-16/278da0343ca9881534e1.png"
+              ],
+              "_review_id": "atang-20261216-df41a7ff54"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        },
+        {
+          "member_id": "yangbin",
+          "alias": "杨斌",
+          "group": "S",
+          "records": [
+            {
+              "date": "2026-12-16",
+              "start_time_local": "2026-12-16 19:25:00",
+              "start_time_precision": "minute",
+              "type": "running",
+              "name": "上海 晚上跑步（5K 团练跑）",
+              "session_role": "group_5k_run",
+              "planned_session_id": "wc90-20261216-024",
+              "status": "observed_screenshot_activity_user_confirmed",
+              "source": "用户提供的辣堡 App 截图，设备 Garmin Forerunner 255，结合队长说明",
+              "device": "Garmin Forerunner 255",
+              "screenshot_display_name": "杨戴斌",
+              "activity_id": null,
+              "distance_m": 4910,
+              "duration_sec": 1955,
+              "duration_display": "32:35",
+              "pace_sec_km": 399,
+              "fastest_km_pace_sec": 341,
+              "fastest_pace_sec": 274,
+              "avg_speed_kmh": 9.03,
+              "max_speed_kmh": 13.1,
+              "avg_hr_bpm": 179,
+              "max_hr_bpm": 195,
+              "avg_cadence_spm": 176,
+              "max_cadence_spm": 192,
+              "avg_stride_cm": 84,
+              "max_stride_cm": 99,
+              "avg_vertical_oscillation_mm": 72,
+              "vertical_ratio_percent": 8.7,
+              "avg_ground_contact_time_ms": 259,
+              "avg_flight_time_ms": 70,
+              "max_flight_time_ms": 195,
+              "avg_power_w": 254,
+              "max_power_w": 377,
+              "calories_device_estimate": 364,
+              "elevation_gain_m": 14,
+              "elevation_loss_m": 15,
+              "max_elevation_m": 9,
+              "min_elevation_m": -2,
+              "temperature_c": 4,
+              "humidity_percent": 75,
+              "weather": "阴",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "hr_zone_source": "辣堡 App 心率六区截图（Garmin Forerunner 255），配置来源未显示。",
+              "zone2_comparable_to_team": true,
+              "zone2_share_percent": 11.5,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "<141 bpm",
+                  "duration_sec": 0,
+                  "share_percent": 0.0,
+                  "label": "积极恢复"
+                },
+                {
+                  "zone": 2,
+                  "range": "141–162 bpm",
+                  "duration_sec": 224,
+                  "share_percent": 11.5,
+                  "label": "有氧耐力"
+                },
+                {
+                  "zone": 3,
+                  "range": "163–176 bpm",
+                  "duration_sec": 671,
+                  "share_percent": 34.3,
+                  "label": "有氧动力"
+                },
+                {
+                  "zone": 4,
+                  "range": "177–181 bpm",
+                  "duration_sec": 125,
+                  "share_percent": 6.4,
+                  "label": "乳酸阈值"
+                },
+                {
+                  "zone": 5,
+                  "range": "182–191 bpm",
+                  "duration_sec": 536,
+                  "share_percent": 27.4,
+                  "label": "无氧耐力"
+                },
+                {
+                  "zone": 6,
+                  "range": ">191 bpm",
+                  "duration_sec": 399,
+                  "share_percent": 20.4,
+                  "label": "无氧动力"
+                }
+              ],
+              "pace_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": ">7:55/km",
+                  "duration_sec": 214,
+                  "share_percent": 11.1
+                },
+                {
+                  "zone": 2,
+                  "range": "7:00–7:55/km",
+                  "duration_sec": 318,
+                  "share_percent": 16.5
+                },
+                {
+                  "zone": 3,
+                  "range": "6:30–6:59/km",
+                  "duration_sec": 347,
+                  "share_percent": 18.1
+                },
+                {
+                  "zone": 4,
+                  "range": "5:57–6:29/km",
+                  "duration_sec": 368,
+                  "share_percent": 19.1
+                },
+                {
+                  "zone": 5,
+                  "range": "5:31–5:56/km",
+                  "duration_sec": 575,
+                  "share_percent": 30.0
+                },
+                {
+                  "zone": 6,
+                  "range": "<5:31/km",
+                  "duration_sec": 100,
+                  "share_percent": 5.2
+                }
+              ],
+              "cadence_zone_summary": [
+                {
+                  "zone": 1,
+                  "range": "170以下",
+                  "duration_sec": 165,
+                  "share_percent": 8.7
+                },
+                {
+                  "zone": 2,
+                  "range": "171–175",
+                  "duration_sec": 120,
+                  "share_percent": 6.3
+                },
+                {
+                  "zone": 3,
+                  "range": "176–180",
+                  "duration_sec": 403,
+                  "share_percent": 21.3
+                },
+                {
+                  "zone": 4,
+                  "range": "181–185",
+                  "duration_sec": 357,
+                  "share_percent": 18.9
+                },
+                {
+                  "zone": 5,
+                  "range": "186–190",
+                  "duration_sec": 718,
+                  "share_percent": 37.9
+                },
+                {
+                  "zone": 6,
+                  "range": "191以上",
+                  "duration_sec": 130,
+                  "share_percent": 6.9
+                }
+              ],
+              "surface_split": [
+                {
+                  "type": "uphill",
+                  "distance_m": 740,
+                  "duration_sec": 316,
+                  "share_percent": 16.2
+                },
+                {
+                  "type": "flat",
+                  "distance_m": 3330,
+                  "duration_sec": 1284,
+                  "share_percent": 65.7
+                },
+                {
+                  "type": "downhill",
+                  "distance_m": 840,
+                  "duration_sec": 354,
+                  "share_percent": 18.1
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "pace_sec": 400,
+                  "avg_hr_bpm": 175,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 84,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 1,
+                  "cumulative_sec": 400
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "pace_sec": 495,
+                  "avg_hr_bpm": 167,
+                  "avg_cadence_spm": 160,
+                  "avg_stride_cm": 74,
+                  "elevation_gain_m": 4,
+                  "elevation_loss_m": 6,
+                  "cumulative_sec": 894
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "pace_sec": 390,
+                  "avg_hr_bpm": 177,
+                  "avg_cadence_spm": 172,
+                  "avg_stride_cm": 86,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 2,
+                  "cumulative_sec": 1284
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "pace_sec": 356,
+                  "avg_hr_bpm": 190,
+                  "avg_cadence_spm": 186,
+                  "avg_stride_cm": 90,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 7,
+                  "cumulative_sec": 1640
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 0.91,
+                  "pace_sec": 347,
+                  "avg_hr_bpm": 193,
+                  "avg_cadence_spm": 186,
+                  "avg_stride_cm": 91,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 2,
+                  "cumulative_sec": 1954
+                }
+              ],
+              "lap_table_totals": {
+                "pace_sec_km": 398,
+                "avg_hr_bpm": 180,
+                "avg_stride_cm": 85,
+                "elevation_gain_m": 15,
+                "elevation_loss_m": 19
+              },
+              "rpe": null,
+              "pain": null,
+              "training_effect": null,
+              "training_load": null,
+              "notes": "队长确认为常规完成，未按正式 5K 测试执行，测后未加稳态；总距离 4.91 km（距满 5.00 km 差 90 m，无独立 5K 净成绩）。前 3 公里存在两次明显减速/停顿（约 07:30 与 15:30），后 1.91 km 连续提速至 5'47\"–5'56\"/km 且冲入五六区（HR 190–195）。概览配速 6'39\" / HR 179 / 步幅 84 / 爬升 14 / 下降 15 与圈表总计 6'38\" / HR 180 / 步幅 85 / 爬升 15 / 下降 19 存在统计口径差异，均已保留。",
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-16/c2b52258afb8c2bdff7b.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-16/6bf6b595a948f23521d5.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-16/6dcac2c352e799c3480c.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-16/4e99cd7bb9ba488663e1.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-16/7b6001033bf581022373.png"
+              ],
+              "_review_id": "yangbin-20261216-16729264f6"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        }
+      ],
+      "source_notes": "第 4 周正式天气定制版（W04-v0.2）将原周日 5K 测试前移至周三 18:00 后干窗，测后按余力选做原稳态；机器计划 JSON 原写受控稳态。当晚 4°C 阴、4 人参训，均未加练测后稳态：高飞 19:19 热身 0.60 km、19:25 尝试破 26 分在 2.01 km 中止、19:39 陪跑放松 3.20 km；晖子 19:23 随意跑完 5.01 km（总计时 24:38，5 km 净计时 24:35，96.5% 一二区）；阿汤 19:23 负配速完成 5.01 km（总计时 38:51，5 km 净计时 38:46，华为六区）；杨斌 19:25 完成 4.91 km（32:35，未满 5K，后段进五六区）。"
+    },
     {
       "date": "2026-12-12",
       "planned_session_id": "wc90-20261212-020",
@@ -6962,6 +8354,96 @@
       "curated": true,
       "dynamics_analysis": [
         "平均步频 29，峰值 94。概览步幅显示 0，圈表 110 cm 又超过图示最大值 64 cm，不能据此调整步态。"
+      ]
+    },
+    {
+      "review_id": "atang-20261216-df41a7ff54",
+      "member_id": "atang",
+      "date": "2026-12-16",
+      "plan_id": "wc90-20261216-024",
+      "review_url": "reviews/atang-20261216-df41a7ff54.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/ATang/reviews/atang-20261216-df41a7ff54.md",
+      "summary": "5.01 km · 38:51 · 7:45/km · HR 163/174；计划：团练：受控稳态；二区 0.9%",
+      "curated": true,
+      "dynamics_analysis": [
+        "整节技术参考值：平均步频 159 spm（一般，99.8% 低于 170，最高 164）、平均步幅 81 cm（最大 94；圈表总计 80 cm）、平均垂直振幅 99 mm（一般，未显示垂直步幅比与触地时间），华为表功率显示 0 W（无效，按 null 处理）。",
+        "前后分组变化（连续 5 个完整公里去中圈第 3 圈，前组 1–2 圈均值 vs 后组 4–5 圈均值）：配速 8'05\"/km → 7'24.5\"/km（提速 -8.3%），心率 160.0 → 167.5 bpm（+4.7%），步频 156.5 → 160.5 spm（+2.6%），步幅 78.5 → 83.0 cm（+5.7%）。可见后半程提速主要依赖拉大步幅，步频增幅偏小。",
+        "最值得关注的跑姿短板：在 81 cm 步幅下垂直振幅高达 99 mm，粗算垂直步幅比约 99 ÷ 810 ≈ 12.2%（远高于经济跑姿常见的 7%–9%，且与 11 月 22 日的 96 mm 处于同一偏高水平），意味着跑步时「向上跳」的比例偏大、对下肢关节的冲击与能量损耗高。下一次轻松跑建议刻意缩小步幅、用 166–170 spm 节拍器轻快小步落地（像在平地轻点滚动而非弹跳），通常步频抬升 8–10 步后，垂直振幅就会自然降下来。"
+      ]
+    },
+    {
+      "review_id": "gaofei-20261216-a9e010ec04",
+      "member_id": "gaofei",
+      "date": "2026-12-16",
+      "plan_id": "wc90-20261216-024",
+      "review_url": "reviews/gaofei-20261216-a9e010ec04.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/GaoFei/reviews/gaofei-20261216-a9e010ec04.md",
+      "summary": "0.60 km · 5:15 · 8:44/km · HR 142/160；计划：团练：受控稳态；二区 33.0%",
+      "curated": true,
+      "dynamics_analysis": [
+        "热身段整节参考值：平均步频 150 spm、平均步幅 81 cm（最大 191 cm）、垂直振幅 72 mm（优秀）、垂直步幅比 9.19%（粗算 72 ÷ 810 ≈ 8.89%，与设备记录接近）、平均功率 243 W（最大 798 W）。",
+        "前 1 分钟曲线存在明显空白停顿段及 01:19 尖峰，导致均值混合了步行、站立与瞬时急冲，不可用于评价稳定慢跑跑姿；02:38 后连续慢跑段垂直振幅稳在 70–75 mm，整体动作轻柔。",
+        "后续低温质量课或测试前，建议将热身拆为「10 分钟连续一至二区慢跑（约 1.4–1.6 km，不急停）+ 3 分钟动态拉伸 + 2×15 秒渐进提速跑 + 2 分钟慢走调息」，让心肺和下肢平稳接轨目标配速。"
+      ]
+    },
+    {
+      "review_id": "gaofei-20261216-0f5c03b825",
+      "member_id": "gaofei",
+      "date": "2026-12-16",
+      "plan_id": "wc90-20261216-024",
+      "review_url": "reviews/gaofei-20261216-0f5c03b825.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/GaoFei/reviews/gaofei-20261216-0f5c03b825.md",
+      "summary": "2.01 km · 10:23 · 5:10/km · HR 177/186；计划：团练：受控稳态；二区 3.0%",
+      "curated": true,
+      "dynamics_analysis": [
+        "整节技术参考值：平均步频 174 spm（优秀，最高 187）、平均步幅 110 cm（最大 140）、垂直振幅 85 mm（良好）、垂直步幅比 7.80%（良好，粗算 85 ÷ 1100 ≈ 7.73% 吻合）、触地时间 247 ms（良好）、腾空时间 93 ms（最大 113）、平均功率 387 W（最大 604 W）。",
+        "两圈衰减剖析（第 1 圈 → 第 2 圈，因不足 4 个完整公里不走四圈分组公式，改用逐圈与曲线证据）：配速由 4'54\" 掉至 5'25\"（慢 31 秒 / +10.5%），心率反升 5 bpm（174 → 179），步频由 178 → 172 spm（-3.4%），步幅由 113 → 106 cm（-6.2%），功率从前段 480–604 W 一路回落至末段 310–330 W；同时触地时间曲线从起跑 215–225 ms 单调爬升至末段 265–275 ms，垂直步幅比从 ~6.5% 渐升至 ~8.5%，腾空时间由 105–113 ms 降至 85–90 ms。",
+        "力学解读：后程同时出现「步幅收缩 + 步频下滑 + 触地拉长 + 腾空缩短」，说明第 1 公里上坡暴冲已造成下肢弹性刚度下降和推蹬衰减；但 7.80% 垂直步幅比和 174–178 spm 步频证明高飞在 5'00\"–5'15\" 区间本身动作结构不差，只要避免前 600 米失控暴冲，就能把高经济性维持到后半程。"
+      ]
+    },
+    {
+      "review_id": "gaofei-20261216-cfcf1fdd0e",
+      "member_id": "gaofei",
+      "date": "2026-12-16",
+      "plan_id": "wc90-20261216-024",
+      "review_url": "reviews/gaofei-20261216-cfcf1fdd0e.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/GaoFei/reviews/gaofei-20261216-cfcf1fdd0e.md",
+      "summary": "3.20 km · 29:33 · 9:13/km · HR 136/158；计划：团练：受控稳态；二区 38.0%",
+      "curated": true,
+      "dynamics_analysis": [
+        "整节参考值：平均步频 144 spm（最高 195）、平均步幅 70 cm、触地时间 268 ms（良好）、平均功率 199 W（最高 514 W）；垂直振幅在 App 中显示 NaN（按 null 保留），垂直步幅比未显示。",
+        "由于本段属于明显的跑走交替陪跑，整节平均步频 144 spm 和较慢的 9'13\"/km 配速完全是步行段拉低所致，不能据此诊断跑姿变差；相反，步频散点图显示三个实际跑动波段的步频稳稳落在 178–186 spm、触地时间稳在 260–270 ms，说明 2 公里中止后下肢步频控制并未散架。",
+        "今后若记录类似跑走陪跑，不必关注全程平均步频或 App 的「较差」评级，只核对纯跑动段的心率上限与身体放松度即可。"
+      ]
+    },
+    {
+      "review_id": "huizi-20261216-94707f6fdd",
+      "member_id": "huizi",
+      "date": "2026-12-16",
+      "plan_id": "wc90-20261216-024",
+      "review_url": "reviews/huizi-20261216-94707f6fdd.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/HuiZi/reviews/huizi-20261216-94707f6fdd.md",
+      "summary": "5.01 km · 24:38 · 4:55/km · HR 149/167；计划：团练：受控稳态；二区 72.6%",
+      "curated": true,
+      "dynamics_analysis": [
+        "整节技术参考值：平均步频 158 spm（一般，100% 处于 170 以下，最高 164）、平均步幅 129 cm（最大 140）、垂直振幅 104 mm（一般）、垂直步幅比 8.13%（良好，粗算 104 ÷ 1290 ≈ 8.06% 与设备吻合）、平均功率 363 W（最大 468 W）。",
+        "前后分组变化（连续 5 个完整公里去中圈第 3 圈，前组 1–2 圈均值 vs 后组 4–5 圈均值）：配速 5'12\"/km → 4'40.5\"/km（提速 -10.1%），心率 138.5 → 159.5 bpm（+15.2%），步频 156.0 → 161.0 spm（+3.2%），步幅 126.5 → 131.0 cm（+3.6%）。提速时步频与步幅几乎等幅协同放大，垂直步幅比曲线全程如直线般稳在 8.0%–8.3%，发力流畅高效。",
+        "专项关注点：晖子属于典型的「低步频大步幅高振幅」跑法（158 spm + 129 cm + 104 mm），在当前 4'40\"–5'30\" 有氧配速下凭借强下肢力量完全吃得住；但进入第二阶段 4'10\"–4'25\" 阈值及 10K 比赛配速时，>100 mm 的上下振幅容易增加着地制动力与小腿/膝部负荷。建议在后续轻松跑和短加速中不强改步态，而是尝试自然提高 4–6 步/分（向 164–168 spm 靠拢），观察垂直振幅能否顺势降至 95 mm 以内。"
+      ]
+    },
+    {
+      "review_id": "yangbin-20261216-16729264f6",
+      "member_id": "yangbin",
+      "date": "2026-12-16",
+      "plan_id": "wc90-20261216-024",
+      "review_url": "reviews/yangbin-20261216-16729264f6.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/YangBin/reviews/yangbin-20261216-16729264f6.md",
+      "summary": "4.91 km · 32:35 · 6:39/km · HR 179/195；计划：团练：受控稳态；二区 11.5%",
+      "curated": true,
+      "dynamics_analysis": [
+        "整节技术参考值：平均步频 176 spm（优秀，最高 192；186–190 spm 占 37.9%）、平均步幅 84 cm（最大 99；圈表总计 85 cm）、垂直振幅 72 mm（优秀）、垂直步幅比 8.70%（一般，粗算 72 ÷ 840 ≈ 8.57% 吻合）、触地时间 259 ms（良好）、腾空时间 70 ms（最大 195 ms 系停顿离群点）、平均功率 254 W（最大 377 W）。",
+        "前后分组变化（前 4 个完整公里连续，第 5 圈为 0.91 km 残圈；按前组 1–2 圈均值 vs 后组 3–4 圈均值对比，但需注意第 2 圈含停顿）：配速 7'27.5\"/km → 6'13\"/km（提速 -16.6%），心率 171.0 → 183.5 bpm（+7.3%），步频 169.0 → 179.0 spm（+5.9%），步幅 79.0 → 88.0 cm（+11.4%）。因前 3 圈含两次减速停顿（08:00 与 16:00 附近触地出现 460 ms 尖峰），整节均值被前段拉差。",
+        "最亮眼的技术发现（提速后力学效率大增）：对比散点图前后段，第 4–5 公里稳定进入 5'47\"–5'56\"/km 后，步频稳锁 186 spm、步幅展开到 90–91 cm、垂直振幅稳守 72 mm、垂直步幅比瞬间压低至 7.8%–8.2%、触地时间收紧到 245 ms 左右、功率稳定在 290–320 W。这说明杨斌的快跑动作底座非常优秀，完全不是跑姿拖后腿，当前限制成绩的唯一主因是有氧心肺耐力基座还不够宽。"
       ]
     }
   ]
