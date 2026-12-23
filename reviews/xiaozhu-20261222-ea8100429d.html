@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小朱 · 2026-12-22 训练复盘</title>
+<link rel="icon" href="data:,"><style>
+@font-face{font-family:Winter;src:local('Noto Sans SC'),local('NotoSansSC-VF.ttf');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--cy:#16d2c6;--li:#d7ff3f;--or:#ff9e47;--gr:#69e6ae;--danger:#ff7a6b;
+ --text:#f3f7fa;--muted:#9eb7c7;--surface:rgba(11,29,44,.78);--surface-solid:#0c1f30;--border:rgba(58,92,117,.45);--accent:var(--cy)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--text);font:400 14px/1.65 Winter,'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;
+ background:linear-gradient(#bcefff05 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,#bcefff05 1px,transparent 1px) 0 0/64px 64px,
+ radial-gradient(ellipse at 88% 4%,rgba(22,210,198,.16),transparent 44%),radial-gradient(ellipse at 14% 52%,rgba(215,255,63,.05),transparent 45%),radial-gradient(ellipse at 92% 96%,rgba(255,158,71,.07),transparent 42%),linear-gradient(155deg,#050b13 0%,#091827 52%,#06111e 100%)}
+h1,h2,h3,h4,p,ul{margin:0}h1,h2,h3,h4{line-height:1.3;font-weight:900}p{margin-top:6px;color:#c1d3df}
+a{color:var(--cy);text-decoration:none;font-weight:700}a:hover{color:var(--li)}:focus-visible{outline:2px solid var(--li);outline-offset:2px}
+small,.meta,.section-head>span{color:var(--muted);font-size:12px;font-weight:500}
+header,article,.kpi,.metric,.table-wrap,.day,.detail section,.detail .block{border-radius:16px;background:var(--surface);border:1px solid var(--border);box-shadow:inset 0 1px #ffffff0c,0 8px 24px #0002}
+header{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(110deg,#0d2437ee 35%,#0c383fee)}
+header:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-radial-gradient(circle at 76% 55%,transparent 0 35px,#41f6eb29 36px,transparent 37px),conic-gradient(from 215deg at 76% 55%,transparent 45%,#16d2c61a 54%,transparent 54%);mask-image:linear-gradient(90deg,transparent 32%,black)}
+header h1,.coach-head h2{background:linear-gradient(100deg,var(--li),#f7ffdd 65%,white);background-clip:text;color:transparent;width:fit-content}
+.section-head,.hero{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.section-head{margin-bottom:16px}
+.kpis,.metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:18px}
+.kpi,.metric,.day{position:relative;padding:18px;overflow:hidden;background:linear-gradient(145deg,#112c40cc,#091b2def)}
+.kpi:before,.metric:before,.day:before{content:'';position:absolute;top:0;left:16px;width:40%;height:3px;border-radius:4px;background:var(--accent);box-shadow:0 0 14px var(--accent)}
+:is(.kpi,.metric):nth-child(5n+2){--accent:var(--li)}:is(.kpi,.metric):nth-child(5n+3){--accent:var(--or)}:is(.kpi,.metric):nth-child(5n+4){--accent:var(--gr)}
+.kpi strong,.metric strong{display:block;color:var(--accent);font-size:32px;font-weight:900;line-height:1.35;margin:4px 0}
+.badge,.group-chip,.auto,.review-link,.back,.quality-flag{display:inline-flex;align-items:center;justify-content:center;line-height:1.5;padding:4px 10px;border-radius:99px;font-weight:700;font-size:12px;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 34%,transparent);background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.badge.good,.quality-ok{--accent:var(--gr);color:var(--gr)}.badge.warn,.quality-flag{--accent:var(--or)}.badge.low{--accent:var(--danger)}.badge.muted,.badge.missing{--accent:#bdd1e1}.badge.future{--accent:#bdcaff}.group-chip,.auto{--accent:var(--li)}.quality-flag{margin:3px;border-radius:8px}
+.review-link{white-space:nowrap;margin:4px;min-height:32px}.back{font-size:14px;min-height:42px;margin-bottom:16px;padding:0 16px}.review-link:hover,.back:hover{background:var(--cy);color:#061521}
+.table-wrap{overflow:auto;scroll-behavior:smooth;scrollbar-color:#35657b #081a29;margin-top:14px}table{border-spacing:0;width:100%;min-width:720px;text-align:left;font-size:13px}
+th,td{padding:14px 16px;vertical-align:top}th{background:#0d2234;position:sticky;top:0;z-index:1;color:#c2d8e6;white-space:nowrap}td{border-top:1px solid var(--border)}tbody tr:hover{background:#16d2c60c}td small,th small{display:block}
+@media(max-width:760px){.kpis,.metrics{grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.metric,.kpi{padding:12px}.kpi strong,.metric strong{font-size:25px}.kpi:last-child,.member .metric:last-child{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.review-link{min-height:40px}}
+
+.detail{max-width:1160px;margin:auto;padding:26px 28px 80px}.review{max-width:1020px;font-size:15px;line-height:1.85}
+.detail header,.detail section,.detail .block{padding:26px}.detail section,.detail .block{margin-top:18px}
+.detail h1{font-size:clamp(28px,3vw,42px);margin:10px 0}.detail h2{font-size:22px}.detail .meta{margin-top:8px}.hero{align-items:flex-start}
+.review .metrics{grid-template-columns:repeat(3,1fr)}.review .metric strong{font-size:23px}.review ul{padding-left:1.35em;color:#d5e5ed;margin-top:10px}li+li{margin-top:7px}li::marker,.coach-head span,time{color:var(--cy)}
+.review .coach{background:linear-gradient(130deg,#0a343bde,#0a1f30ed);border-left:4px solid var(--cy)}.coach-head h2{margin-top:8px;font-size:clamp(21px,2.2vw,29px);line-height:1.5}
+.coach-block{margin-top:20px;padding-top:18px;border-top:1px solid var(--border)}.coach-block h3{font-size:17px}
+.coach-block.next,.coach-block.limit,.insight{border-radius:12px;padding:16px;margin-top:16px}.coach-block.next{background:#16d2c616;border:1px solid #16d2c66b}.next h3{color:var(--cy)}
+.detail .alert,.coach-block.limit{background:#ff9e4710;border:1px solid #ff9e475c}.alert h2,.alert b,.limit h3{color:var(--or)}
+.chart-grid{display:grid;grid-template-columns:repeat(2,1fr);column-gap:14px}.chart-grid .chart:last-child:nth-child(odd){grid-column:1/-1}.chart-grid .chart:last-child:nth-child(odd) svg{max-height:320px}
+.chart{margin-top:14px;padding:16px;border-radius:12px;border:1px solid var(--border);background:linear-gradient(160deg,#071622,#0b2435)}.chart h4{font-size:16px}.chart small{margin-left:6px}.chart svg{display:block;width:100%;max-height:260px;margin:10px auto 0}.chart polyline,.chart rect{filter:drop-shadow(0 2px 4px #16d2c63d)}.chart circle:hover{stroke:white;cursor:crosshair}
+.timeline{list-style:none;margin:20px 0 0 6px;padding-left:20px;border-left:1px solid #16d2c671}.timeline li{position:relative;padding-bottom:14px}.timeline li:before{content:'';position:absolute;left:-25px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--cy);box-shadow:0 0 12px var(--cy)}
+.vdot-hero{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;align-items:center;margin-top:14px}
+.vdot-dial{padding:18px;border-radius:14px;background:linear-gradient(145deg,#102f3fcc,#071826ef);border:1px solid #16d2c64d;text-align:center}
+.vdot-dial strong{display:block;font-size:44px;font-weight:900;color:var(--li);line-height:1.1;margin:4px 0}
+.vdot-dial span{font-size:12px;color:var(--muted)}.vdot-dial small{display:block;color:#c3d6e2;margin-top:4px}
+.vdot-svg-wrap{padding:16px;border-radius:14px;background:linear-gradient(155deg,#071622,#0b2334);border:1px solid var(--border)}
+.vdot-svg-wrap svg{display:block;width:100%;height:auto}
+.pace-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.pace-card{padding:12px 14px;border-radius:12px;background:#071929c4;border:1px solid #2b4a5e80}
+.pace-card span{display:block;font-size:12px;color:var(--muted)}.pace-card strong{display:block;font-size:19px;font-weight:900;color:var(--cy);margin-top:2px}.pace-card small{display:block;font-size:11px;color:#9eb7c7;margin-top:2px}
+.vdot-note{margin-top:12px;padding:12px 14px;border-radius:10px;background:#16d2c610;border:1px solid #16d2c63b;font-size:13px;color:#cde0ea}
+@media(max-width:760px){.detail{padding:14px 12px 48px}.detail header,.detail section,.detail .block{padding:16px}.detail h2{font-size:19px}.chart-grid,.vdot-hero{grid-template-columns:1fr}.pace-grid{grid-template-columns:1fr 1fr}.chart{padding:10px}.review .metrics{grid-template-columns:1fr 1fr}.review .metric strong{font-size:19px}.review{font-size:14px}.chart svg{max-height:none}.chart text{font-size:16px}.chart.weekly text{font-size:20px}}
+</style></head><body><main class="detail review">
+<a class="back" href="../member-xiaozhu.html">← 返回 小朱 成长档案</a>
+<header><span class="auto">教练标准复盘 · coach-review-v1</span><h1>2026-12-22 · 跑步复盘</h1><div class="meta">B组 · 已有记录 · 复盘ID xiaozhu-20261222-ea8100429d<br>5.00 km · 43:13 · 8:39/km；计划：自主恢复跑</div><div class="metrics"><div class="metric"><span>距离</span><strong>5.00 km</strong></div><div class="metric"><span>时长</span><strong>43:13</strong></div><div class="metric"><span>平均配速</span><strong>8:39/km</strong></div><div class="metric"><span>平均/最高心率</span><strong>— / —</strong></div><div class="metric"><span>设备总平均步频</span><strong>— spm</strong></div><div class="metric"><span>计划</span><strong>自主恢复跑</strong></div></div></header>
+
+<section class="coach"><div class="coach-head"><span>教练标准复盘 · coach-review-v1</span><h2>忘记带表仍完整坚持完赛 5.00 km（43:13，均速 8&#x27;39&quot;/km），成功建立冬训首份 5K 实测基线（VDOT 19.7）；大体重起步阶段贵在规律完赛与安全护关节，下一步重点补齐心率与连续跑时长记录。</h2></div><div class="coach-block "><h3>计划 vs 实际</h3><ul><li>90 天路线图与机器计划 wc90-20261222-030 原定周二为自主恢复跑；第 5 周正式分享图（W05-v0.2）调整为周二东体 GPKS 5K 跑走测试（B 组记完赛与最长连续跑，稳节奏不硬冲，测后直接收操）。</li><li>小朱 19:35 同场出发，虽忘记佩戴手表但全程坚持完成 5.00 km，由队长现场计时确认 43:13（折合均速 8&#x27;39&quot;/km），测后未叠加额外跑量，完赛态度与执行纪律非常值得肯定。</li></ul></div><div class="coach-block "><h3>教练分析</h3><ul><li>从近一个月训练断档后重回同场团练并一口气完成 5 km，对大体重起步阶段的心理信心和组织适应都是非常关键的一步；43:13 对应的 8&#x27;39&quot;/km 符合安全可控的跑走交替速度带。</li><li>跑力与 26–27 岁大众基准：本次 5K 43:13 对应 Jack Daniels VDOT 19.7（等跑力 10K 参考约 1:30:06）；在 26–27 岁男性 Running Level 规律跑者标准下处于夯实起步区（约 1% 分位，规律跑者入门线为 30:38），但请特别注意：该分母是持续规律训练的跑者，对大体重入门者而言，能无伤连续完成 5 km 本身已迈过最难的第一道门槛。当前阶段参考配速：E 轻松跑走约 10:00–11:00/km（以能完整说整句、落地轻柔为准，不追数字）、稳态短跑段约 8:50/km。</li></ul></div><div class="coach-block "><h3>跑姿与功率分析</h3><ul><li>本次忘记带表，缺少步频、步幅、垂直振幅与触地时间数据，无法判断跑动姿态变化。</li><li>结合 11/22 历史基线（步频 142 spm、步幅 82 cm）与大体重保护原则，当前技术首要动作不是拉大步幅提速，而是把平地跑走切换做顺、减小步幅让落地轻柔安静，逐步把跑步段步频向 155–160 spm 温和靠近，降低膝与跟腱冲击。</li></ul></div><div class="coach-block "><h3>近期同类对照</h3><ul><li>对照 2026-11-22 唯一历史记录（上海早上 10.12 km / 1:22:49，均速 8&#x27;11&quot;/km，HR 158/188，步频 142，步幅 82 cm，对应 VDOT 22.2）：本次 5K 均速 8&#x27;39&quot;/km 较 11/22 慢 28 秒/km（VDOT 差 -2.5），客观反映 11/22 至 12/22 之间有近一个月缺少记录/可能训练频次偏低；先把每周 2–3 次规律跑走建立起来，跑力会非常快反弹并反超 11/22 基线。</li></ul></div><div class="coach-block "><h3>同场对照</h3><ul><li>12/22 东体 GPKS 5K 同场已入库 6 人（5 人设备截图 + 小朱无表口述 43:13）：小朱是 B 组唯一到场完赛成员，全队同场 6 人全部顺利完赛 5 km。</li><li>因忘记带表缺少心率、步频与每公里分段，同场仅保留完赛时间 43:13 对比，不与其余 5 人设备数据混比或代填。</li></ul></div><div class="coach-block next"><h3>下一次训练建议</h3><ul><li>12/23（周三）严格全休，重点留意膝前、足底、跟腱和小腿前侧是否有晨起僵硬或延迟性酸痛。</li><li>12/24（周四）17:00 前 20–25′ 轻松跑走恢复，12/25（周五）20′ 轻松跑走，12/26（周六）15′ 居家温和灵活激活或全休。</li><li>12/27（周日西岸 10K）若参赛严格执行跑走交替完赛（如跑 3–4 分钟 + 走 1 分钟），体感 −5°C 做好充分热身、手套护耳与赛后秒换干衣；未参赛则 10:00 后平地跑走 35–40′。</li></ul></div><div class="coach-block "><h3>重点追踪</h3><ul><li>下一次团练与西岸 10K 务必佩戴手表（或手机跑步 App），补齐心率、分段配速与最长连续跑时长。</li><li>补录 12/22 赛中主观用力 RPE 及 12/23 晨起下肢关节反应。</li><li>追踪未来 4 周能否稳定做到每周至少 2–3 次无痛跑走打卡。</li></ul></div><div class="coach-block limit"><h3>数据局限</h3><ul><li>本次活动忘记佩戴运动手表，无心率、步频、步幅、每公里分段及 GPS 轨迹，全部设备字段严格保留 null。</li><li>5.00 km 与 43:13 为队长现场口述计时确认，缺少赛中 RPE、疼痛反馈及次日恢复数据。</li></ul></div></section>
+<section><h2>自动执行观察</h2><ul><li>计划 25–35 分钟，实际 43 分钟，高于目标区间。</li><li>关联计划：自主恢复跑。</li><li>近期同类对照：2026-11-22 10.12 km · 8:11/km · HR 158/188</li><li>同场对照：高飞 5.00 km · 28:37 · 5:43/km · HR 177/186；蛮子 4.12 km · 21:52 · 5:18/km · HR 174/189；杨斌 5.00 km · 28:02 · 5:36/km · HR 191/202；错老师 5.02 km · 32:01 · 6:23/km · HR 172/182；毒老师 5.01 km · 29:39 · 5:55/km · HR 177/192</li></ul></section>
+<section><h2>做得好</h2><ul><li>数据不足以评价技术优点。</li></ul></section>
+<section class="alert"><h2>限制与注意</h2><ul><li>计划要求二区，但没有完整心率分区可供核对。</li><li>缺整节RPE。</li><li>缺少活动 ID，保留现有来源供核对。</li></ul></section>
+
+<section><h2>已有人工成长记录</h2><ul><li>忘记带表仍完整坚持跑完 5.00 km（43:13），成功建立 5K 实测基线（VDOT 19.7）；大体重阶段优先保规律与关节安全，下次务必带表记录心率与连续跑时间。</li></ul></section>
+<section><h2>自动下一步重点</h2><ul><li>下一次同类耐力课优先用谈话测试控制二区，记录完整心率分区。</li><li>补充整节 RPE、疼痛反馈。</li><li>对照相近配速下的心率、步频和末段控制。</li></ul></section>
+<section><h2>档案与来源</h2><p>结构化档案：Fitness/WinterCamp/Athletes/xiaozhu/review-log.jsonl</p><p>Markdown：Fitness/WinterCamp/Athletes/XiaoZhu/reviews/xiaozhu-20261222-ea8100429d.md</p><p>原始来源：已有记录</p><ul><li>未提供原始截图路径。</li></ul></section>
+</main></body></html>
