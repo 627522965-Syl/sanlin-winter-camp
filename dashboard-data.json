@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T01:49:14.412258+08:00",
+  "generated_at": "2026-12-25T04:28:12.574396+08:00",
   "timezone": "Asia/Shanghai",
   "camp_start": "2026-11-23",
-  "today": "2026-12-23",
+  "today": "2026-12-25",
   "rules": {
     "activity_presence": "有记录",
     "plan_link": "记录明确带有planned_session_id",
@@ -258,7 +258,7 @@
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
-        "最近训练距今31天",
+        "最近训练距今33天",
         "无恢复数据",
         "无RPE",
         "无活动ID"
@@ -538,15 +538,15 @@
       "member_id": "gaofei",
       "alias": "高飞",
       "group": "S",
-      "latest_activity_date": "2026-12-22",
-      "latest_activity": "5.00 km · 28:37 · 5:43/km · HR 177/186",
-      "camp_km": 48.07,
-      "camp_activity_days": 9,
-      "camp_activity_count": 17,
+      "latest_activity_date": "2026-12-23",
+      "latest_activity": "7.00 km · 48:08 · 6:52/km · HR 160/187",
+      "camp_km": 55.07,
+      "camp_activity_days": 10,
+      "camp_activity_count": 18,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 5.0,
+      "recent_7d_km": 12.0,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 6,
+      "plan_linked_activities": 7,
       "recovery_records": 100,
       "latest_recovery_date": "2026-12-07",
       "data_gaps": [
@@ -584,10 +584,10 @@
         },
         {
           "week_start": "2026-12-21",
-          "km": 5.0,
-          "activity_days": 1,
+          "km": 12.0,
+          "activity_days": 2,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 1
+          "linked_plan_days": 2
         }
       ]
     }
@@ -11063,6 +11063,22 @@
         "最值得关注的技术优势：全队最高步频（均值 184 spm，91.4% 集中在 181–190 spm，175 以下为 0%）叠加极低垂直振幅（75 mm 优秀）与垂直步幅比 7.93%（良好，粗核 75/950 = 7.89%），触地时间由 12/16 的 259 ms 优化至 244 ms（良好），后程冲刺触地还反而更短（图上尾段压至 ~235 ms）、腾空升至 85–88 ms，展现出色弹跳推进。",
         "按连续完整 1–2 圈对比 4–5 圈（5 圈去中圈第 3 圈）：配速由 5'53.5\"（353.5 s）提速至 5'21\"（321.0 s，-9.2%），步频由 183.0 提至 186.0 spm（+1.6%），步幅由 90.5 拉大至 99.0 cm（+9.4%，第 5 圈 102 cm），心率由 183.5 升至 198.5 bpm（+8.2%）。",
         "下次可复查动作与记录方法：步态经济性已非常出色，当前最该注意的不是提速，而是平时二区轻松跑务必把心率压回 144–165 bpm 真正放松，避免每次都跑成高心率消耗。"
+      ]
+    },
+    {
+      "review_id": "gaofei-20261223-00fdb01ed1",
+      "member_id": "gaofei",
+      "date": "2026-12-23",
+      "plan_id": "wc90-20261223-031",
+      "review_url": "reviews/gaofei-20261223-00fdb01ed1.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/GaoFei/reviews/gaofei-20261223-00fdb01ed1.md",
+      "summary": "7.00 km · 48:08 · 6:52/km · HR 160/187；计划：跑休 / 交叉；二区 89.8%",
+      "curated": true,
+      "dynamics_analysis": [
+        "最值得关注的技术亮点：高飞本次刻意采用「高步频 + 小步幅 + 低振幅」的轻柔跑姿 -- 93.9% 时长步频稳定在 176–190 spm（平均 178 优秀），平均垂直振幅压至 71 mm（优秀，较 12/22 5K 的 84 mm 低 13 mm、较 12/06 轻松跑的 73.1 mm 更紧凑），平均触地 261 ms（良好），有效降低了前一日水泡后的单步落地冲击。",
+        "按连续完整 1–7 圈（奇数去中圈第 4 圈）对比前组（1–3 圈）与后组（5–7 圈）：配速由 6'27.3\"（387.3 s）放慢至 7'11.7\"（431.7 s，+11.4%），平均心率反而由 161.3 降至 159.0 bpm（-1.4%），功率由 302.7 降至 272.3 W（-10.0%），步幅由 84.3 缩至 79.0 cm（-6.3%），步频由 181.3 降至 172.7 spm（-4.8%），触地由 255.7 增至 264.7 ms（+3.5%）。需特别区分：后组步频下降几乎完全来自第 7 公里末尾减速收操（该圈步频 160 spm、腾空突升至 109 ms）；前 6 公里连续跑动中步频始终稳在 178–184 spm、垂直振幅稳在 69–74 mm，动作未见疲态变形。",
+        "垂直步幅比 8.89%（一般）解读：按均值粗核 71 mm ÷ 810 mm = 8.77%（与设备逐点 8.89% 接近），该值偏高并非弹跳过大，而是 6'52\" 轻松配速下步幅较短（81 cm）造成的分母效应；结合 71 mm 优秀垂直振幅来看，经济性无须担忧。",
+        "下次可复查动作与设备方法：冷天夜跑前先做 5 分钟原地动态热身并把手表表带扣紧至腕骨上方一指，检验前 5 分钟心率是否仍出现接近步频的 185+ 尖峰；冷身步行段建议提前停表或单独记为冷身，以免拉低末圈步频与全程均速。"
       ]
     }
   ]
