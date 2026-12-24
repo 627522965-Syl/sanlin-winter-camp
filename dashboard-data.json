@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:28:12.574396+08:00",
+  "generated_at": "2026-12-25T06:03:14.220505+08:00",
   "timezone": "Asia/Shanghai",
   "camp_start": "2026-11-23",
   "today": "2026-12-25",
@@ -480,15 +480,15 @@
       "member_id": "atang",
       "alias": "阿汤",
       "group": "A",
-      "latest_activity_date": "2026-12-20",
-      "latest_activity": "10.13 km · 71:02 · 7:01/km · HR 179/194",
-      "camp_km": 16.94,
-      "camp_activity_days": 4,
-      "camp_activity_count": 4,
+      "latest_activity_date": "2026-12-23",
+      "latest_activity": "3.15 km · 30:24 · 9:39/km · HR 148/164",
+      "camp_km": 20.09,
+      "camp_activity_days": 5,
+      "camp_activity_count": 5,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 10.13,
+      "recent_7d_km": 13.28,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 3,
+      "plan_linked_activities": 4,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
@@ -527,10 +527,10 @@
         },
         {
           "week_start": "2026-12-21",
-          "km": 0.0,
-          "activity_days": 0,
+          "km": 3.15,
+          "activity_days": 1,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 0
+          "linked_plan_days": 1
         }
       ]
     },
@@ -11063,6 +11063,21 @@
         "最值得关注的技术优势：全队最高步频（均值 184 spm，91.4% 集中在 181–190 spm，175 以下为 0%）叠加极低垂直振幅（75 mm 优秀）与垂直步幅比 7.93%（良好，粗核 75/950 = 7.89%），触地时间由 12/16 的 259 ms 优化至 244 ms（良好），后程冲刺触地还反而更短（图上尾段压至 ~235 ms）、腾空升至 85–88 ms，展现出色弹跳推进。",
         "按连续完整 1–2 圈对比 4–5 圈（5 圈去中圈第 3 圈）：配速由 5'53.5\"（353.5 s）提速至 5'21\"（321.0 s，-9.2%），步频由 183.0 提至 186.0 spm（+1.6%），步幅由 90.5 拉大至 99.0 cm（+9.4%，第 5 圈 102 cm），心率由 183.5 升至 198.5 bpm（+8.2%）。",
         "下次可复查动作与记录方法：步态经济性已非常出色，当前最该注意的不是提速，而是平时二区轻松跑务必把心率压回 144–165 bpm 真正放松，避免每次都跑成高心率消耗。"
+      ]
+    },
+    {
+      "review_id": "atang-20261223-33190db6c8",
+      "member_id": "atang",
+      "date": "2026-12-23",
+      "plan_id": "wc90-20261223-031",
+      "review_url": "reviews/atang-20261223-33190db6c8.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/ATang/reviews/atang-20261223-33190db6c8.md",
+      "summary": "3.15 km · 30:24 · 9:39/km · HR 148/164；计划：跑休 / 交叉；二区 55.7%",
+      "curated": true,
+      "dynamics_analysis": [
+        "最值得关注的固定技术短板：跨 11/22、12/16、12/20 与本次 12/23 连续 4 次记录，阿汤无论 6'47\" 比赛还是 8'16\" 慢跑，步频始终锁死在 159–163 spm、垂直振幅持续停在 96–100 mm（本次 98 mm 一般）；慢速下步幅缩至 74–77 cm 后，触地时间进一步拉长至 318 ms（较差，比 12/20 的 300 ms 慢 18 ms），腾空仅 53–60 ms，粗核垂直步幅比高达 98 ÷ 750 ≈ 13.1%，属于典型的「低步频 + 纵向弹跳大 + 落地黏滞久」跑姿。",
+        "分段完整性与拆分说明：本次仅有 3 个连续完整公里圈（不足 4 圈，不套用等长前后两组变化率公式），第 4 圈为 0.15 km / 05:37 慢走冷身。纯跑 3 圈内技术指标非常一致：步频 160 -> 160 -> 159 spm、垂直振幅 100 -> 97 -> 98 mm、触地 317 -> 321 -> 318 ms、腾空 60 -> 53 -> 58 ms，说明慢跑本身动作稳定、无疲劳散架，只是固有步频基线偏低。",
+        "下次可复查动作与记录方法：下一次轻松跑打开手机/手表 168 bpm 节拍器或刻意缩小步幅、把重心压低（想象头顶贴天花板、双脚像踩烫地板一样快抬快落），检验步频能否拉到 165–168 spm、触地时间能否压回 295 ms 以内、垂直振幅能否降到 90 mm 以下；跑完主段立即停表，冷身步行单独记录或直接不录，避免拉偏均值与触发 App 腾空统计异常。"
       ]
     },
     {
