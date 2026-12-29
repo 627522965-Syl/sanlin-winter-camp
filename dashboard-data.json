@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:09:26.954605+08:00",
+  "generated_at": "2026-12-29T18:42:05.652865+08:00",
   "timezone": "Asia/Shanghai",
   "camp_start": "2026-11-23",
   "today": "2026-12-29",
@@ -747,14 +747,15 @@
         "basis": "10.00 km 47:27（10K 最佳分段）",
         "basis_type": "正式比赛",
         "vdot": 42.5,
+        "vdot_exact": 42.5416,
         "baseline_vdot": 40.9,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.15 km 49:51（历史截图总用时）",
         "delta_vdot": 1.6,
-        "pred_5k": "22:54",
-        "pred_10k": "47:29",
+        "pred_5k": "22:53",
+        "pred_10k": "47:27",
         "paces": {
-          "E": "5:34/km–6:11/km",
+          "E": "5:34/km–6:10/km",
           "M": "5:11/km",
           "T": "4:51/km",
           "I": "4:27/km"
@@ -785,16 +786,17 @@
         "basis": "10.00 km 50:50（实际确认用时）",
         "basis_type": "正式比赛",
         "vdot": 39.2,
+        "vdot_exact": 39.2441,
         "baseline_vdot": 34.6,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.21 km 57:49（历史截图总用时）",
         "delta_vdot": 4.6,
-        "pred_5k": "24:31",
-        "pred_10k": "50:53",
+        "pred_5k": "24:30",
+        "pred_10k": "50:50",
         "paces": {
-          "E": "5:57/km–6:35/km",
+          "E": "5:56/km–6:35/km",
           "M": "5:32/km",
-          "T": "5:11/km",
+          "T": "5:10/km",
           "I": "4:45/km"
         },
         "percentile": {
@@ -823,12 +825,13 @@
         "basis": "10.00 km 53:44（实际确认用时）",
         "basis_type": "正式比赛",
         "vdot": 36.8,
+        "vdot_exact": 36.7688,
         "baseline_vdot": 31.7,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.01 km 1:01:04（历史截图总用时）",
         "delta_vdot": 5.1,
-        "pred_5k": "25:52",
-        "pred_10k": "53:42",
+        "pred_5k": "25:53",
+        "pred_10k": "53:44",
         "paces": {
           "E": "6:15/km–6:55/km",
           "M": "5:49/km",
@@ -861,17 +864,18 @@
         "basis": "10.00 km 56:20（实际确认用时）",
         "basis_type": "正式比赛",
         "vdot": 34.8,
+        "vdot_exact": 34.7787,
         "baseline_vdot": 34.6,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.18 km 57:37（实测总时长）",
         "delta_vdot": 0.2,
-        "pred_5k": "27:06",
-        "pred_10k": "56:18",
+        "pred_5k": "27:07",
+        "pred_10k": "56:20",
         "paces": {
-          "E": "6:32/km–7:13/km",
+          "E": "6:32/km–7:14/km",
           "M": "6:05/km",
           "T": "5:42/km",
-          "I": "5:13/km"
+          "I": "5:14/km"
         },
         "percentile": {
           "sex": "male",
@@ -899,17 +903,18 @@
         "basis": "5.00 km 29:29（5K 最佳分段）",
         "basis_type": "受控测试等效",
         "vdot": 31.5,
+        "vdot_exact": 31.472,
         "baseline_vdot": 26.8,
         "baseline_date": null,
         "baseline_basis": "10.00 km 1:10:00（实测总时长）",
         "delta_vdot": 4.7,
-        "pred_5k": "29:28",
-        "pred_10k": "1:01:15",
+        "pred_5k": "29:29",
+        "pred_10k": "1:01:18",
         "paces": {
-          "E": "7:03/km–7:48/km",
+          "E": "7:04/km–7:48/km",
           "M": "6:35/km",
           "T": "6:10/km",
-          "I": "5:39/km"
+          "I": "5:40/km"
         },
         "percentile": {
           "sex": "female",
@@ -937,17 +942,18 @@
         "basis": "5.00 km 31:41（5K 最佳分段）",
         "basis_type": "受控测试等效",
         "vdot": 28.9,
+        "vdot_exact": 28.8584,
         "baseline_vdot": 25.0,
         "baseline_date": "2026-11-29",
         "baseline_basis": "5.01 km 35:43（实测总时长）",
         "delta_vdot": 3.9,
-        "pred_5k": "31:39",
-        "pred_10k": "1:05:50",
+        "pred_5k": "31:41",
+        "pred_10k": "1:05:55",
         "paces": {
           "E": "7:33/km–8:20/km",
-          "M": "7:02/km",
+          "M": "7:03/km",
           "T": "6:36/km",
-          "I": "6:03/km"
+          "I": "6:04/km"
         },
         "percentile": {
           "sex": "male",
@@ -975,14 +981,15 @@
         "basis": "10.00 km 1:07:52（10K 最佳分段）",
         "basis_type": "正式比赛",
         "vdot": 27.9,
+        "vdot_exact": 27.869,
         "baseline_vdot": 26.2,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.00 km 1:11:23（10K 基准）",
         "delta_vdot": 1.7,
-        "pred_5k": "32:35",
-        "pred_10k": "1:07:48",
+        "pred_5k": "32:37",
+        "pred_10k": "1:07:52",
         "paces": {
-          "E": "7:45/km–8:33/km",
+          "E": "7:45/km–8:34/km",
           "M": "7:14/km",
           "T": "6:47/km",
           "I": "6:14/km"
@@ -1013,14 +1020,15 @@
         "basis": "10.00 km 1:25:07（实际确认用时）",
         "basis_type": "正式比赛",
         "vdot": 21.1,
+        "vdot_exact": 21.1244,
         "baseline_vdot": 22.2,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.12 km 1:22:49（历史截图总用时）",
         "delta_vdot": -1.1,
-        "pred_5k": "40:52",
-        "pred_10k": "1:25:12",
+        "pred_5k": "40:50",
+        "pred_10k": "1:25:07",
         "paces": {
-          "E": "9:33/km–10:30/km",
+          "E": "9:33/km–10:29/km",
           "M": "8:56/km",
           "T": "8:24/km",
           "I": "7:44/km"
@@ -1052,14 +1060,15 @@
         "basis": "历史参考 · 2026-11-22 10.28 km 1:12:34（历史截图总用时）",
         "basis_type": "历史参考",
         "vdot": 26.6,
+        "vdot_exact": 26.6373,
         "baseline_vdot": 26.6,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.28 km 1:12:34（历史截图总用时）",
         "delta_vdot": null,
-        "pred_5k": "33:53",
-        "pred_10k": "1:10:33",
+        "pred_5k": "33:51",
+        "pred_10k": "1:10:28",
         "paces": {
-          "E": "8:02/km–8:52/km",
+          "E": "8:02/km–8:51/km",
           "M": "7:30/km",
           "T": "7:02/km",
           "I": "6:28/km"
@@ -1069,10 +1078,10 @@
           "sex_cn": "女",
           "age_bracket": "跨年龄段",
           "ref_distance_m": 10000,
-          "beat_percent": 12.3,
-          "top_percent": 87.7,
-          "display_pct": "约 P12.3",
-          "pin_percent": 12.3,
+          "beat_percent": 12.4,
+          "top_percent": 87.6,
+          "display_pct": "约 P12.4",
+          "pin_percent": 12.4,
           "tier": "入门 (Beginner)",
           "tier_tone": "warn",
           "mass_race_avg": null,
@@ -1091,16 +1100,17 @@
         "basis": "历史参考 · 日期待补 5.00 km 46:00（实测总时长）",
         "basis_type": "历史参考",
         "vdot": 18.2,
+        "vdot_exact": 18.1593,
         "baseline_vdot": 18.2,
         "baseline_date": null,
         "baseline_basis": "5.00 km 46:00（实测总时长）",
         "delta_vdot": null,
-        "pred_5k": "45:55",
-        "pred_10k": "1:35:44",
+        "pred_5k": "46:00",
+        "pred_10k": "1:35:53",
         "paces": {
-          "E": "10:38/km–11:38/km",
-          "M": "9:58/km",
-          "T": "9:23/km",
+          "E": "10:39/km–11:39/km",
+          "M": "9:59/km",
+          "T": "9:24/km",
           "I": "8:40/km"
         },
         "percentile": {
@@ -14076,15 +14086,19 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 0.8262,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–2 vs L4–5"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": [
         "mid_run_stop_lap"
@@ -14603,7 +14617,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -15335,7 +15351,8 @@
         "aerobic_decoupling": {
           "value": 8.6329,
           "status": "computed",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "aerobic_decoupling_value": 8.6329,
         "pace_shift_efficiency_ratio": {
@@ -15343,7 +15360,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -15485,7 +15504,8 @@
         "aerobic_decoupling": {
           "value": 5.5306,
           "status": "computed",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "aerobic_decoupling_value": 5.5306,
         "pace_shift_efficiency_ratio": {
@@ -15493,7 +15513,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -15655,7 +15677,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -16067,7 +16091,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -16579,7 +16605,8 @@
         "aerobic_decoupling": {
           "value": 0.7931,
           "status": "computed",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–4 vs L5–8"
         },
         "aerobic_decoupling_value": 0.7931,
         "pace_shift_efficiency_ratio": {
@@ -16792,7 +16819,8 @@
         "aerobic_decoupling": {
           "value": 4.1598,
           "status": "computed",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–3 vs L6–8"
         },
         "aerobic_decoupling_value": 4.1598,
         "pace_shift_efficiency_ratio": {
@@ -16800,7 +16828,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -16852,7 +16882,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -17175,7 +17207,8 @@
         "aerobic_decoupling": {
           "value": 3.7003,
           "status": "computed",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "aerobic_decoupling_value": 3.7003,
         "pace_shift_efficiency_ratio": {
@@ -17183,7 +17216,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -17423,7 +17458,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": []
     },
@@ -17816,7 +17853,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": [
         "trailing_cooldown_walk_lap"
@@ -18063,7 +18102,9 @@
           "status": "not_applicable",
           "unit": "ratio"
         },
-        "seiler_3_zone_split": null
+        "seiler_3_zone_split": {
+          "zone_scheme": "unknown"
+        }
       },
       "quality_flags": [
         "mid_run_stop_lap"
@@ -18709,7 +18750,8 @@
         "aerobic_decoupling": {
           "value": 1.9554,
           "status": "computed",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–3 vs L5–7"
         },
         "aerobic_decoupling_value": 1.9554,
         "pace_shift_efficiency_ratio": {
@@ -18945,13 +18987,15 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 0.9567,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "seiler_3_zone_split": {
           "zone_scheme": "5-zone",
@@ -19542,7 +19586,8 @@
         "aerobic_decoupling": {
           "value": 3.0316,
           "status": "computed",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–6 vs L8–13"
         },
         "aerobic_decoupling_value": 3.0316,
         "pace_shift_efficiency_ratio": {
@@ -20754,13 +20799,15 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 1.0423,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "seiler_3_zone_split": {
           "zone_scheme": "6-zone",
@@ -21371,13 +21418,15 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 1.1361,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "seiler_3_zone_split": {
           "zone_scheme": "6-zone",
@@ -21609,13 +21658,15 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 1.0443,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "seiler_3_zone_split": {
           "zone_scheme": "6-zone",
@@ -22019,13 +22070,15 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 0.7732,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–2 vs L4–5"
         },
         "seiler_3_zone_split": {
           "zone_scheme": "6-zone",
@@ -22988,17 +23041,8 @@
       "summary": "10.00 km · 69:40 · 6:58/km · HR 179/194；计划：西岸 10K；二区 5.2%",
       "curated": true,
       "dynamics_analysis": [
-        "华为前 5 圈平均触地 313 ms，末公里缩到 273 ms；第 9 到第 10 圈步幅 93 → 107 cm、步频 164 → 162、腾空 76 → 98 ms。收尾主要靠步幅放大。平日不需要故意跨大步模仿最后一圈。",
-        "第 1–5 圈与第 6–10 圈各取 5 个整公里。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
-        "步频（步/分） 164 → 163.8（-0.1%）；步幅（cm） 81.2 → 93.4（+15.0%）；垂直振幅（mm） 94.8 → 96.6（+1.9%）。",
-        "触地（ms） 313 → 291（-7.0%）；腾空（ms） 51 → 74.8（+46.7%）。",
-        "华为功率页显示 0 W，但没有有效功率采样，均值与逐圈功率均留空，不据此计算输出变化。",
-        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
-        "第 1 圈：166 / 81 / 94 / 314 / 46；第 2 圈：164 / 78 / 95 / 317 / 47。",
-        "第 3 圈：161 / 82 / 97 / 313 / 56；第 4 圈：164 / 82 / 95 / 312 / 52。",
-        "第 5 圈：165 / 83 / 93 / 309 / 54；第 6 圈：165 / 86 / 94 / 302 / 61。",
-        "第 7 圈：164 / 90 / 95 / 298 / 67；第 8 圈：164 / 91 / 97 / 293 / 72。",
-        "第 9 圈：164 / 93 / 97 / 289 / 76；第 10 圈：162 / 107 / 100 / 273 / 98。"
+        "前后半程力学机制（严格完整 1.00 km，L1–5 vs L6–10）：步频几乎完全停滞（164.0 → 163.8 spm，-0.1%，末公里 5'45\" 甚至掉到 162），全靠步幅暴增（81.2 → 93.4 cm，+15.0%，第 10 圈飙至 107 cm）与腾空激增（51.0 → 74.8 ms，+46.7%）换取提速，触地由 313.0 缩至 291.0 ms（-7.0%，末圈 273 ms），垂直振幅微升（94.8 → 96.6 mm，+1.9%）。华为功率显示 0 W 属未采样，诚实留空不估算。",
+        "教练核心技术处方：你在 11/22（153）→ 12/20（159）→ 本场（164 spm）已经把基础步频稳稳推高了 11 步，非常值得点赞！但后程完全靠「低步频 + 107 cm 大跨步」冲刺会放大股四头肌与膝前制动冲击；接下来恢复后在轻松跑末尾坚持轻快小步短加速，先把 6'30\"–7'00\" 配速段的步频逐步养向 168–172 spm，既省力又护膝。原始逐圈明细见文末可展开附录。"
       ],
       "metrics_v2": {
         "clean_run_summary": {
@@ -23185,13 +23229,15 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 1.0162,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "seiler_3_zone_split": {
           "zone_scheme": "6-zone",
@@ -23221,16 +23267,8 @@
       "summary": "10.00 km · 56:20 · 5:38/km · HR 175/188；计划：西岸 10K；二区 6.7%",
       "curated": true,
       "dynamics_analysis": [
-        "第 8 圈约 42:18 附近有短时变化：圈均 162 步/分，前后分别 184、178；腾空 82 → 120 → 82 ms，功率 358 → 334 → 315 W。第 9 圈频率回升、步幅却由 101 降到 94 cm。先问当时发生了什么，不把它写成一次确认停表。",
-        "第 1–5 圈与第 6–10 圈各取 5 个整公里。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
-        "步频（步/分） 183.2 → 175.2（-4.4%）；步幅（cm） 95.8 → 99（+3.3%）；垂直振幅（mm） 75.4 → 78.4（+4.0%）。",
-        "触地（ms） 245.2 → 248.6（+1.4%）；腾空（ms） 81.4 → 93.8（+15.2%）；功率（W） 342.4 → 347.2（+1.4%）。",
-        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
-        "第 1 圈：186 / 98 / 75 / 241 / 81 / 364；第 2 圈：184 / 96 / 76 / 246 / 79 / 356。",
-        "第 3 圈：178 / 97 / 77 / 246 / 90 / 334；第 4 圈：184 / 95 / 75 / 246 / 79 / 331。",
-        "第 5 圈：184 / 93 / 74 / 247 / 78 / 327；第 6 圈：182 / 99 / 77 / 244 / 85 / 388。",
-        "第 7 圈：184 / 100 / 77 / 243 / 82 / 358；第 8 圈：162 / 101 / 80 / 250 / 120 / 334。",
-        "第 9 圈：178 / 94 / 78 / 254 / 82 / 315；第 10 圈：170 / 101 / 80 / 252 / 100 / 341。"
+        "前后半程力学对照（严格完整 1.00 km，L1–5 vs L6–10，各圈等权）：步频由 183.2 降至 175.2 spm（-4.4%，主因第 8 圈 162 与第 10 圈 170 拉低均值），步幅由 95.8 微增至 99.0 cm（+3.3%），垂直振幅由 75.4 微升至 78.4 mm（+4.0%），触地时间仅微增 3.4 ms（245.2 → 248.6 ms，+1.4%），功率稳在 342.4 → 347.2 W（+1.4%），腾空时间变化（81.4 → 93.8 ms，+15.2%）几乎全由第 8 圈异常 120 ms 与第 10 圈 100 ms 驱动。",
+        "教练技术结论：剔除第 8 圈干扰，高飞前 7 公里跑出了冬训以来最利落的经济跑姿（182–186 spm + 74–77 mm 低振幅 + 241–247 ms 触地），彻底告别了 12/12 与 12/22 步频掉到 162–166 的拖沓感；唯一要注意的是第 9–10 圈疲劳初现时步频略滑向 170–178，湖州赛后程默念「小步快倒、不跨大步」即可把效率稳到底。原始逐圈 6 项明细见文末可展开附录。"
       ],
       "metrics_v2": {
         "clean_run_summary": {
@@ -23417,7 +23455,8 @@
         "aerobic_decoupling": {
           "value": 6.0571,
           "status": "computed",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "aerobic_decoupling_value": 6.0571,
         "pace_shift_efficiency_ratio": {
@@ -23453,16 +23492,8 @@
       "summary": "10.00 km · 48:53 · 4:53/km · HR 141/169；计划：西岸 10K",
       "curated": true,
       "dynamics_analysis": [
-        "第 1 圈 164 步/分、116 cm、触地 264 ms，到第 4 圈 166、127、253；后半步幅没有继续拉长。第 8 圈到 170 步/分，第 10 圈回到 164，触地仍为 246 ms。最后放缓不能简单归咎于触地变长。",
-        "第 1–5 圈与第 6–10 圈各取 5 个整公里。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
-        "步频（步/分） 165.2 → 167.6（+1.5%）；步幅（cm） 122.4 → 121.4（-0.8%）；垂直振幅（mm） 99 → 94.6（-4.4%）。",
-        "触地（ms） 257.8 → 249.4（-3.3%）；腾空（ms） 104.4 → 107.8（+3.3%）；功率（W） 357 → 370（+3.6%）。",
-        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
-        "第 1 圈：164 / 116 / 97 / 264 / 101 / 338；第 2 圈：164 / 122 / 100 / 261 / 104 / 368。",
-        "第 3 圈：164 / 124 / 100 / 258 / 107 / 363；第 4 圈：166 / 127 / 100 / 253 / 107 / 358。",
-        "第 5 圈：168 / 123 / 98 / 253 / 103 / 358；第 6 圈：168 / 121 / 96 / 252 / 105 / 393。",
-        "第 7 圈：168 / 123 / 97 / 250 / 107 / 380；第 8 圈：170 / 121 / 94 / 248 / 104 / 377。",
-        "第 9 圈：168 / 121 / 95 / 251 / 105 / 345；第 10 圈：164 / 121 / 91 / 246 / 118 / 355。"
+        "前后半程动作收紧趋势（严格完整 1.00 km，L1–5 vs L6–10）：步频稳步提升（165.2 → 167.6 spm，+1.5%），步幅高度恒定（122.4 → 121.4 cm，-0.8%），垂直振幅明显降低（99.0 → 94.6 mm，-4.4%），触地时间持续缩短（257.8 → 249.4 ms，-3.3%，末圈 246 ms），腾空微增（104.4 → 107.8 ms，+3.3%），功率稳升（357.0 → 370.0 W，+3.6%）。",
+        "教练动作建议：大步幅（122 cm）跑者最怕后程疲劳导致垂直弹跳变大、触地拖沓，而你恰恰做到了「后程步频更轻快、振幅更低、触地更短」，动作经济性非常成熟；下一步继续稳步把阈值段步频从 167–168 spm 润物细无声地养向 170–172 spm，并在低温赛事佩戴胸带/臂带或提前手腕保暖。原始逐圈明细见文末可展开附录。"
       ],
       "metrics_v2": {
         "clean_run_summary": {
@@ -23690,16 +23721,8 @@
       "summary": "10.00 km · 50:50 · 5:05/km · HR 180/194；计划：西岸 10K；二区 3.8%",
       "curated": true,
       "dynamics_analysis": [
-        "第 8 圈约 40 分钟处步频降至 172 步/分，步幅 114 cm、腾空 106 ms，配速仍是 4′57″。第 9 圈回到 178，触地降到 235 ms。后程加速主要伴随步幅增长和功率增加，不靠强抬步频。",
-        "取第 1–4 圈与第 6–9 圈；第 5 圈居中，第 10 圈仅 0.96 km，均不进两组。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
-        "步频（步/分） 177 → 176（-0.6%）；步幅（cm） 103 → 114.25（+10.9%）；垂直振幅（mm） 83.75 → 88.25（+5.4%）。",
-        "触地（ms） 247 → 239.75（-2.9%）；腾空（ms） 91 → 100.25（+10.2%）；功率（W） 269.75 → 299.25（+10.9%）。",
-        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
-        "第 1 圈：174 / 103 / 83 / 247 / 97 / 262；第 2 圈：178 / 100 / 83 / 249 / 87 / 269。",
-        "第 3 圈：178 / 101 / 83 / 248 / 88 / 266；第 4 圈：178 / 108 / 86 / 244 / 92 / 282。",
-        "第 5 圈：176 / 107 / 86 / 245 / 95 / 283；第 6 圈：178 / 112 / 87 / 239 / 97 / 306。",
-        "第 7 圈：176 / 113 / 89 / 243 / 97 / 288；第 8 圈：172 / 114 / 87 / 242 / 106 / 295。",
-        "第 9 圈：178 / 118 / 90 / 235 / 101 / 308；第 10 圈（0.96 km）：178 / 116 / 88 / 235 / 101 / 306。"
+        "核心提速机制（稳步频 + 大幅扩步幅 + 缩触地）：按严格完整 1.00 km 取第 1–4 圈对比第 6–9 圈（去中圈 L5 与 0.96 km 残圈 L10，各圈等权）：步频几乎恒定（177.0 → 176.0 spm，-0.6%），步幅大幅舒展（103.0 → 114.25 cm，+10.9%，第 9 圈达 118 cm），触地时间压缩（247.0 → 239.75 ms，-2.9%，末两圈 235 ms），腾空增加（91.0 → 100.25 ms，+10.2%），功率抬升（269.75 → 299.25 W，+10.9%），垂直振幅仅随速度自然微升（83.75 → 88.25 mm，+5.4%，垂直步幅比稳在 7.95%）。",
+        "教练动作建议：这种「稳住 176–178 步频、靠核心后蹬自然放大步幅」的模式非常省力成熟；唯一提醒是日常轻松跑不必刻意追求 115+ cm 大步幅，保持放松小步幅（86–95 cm）护膝护小腿即可。原始逐圈 6 项明细见文末可展开附录。"
       ],
       "metrics_v2": {
         "clean_run_summary": {
@@ -23886,13 +23909,15 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 1.0103,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "seiler_3_zone_split": {
           "zone_scheme": "6-zone",
@@ -24055,16 +24080,8 @@
       "summary": "10.00 km · 85:07 · 8:31/km · HR 157/170；计划：西岸 10K；二区 2.5%",
       "curated": true,
       "dynamics_analysis": [
-        "前两圈步频 158、152，步幅 84、80 cm；第 3–10 圈跑走，频率在 126–144 之间变化。第 6 圈腾空 170 ms、第 7 圈 110 ms；跑与走混合时，设备算法和两种动作占比都在变，不能当作弹性提高。",
-        "取第 1–4 圈与第 6–9 圈；第 5 圈居中，第 10 圈仅 0.94 km，均不进两组。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
-        "步频（步/分） 148 → 133（-10.1%）；步幅（cm） 81 → 80.5（-0.6%）；垂直振幅（mm） 76.75 → 71.5（-6.8%）。",
-        "触地（ms） 309.25 → 303.75（-1.8%）；腾空（ms） 96.25 → 147.25（+53.0%）；功率（W） 261 → 229.5（-12.1%）。",
-        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
-        "第 1 圈：158 / 84 / 82 / 296 / 83 / 295；第 2 圈：152 / 80 / 79 / 309 / 85 / 277。",
-        "第 3 圈：142 / 81 / 75 / 314 / 108 / 247；第 4 圈：140 / 79 / 71 / 318 / 109 / 225。",
-        "第 5 圈：134 / 80 / 72 / 306 / 141 / 227；第 6 圈：126 / 80 / 71 / 305 / 170 / 223。",
-        "第 7 圈：142 / 83 / 75 / 311 / 110 / 257；第 8 圈：130 / 82 / 71 / 300 / 161 / 228。",
-        "第 9 圈：134 / 77 / 69 / 299 / 148 / 210；第 10 圈（0.94 km）：144 / 81 / 72 / 295 / 120 / 248。"
+        "跑走专属评价（不按连续跑前后段套公式）：虽然完整 1 km 统计（L1–4 vs L6–9）显示步频下降 -10.1%（148 → 133 spm）、功率下降 -12.1%（261 → 229.5 W），但这本质反映的是后半程步行时间占比自然增加，绝非跑姿崩坏！真正值得点赞的是你的垂直振幅低至 74 mm、末圈重新起跑时触地反缩至全场最短 295 ms。",
+        "B 组专属五维追踪标尺：后续不再只盯总配速，重点追踪五个属于你的硬核进步指标 -- ① 首次转走发生时间（今天约 15:30 / 2 km，下月目标推至 20–25 分钟）；② 跑段与走段比例；③ 转走后呼吸平复所需秒数；④ 后半程是否被迫越来越频繁转走；⑤ 足底、膝盖与次晨体感。原始逐圈明细见文末可展开附录。"
       ],
       "metrics_v2": {
         "clean_run_summary": {
@@ -24287,16 +24304,8 @@
       "summary": "10.00 km · 53:44 · 5:24/km · HR 185/198；计划：西岸 10K；二区 0.6%",
       "curated": true,
       "dynamics_analysis": [
-        "第 5 圈累计约 26:54，步频短降至 186，步幅 91 cm、功率 271 W；第 6 圈回到 192、94 cm、326 W。第 9 圈步频 190，步幅 104 cm、触地 233 ms。后程主要靠每步走得更远，不要再刻意把 190 往上顶。",
-        "取第 1–4 圈与第 6–9 圈；第 5 圈居中，第 10 圈仅 0.96 km，均不进两组。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
-        "步频（步/分） 192 → 191（-0.5%）；步幅（cm） 92.5 → 98.75（+6.8%）；垂直振幅（mm） 71 → 73.75（+3.9%）。",
-        "触地（ms） 238.5 → 235.5（-1.3%）；腾空（ms） 72.75 → 77.75（+6.9%）；功率（W） 288.75 → 319.5（+10.6%）。",
-        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
-        "第 1 圈：194 / 94 / 70 / 234 / 74 / 296；第 2 圈：192 / 91 / 71 / 240 / 71 / 293。",
-        "第 3 圈：190 / 93 / 72 / 240 / 75 / 291；第 4 圈：192 / 92 / 71 / 240 / 71 / 275。",
-        "第 5 圈：186 / 91 / 71 / 242 / 80 / 271；第 6 圈：192 / 94 / 72 / 238 / 74 / 326。",
-        "第 7 圈：192 / 96 / 72 / 236 / 75 / 309；第 8 圈：190 / 101 / 75 / 235 / 80 / 329。",
-        "第 9 圈：190 / 104 / 76 / 233 / 82 / 314；第 10 圈（0.96 km）：190 / 107 / 78 / 231 / 84 / 337。"
+        "核心提速机制（稳步频 + 扩步幅 + 缩触地）：按严格完整 1.00 km 圈取第 1–4 圈对比第 6–9 圈（剔除居中 L5 与仅 0.96 km 的残圈 L10，各圈等权，变化率 =（后组均值 ÷ 前组均值 − 1）× 100%）：步频几乎恒定（192.0 → 191.0 spm，-0.5%），步幅显著拉长（92.5 → 98.75 cm，+6.8%，第 10 圈冲至 107 cm），触地时间同步压缩（238.5 → 235.5 ms，-1.3%，末圈 231 ms），腾空时间增加（72.75 → 77.75 ms，+6.9%），功率大幅抬升（288.75 → 319.5 W，+10.6%），垂直振幅仅微增 2.75 mm（71.0 → 73.75 mm，+3.9%），垂直步幅比稳在 7.61%（粗核 73 ÷ 960 = 7.60%）。",
+        "教练动作建议：你天生 190 spm 高频 + 73 mm 超低垂直振幅 + 237 ms 利落触地已是 S 组极具优势的省力模板，千万不要刻意再把步频往 195–200 硬顶，也不要为了模仿末公里刻意向前跨大步；继续保持髋部放松与后蹬推进，让步幅随速度自然舒展即可。原始逐圈 6 项明细已完整收进下方可展开附录。"
       ],
       "metrics_v2": {
         "clean_run_summary": {
@@ -24483,13 +24492,15 @@
         "aerobic_decoupling": {
           "value": null,
           "status": "pace_shift",
-          "unit": "percent"
+          "unit": "percent",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "aerobic_decoupling_value": null,
         "pace_shift_efficiency_ratio": {
           "value": 1.0281,
           "status": "computed",
-          "unit": "ratio"
+          "unit": "ratio",
+          "basis_laps": "L1–5 vs L6–10"
         },
         "seiler_3_zone_split": {
           "zone_scheme": "6-zone",
@@ -24519,8 +24530,8 @@
       "summary": "3.00 km · 76:26 · HR 129/153",
       "curated": true,
       "dynamics_analysis": [
-        "设备把平均划频、平均划距和总划数都显示为 0，图上却有 25 次/分与 248 cm 的峰值。三项均记为未核实，两个峰值也未必同时出现，不能相乘估算速度。",
-        "缺逐趟计时、池长与有效划数，无法分开转身、滑行和游进；不估算 SWOLF，也不套用跑步触地、功率或前后半程漂移。下次优先记同泳姿的首尾各一组 100 m 与组间休息。"
+        "划水指标未核实边界：Apple Watch 概览把平均划频、平均划距和总划数均显示为 0，但下方曲线页可见最大划频 25 次/分、最大划距 248 cm -- 说明底层平均汇总字段丢失而非没划水，三项均诚实记为未核实，也不把两个非同时出现的峰值相乘估算速度或硬算 SWOLF。",
+        "建立毒老师专属游泳技术追踪法：缺少池长与逐趟计时无法拆解转身、滑行与有效划水，下次泳训只需顺手记下「泳姿 + 池长（25 m / 50 m）+ 首尾各一组 100 m 用时与组休」，即可真正追踪你的水下效率进化。"
       ],
       "metrics_v2": {
         "clean_run_summary": {
@@ -24585,9 +24596,8 @@
       "summary": "4.09 km · 22:26 · 5:29/km · HR 187/200；二区 4.9%",
       "curated": true,
       "dynamics_analysis": [
-        "按连续完整 1–2 圈对比 3–4 圈（各 2 个完整公里，逐圈均值）：配速由 5'24.5\"（324.5 s）略慢至 5'30.0\"（330.0 s，+1.7%），功率由 192.5 W 降至 184.5 W（-4.2%），步幅维持 105.0 cm（0.0%），步频由 175.5 降至 172.5 spm（-1.7%），但心率却由 178.5 跳升至 194.5 bpm（+9.0%），触地时间由 229.5 ms 拉长至 235.5 ms（+2.6%，其中第 4 圈单圈跳至 241 ms）。",
-        "“输出微降但心率大升、末圈步频下滑且触地变长”提示后半程出现明显心肺与下肢神经肌肉疲劳；全节触地均值 232 ms（优秀）与垂直振幅 90 mm（良好，粗核垂直步幅比约 8.49%，非设备直出）说明基础力学形态良好，无需刻意改造跑姿，只需通过降速减少疲劳失形。",
-        "下一次同类平路跑建议取消最后 100 米的极限冲刺，保持最后 3 分钟放松收操，并避免在连续两天里叠加两次高心率跑。"
+        "前后半程疲劳信号清晰可见（严格完整 1.00 km，L1–2 vs L3–4）：配速微慢 +1.7%（5'24.5\" → 5'30.0\"）、功率下滑 -4.2%（192.5 → 184.5 W）、步频下滑 -1.7%（175.5 → 172.5 spm），但心率却大涨 +9.0%（178.5 → 194.5 bpm）、触地时间拉长 +2.6%（229.5 → 235.5 ms，第 4 圈单圈跳至 241 ms）。",
+        "教练技术建议：「输出下降 + 心率大涨 + 末圈触地变长」是典型的心肺与下肢神经肌肉疲劳信号。你的基础跑姿形态本身非常优秀（全程均触地仅 232 ms），**完全不需要刻意改造跑姿**，只要把速度慢下来压住心率，动作就能一直保持轻盈不易变形；同时取消最后 100 米极限冲刺，改为最后 3 分钟慢跑放松收操。"
       ],
       "metrics_v2": {
         "clean_run_summary": {
