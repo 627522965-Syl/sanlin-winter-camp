@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:47:58.795194+08:00",
+  "generated_at": "2026-12-29T14:01:49.435308+08:00",
   "timezone": "Asia/Shanghai",
   "camp_start": "2026-11-23",
   "today": "2026-12-29",
@@ -14,15 +14,15 @@
       "member_id": "xiaozhu",
       "alias": "小朱",
       "group": "B",
-      "latest_activity_date": "2026-12-22",
-      "latest_activity": "5.00 km · 43:13 · 8:39/km",
-      "camp_km": 5.0,
-      "camp_activity_days": 1,
-      "camp_activity_count": 1,
+      "latest_activity_date": "2026-12-27",
+      "latest_activity": "10.00 km · 85:07 · 8:31/km · HR 157/170",
+      "camp_km": 15.0,
+      "camp_activity_days": 2,
+      "camp_activity_count": 2,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 0.0,
+      "recent_7d_km": 10.0,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 1,
+      "plan_linked_activities": 2,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
@@ -61,10 +61,10 @@
         },
         {
           "week_start": "2026-12-21",
-          "km": 5.0,
-          "activity_days": 1,
+          "km": 15.0,
+          "activity_days": 2,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 1
+          "linked_plan_days": 2
         },
         {
           "week_start": "2026-12-28",
@@ -76,22 +76,86 @@
       ]
     },
     {
-      "member_id": "huizi",
-      "alias": "晖子",
-      "group": "S+",
-      "latest_activity_date": "2026-12-20",
-      "latest_activity": "10.12 km · 48:07 · 4:45/km · HR 132/147",
-      "camp_km": 53.56,
-      "camp_activity_days": 18,
-      "camp_activity_count": 32,
+      "member_id": "wencong",
+      "alias": "文聪",
+      "group": "A",
+      "latest_activity_date": "2026-12-28",
+      "latest_activity": "4.09 km · 22:26 · 5:29/km · HR 187/200",
+      "camp_km": 7.22,
+      "camp_activity_days": 2,
+      "camp_activity_count": 2,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 0.0,
+      "recent_7d_km": 7.22,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 5,
+      "plan_linked_activities": 0,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
-        "最近训练距今9天",
+        "无恢复数据",
+        "无RPE",
+        "无活动ID"
+      ],
+      "weekly": [
+        {
+          "week_start": "2026-11-23",
+          "km": null,
+          "activity_days": 0,
+          "unquantified_activity_count": 0,
+          "linked_plan_days": 0
+        },
+        {
+          "week_start": "2026-11-30",
+          "km": null,
+          "activity_days": 0,
+          "unquantified_activity_count": 0,
+          "linked_plan_days": 0
+        },
+        {
+          "week_start": "2026-12-07",
+          "km": null,
+          "activity_days": 0,
+          "unquantified_activity_count": 0,
+          "linked_plan_days": 0
+        },
+        {
+          "week_start": "2026-12-14",
+          "km": null,
+          "activity_days": 0,
+          "unquantified_activity_count": 0,
+          "linked_plan_days": 0
+        },
+        {
+          "week_start": "2026-12-21",
+          "km": 3.13,
+          "activity_days": 1,
+          "unquantified_activity_count": 0,
+          "linked_plan_days": 0
+        },
+        {
+          "week_start": "2026-12-28",
+          "km": 4.09,
+          "activity_days": 1,
+          "unquantified_activity_count": 0,
+          "linked_plan_days": 0
+        }
+      ]
+    },
+    {
+      "member_id": "huizi",
+      "alias": "晖子",
+      "group": "S+",
+      "latest_activity_date": "2026-12-27",
+      "latest_activity": "10.00 km · 48:53 · 4:53/km · HR 141/169",
+      "camp_km": 63.56,
+      "camp_activity_days": 19,
+      "camp_activity_count": 33,
+      "camp_unquantified_activity_count": 0,
+      "recent_7d_km": 10.0,
+      "recent_7d_unquantified_activity_count": 0,
+      "plan_linked_activities": 6,
+      "recovery_records": 0,
+      "latest_recovery_date": null,
+      "data_gaps": [
         "无恢复数据",
         "无RPE",
         "无活动ID"
@@ -127,10 +191,10 @@
         },
         {
           "week_start": "2026-12-21",
-          "km": null,
-          "activity_days": 0,
+          "km": 10.0,
+          "activity_days": 1,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 0
+          "linked_plan_days": 1
         },
         {
           "week_start": "2026-12-28",
@@ -145,15 +209,15 @@
       "member_id": "yangbin",
       "alias": "杨斌",
       "group": "S",
-      "latest_activity_date": "2026-12-22",
-      "latest_activity": "5.00 km · 28:02 · 5:36/km · HR 191/202",
-      "camp_km": 66.61,
-      "camp_activity_days": 11,
-      "camp_activity_count": 15,
+      "latest_activity_date": "2026-12-27",
+      "latest_activity": "10.00 km · 53:44 · 5:24/km · HR 185/198",
+      "camp_km": 76.61,
+      "camp_activity_days": 12,
+      "camp_activity_count": 16,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 0.0,
+      "recent_7d_km": 10.0,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 8,
+      "plan_linked_activities": 9,
       "recovery_records": 3,
       "latest_recovery_date": "2026-12-10",
       "data_gaps": [
@@ -192,10 +256,10 @@
         },
         {
           "week_start": "2026-12-21",
-          "km": 5.0,
-          "activity_days": 1,
+          "km": 15.0,
+          "activity_days": 2,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 1
+          "linked_plan_days": 2
         },
         {
           "week_start": "2026-12-28",
@@ -210,11 +274,11 @@
       "member_id": "dulaoshi",
       "alias": "毒老师",
       "group": "S+",
-      "latest_activity_date": "2026-12-22",
-      "latest_activity": "5.01 km · 29:39 · 5:55/km · HR 177/192",
+      "latest_activity_date": "2026-12-28",
+      "latest_activity": "3.00 km · 76:26 · HR 129/153",
       "camp_km": 15.79,
-      "camp_activity_days": 11,
-      "camp_activity_count": 15,
+      "camp_activity_days": 12,
+      "camp_activity_count": 16,
       "camp_unquantified_activity_count": 0,
       "recent_7d_km": 0.0,
       "recent_7d_unquantified_activity_count": 0,
@@ -265,7 +329,7 @@
         {
           "week_start": "2026-12-28",
           "km": null,
-          "activity_days": 0,
+          "activity_days": 1,
           "unquantified_activity_count": 0,
           "linked_plan_days": 0
         }
@@ -406,16 +470,16 @@
     {
       "member_id": "manzi",
       "alias": "蛮子",
-      "group": "S",
-      "latest_activity_date": "2026-12-22",
-      "latest_activity": "4.12 km · 21:52 · 5:18/km · HR 174/189",
-      "camp_km": 37.54,
-      "camp_activity_days": 5,
-      "camp_activity_count": 7,
+      "group": "S+",
+      "latest_activity_date": "2026-12-27",
+      "latest_activity": "10.00 km · 50:50 · 5:05/km · HR 180/194",
+      "camp_km": 47.54,
+      "camp_activity_days": 6,
+      "camp_activity_count": 8,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 0.0,
+      "recent_7d_km": 10.0,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 5,
+      "plan_linked_activities": 6,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
@@ -454,10 +518,10 @@
         },
         {
           "week_start": "2026-12-21",
-          "km": 4.12,
-          "activity_days": 1,
+          "km": 14.12,
+          "activity_days": 2,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 1
+          "linked_plan_days": 2
         },
         {
           "week_start": "2026-12-28",
@@ -537,15 +601,15 @@
       "member_id": "atang",
       "alias": "阿汤",
       "group": "A",
-      "latest_activity_date": "2026-12-23",
-      "latest_activity": "3.15 km · 30:24 · 9:39/km · HR 148/164",
-      "camp_km": 20.09,
-      "camp_activity_days": 5,
-      "camp_activity_count": 5,
+      "latest_activity_date": "2026-12-27",
+      "latest_activity": "10.00 km · 69:40 · 6:58/km · HR 179/194",
+      "camp_km": 30.09,
+      "camp_activity_days": 6,
+      "camp_activity_count": 6,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 3.15,
+      "recent_7d_km": 13.15,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 4,
+      "plan_linked_activities": 5,
       "recovery_records": 0,
       "latest_recovery_date": null,
       "data_gaps": [
@@ -584,10 +648,10 @@
         },
         {
           "week_start": "2026-12-21",
-          "km": 3.15,
-          "activity_days": 1,
+          "km": 13.15,
+          "activity_days": 2,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 1
+          "linked_plan_days": 2
         },
         {
           "week_start": "2026-12-28",
@@ -602,15 +666,15 @@
       "member_id": "gaofei",
       "alias": "高飞",
       "group": "S",
-      "latest_activity_date": "2026-12-23",
-      "latest_activity": "7.00 km · 48:08 · 6:52/km · HR 160/187",
-      "camp_km": 55.07,
-      "camp_activity_days": 10,
-      "camp_activity_count": 18,
+      "latest_activity_date": "2026-12-27",
+      "latest_activity": "10.00 km · 56:20 · 5:38/km · HR 175/188",
+      "camp_km": 65.07,
+      "camp_activity_days": 11,
+      "camp_activity_count": 19,
       "camp_unquantified_activity_count": 0,
-      "recent_7d_km": 7.0,
+      "recent_7d_km": 17.0,
       "recent_7d_unquantified_activity_count": 0,
-      "plan_linked_activities": 7,
+      "plan_linked_activities": 8,
       "recovery_records": 100,
       "latest_recovery_date": "2026-12-07",
       "data_gaps": [
@@ -648,10 +712,10 @@
         },
         {
           "week_start": "2026-12-21",
-          "km": 12.0,
-          "activity_days": 2,
+          "km": 22.0,
+          "activity_days": 3,
           "unquantified_activity_count": 0,
-          "linked_plan_days": 2
+          "linked_plan_days": 3
         },
         {
           "week_start": "2026-12-28",
@@ -670,7 +734,7 @@
       "VDOT 跑力采用 Jack Daniels & Jimmy Gilbert（1979）氧气消耗方程，由 5K / 10K 距离与用时估算等效跑力及训练配速；受控测试等效值不等同于全力比赛成绩。",
       "百分位基于 Running Level 同性别跨年龄段跑者分级锚点（P5/P20/P50/P80/P95）的近似估算，并非全部同龄人口统计。锚点外仅标注范围，不外推精确百分位。",
       "5K 参考 RunRepeat 美国 20–29 岁赛事均时（男 33:19 / 女 38:44）；10K 参考 Running Level 跨年龄段同性别 10K 分级中位（男 48:28 / 女 56:14），不是赛事均时。",
-      "受控测试、口述计时、补正距离及疼痛等干扰按记录单独标注；历史参考并非最新实测，配速预测需匹配耐力储备与天气路况。"
+      "本轮优先采用正式比赛或受控测试中等效跑力最高的一次，同值取较新日期；无正式记录才参考口述计时。补正距离及疼痛等干扰按记录单独标注；历史参考并非最新实测，配速预测需匹配耐力储备与天气路况。"
     ],
     "members": [
       {
@@ -680,7 +744,7 @@
         "status": "tested",
         "status_label": "12-20 实测",
         "test_date": "2026-12-20",
-        "basis": "10.00 km 47:27（10K 基准）",
+        "basis": "10.00 km 47:27（10K 最佳分段）",
         "basis_type": "正式比赛",
         "vdot": 42.5,
         "baseline_vdot": 40.9,
@@ -714,76 +778,76 @@
       {
         "member_id": "manzi",
         "alias": "蛮子",
-        "group": "S",
+        "group": "S+",
         "status": "tested",
-        "status_label": "12-22 实测",
-        "test_date": "2026-12-22",
-        "basis": "5.00 km 27:22（实际确认用时）",
-        "basis_type": "受控测试等效",
-        "vdot": 34.4,
+        "status_label": "12-27 实测",
+        "test_date": "2026-12-27",
+        "basis": "10.00 km 50:50（实际确认用时）",
+        "basis_type": "正式比赛",
+        "vdot": 39.2,
         "baseline_vdot": 34.6,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.21 km 57:49（历史截图总用时）",
-        "delta_vdot": -0.2,
-        "pred_5k": "27:22",
-        "pred_10k": "56:52",
+        "delta_vdot": 4.6,
+        "pred_5k": "24:31",
+        "pred_10k": "50:53",
         "paces": {
-          "E": "6:35/km–7:17/km",
-          "M": "6:08/km",
-          "T": "5:45/km",
-          "I": "5:16/km"
+          "E": "5:57/km–6:35/km",
+          "M": "5:32/km",
+          "T": "5:11/km",
+          "I": "4:45/km"
         },
         "percentile": {
           "sex": "male",
           "sex_cn": "男",
           "age_bracket": "跨年龄段",
-          "ref_distance_m": 5000,
-          "beat_percent": 16.3,
-          "top_percent": 83.7,
-          "display_pct": "约 P16.3",
-          "pin_percent": 16.3,
-          "tier": "入门 (Beginner)",
-          "tier_tone": "warn",
-          "mass_race_avg": "33:19",
-          "mass_note": "不慢于 美国 20–29 岁 5K 赛事均时（33:19）"
+          "ref_distance_m": 10000,
+          "beat_percent": 40.9,
+          "top_percent": 59.1,
+          "display_pct": "约 P40.9",
+          "pin_percent": 40.9,
+          "tier": "初阶 (Novice)",
+          "tier_tone": "ok",
+          "mass_race_avg": null,
+          "mass_note": "参考 Running Level 跨年龄段同性别 10K 分级中位（48:28）"
         },
-        "caveat": "补正晚开表 +05:30"
+        "caveat": null
       },
       {
         "member_id": "yangbin",
         "alias": "杨斌",
         "group": "S",
         "status": "tested",
-        "status_label": "12-22 实测",
-        "test_date": "2026-12-22",
-        "basis": "5.00 km 27:58（5K 最佳分段）",
-        "basis_type": "受控测试等效",
-        "vdot": 33.5,
+        "status_label": "12-27 实测",
+        "test_date": "2026-12-27",
+        "basis": "10.00 km 53:44（实际确认用时）",
+        "basis_type": "正式比赛",
+        "vdot": 36.8,
         "baseline_vdot": 31.7,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.01 km 1:01:04（历史截图总用时）",
-        "delta_vdot": 1.8,
-        "pred_5k": "27:59",
-        "pred_10k": "58:09",
+        "delta_vdot": 5.1,
+        "pred_5k": "25:52",
+        "pred_10k": "53:42",
         "paces": {
-          "E": "6:44/km–7:26/km",
-          "M": "6:16/km",
-          "T": "5:52/km",
-          "I": "5:23/km"
+          "E": "6:15/km–6:55/km",
+          "M": "5:49/km",
+          "T": "5:27/km",
+          "I": "5:00/km"
         },
         "percentile": {
           "sex": "male",
           "sex_cn": "男",
           "age_bracket": "跨年龄段",
-          "ref_distance_m": 5000,
-          "beat_percent": 14.2,
-          "top_percent": 85.8,
-          "display_pct": "约 P14.2",
-          "pin_percent": 14.2,
-          "tier": "入门 (Beginner)",
-          "tier_tone": "warn",
-          "mass_race_avg": "33:19",
-          "mass_note": "不慢于 美国 20–29 岁 5K 赛事均时（33:19）"
+          "ref_distance_m": 10000,
+          "beat_percent": 29.7,
+          "top_percent": 70.3,
+          "display_pct": "约 P29.7",
+          "pin_percent": 29.7,
+          "tier": "初阶 (Novice)",
+          "tier_tone": "ok",
+          "mass_race_avg": null,
+          "mass_note": "参考 Running Level 跨年龄段同性别 10K 分级中位（48:28）"
         },
         "caveat": null
       },
@@ -792,38 +856,38 @@
         "alias": "高飞",
         "group": "S",
         "status": "tested",
-        "status_label": "12-22 实测",
-        "test_date": "2026-12-22",
-        "basis": "5.00 km 28:37（实测总时长）",
-        "basis_type": "受控测试等效",
-        "vdot": 32.6,
+        "status_label": "12-27 实测",
+        "test_date": "2026-12-27",
+        "basis": "10.00 km 56:20（实际确认用时）",
+        "basis_type": "正式比赛",
+        "vdot": 34.8,
         "baseline_vdot": 34.6,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.18 km 57:37（实测总时长）",
-        "delta_vdot": -2.0,
-        "pred_5k": "28:38",
-        "pred_10k": "59:30",
+        "delta_vdot": 0.2,
+        "pred_5k": "27:06",
+        "pred_10k": "56:18",
         "paces": {
-          "E": "6:52/km–7:36/km",
-          "M": "6:24/km",
-          "T": "6:00/km",
-          "I": "5:30/km"
+          "E": "6:32/km–7:13/km",
+          "M": "6:05/km",
+          "T": "5:42/km",
+          "I": "5:13/km"
         },
         "percentile": {
           "sex": "male",
           "sex_cn": "男",
           "age_bracket": "跨年龄段",
-          "ref_distance_m": 5000,
-          "beat_percent": 12.0,
-          "top_percent": 88.0,
-          "display_pct": "约 P12.0",
-          "pin_percent": 12.0,
+          "ref_distance_m": 10000,
+          "beat_percent": 19.8,
+          "top_percent": 80.2,
+          "display_pct": "约 P19.8",
+          "pin_percent": 19.8,
           "tier": "入门 (Beginner)",
           "tier_tone": "warn",
-          "mass_race_avg": "33:19",
-          "mass_note": "不慢于 美国 20–29 岁 5K 赛事均时（33:19）"
+          "mass_race_avg": null,
+          "mass_note": "参考 Running Level 跨年龄段同性别 10K 分级中位（48:28）"
         },
-        "caveat": "疼痛反馈：双脚前脚掌因穿偏大不合脚新袜子反复横向摩擦磨出水泡，赛中至少停下系了 5 次鞋带。"
+        "caveat": null
       },
       {
         "member_id": "dulaoshi",
@@ -908,7 +972,7 @@
         "status": "tested",
         "status_label": "12-20 实测",
         "test_date": "2026-12-20",
-        "basis": "10.00 km 1:07:52（10K 基准）",
+        "basis": "10.00 km 1:07:52（10K 最佳分段）",
         "basis_type": "正式比赛",
         "vdot": 27.9,
         "baseline_vdot": 26.2,
@@ -944,38 +1008,38 @@
         "alias": "小朱",
         "group": "B",
         "status": "tested",
-        "status_label": "12-22 实测",
-        "test_date": "2026-12-22",
-        "basis": "5.00 km 43:13（实测总时长）",
-        "basis_type": "无表口述",
-        "vdot": 19.7,
+        "status_label": "12-27 实测",
+        "test_date": "2026-12-27",
+        "basis": "10.00 km 1:25:07（实际确认用时）",
+        "basis_type": "正式比赛",
+        "vdot": 21.1,
         "baseline_vdot": 22.2,
         "baseline_date": "2026-11-22",
         "baseline_basis": "10.12 km 1:22:49（历史截图总用时）",
-        "delta_vdot": -2.5,
-        "pred_5k": "43:09",
-        "pred_10k": "1:29:58",
+        "delta_vdot": -1.1,
+        "pred_5k": "40:52",
+        "pred_10k": "1:25:12",
         "paces": {
-          "E": "10:03/km–11:01/km",
-          "M": "9:24/km",
-          "T": "8:51/km",
-          "I": "8:09/km"
+          "E": "9:33/km–10:30/km",
+          "M": "8:56/km",
+          "T": "8:24/km",
+          "I": "7:44/km"
         },
         "percentile": {
           "sex": "male",
           "sex_cn": "男",
           "age_bracket": "跨年龄段",
-          "ref_distance_m": 5000,
+          "ref_distance_m": 10000,
           "beat_percent": null,
           "top_percent": null,
           "display_pct": "< P5（低于入门线）",
           "pin_percent": 2.5,
           "tier": "低于入门线",
           "tier_tone": "muted",
-          "mass_race_avg": "33:19",
-          "mass_note": "距 美国 20–29 岁 5K 赛事均时（33:19） 差 9.9 分钟"
+          "mass_race_avg": null,
+          "mass_note": "参考 Running Level 跨年龄段同性别 10K 分级中位（48:28）"
         },
-        "caveat": "无个人手表记录，保留口述成绩 43:13"
+        "caveat": null
       },
       {
         "member_id": "wangting",
@@ -1054,10 +1118,2087 @@
           "mass_note": "距 美国 20–29 岁 5K 赛事均时（33:19） 差 12.7 分钟"
         },
         "caveat": "本轮尚未测试，历史成绩仅供参考。"
+      },
+      {
+        "member_id": "wencong",
+        "alias": "文聪",
+        "group": "A",
+        "status": "missing",
+        "status_label": "待本轮测试",
+        "test_date": null,
+        "basis": "暂无有效 5K/10K 基准",
+        "basis_type": "未实测",
+        "vdot": null,
+        "baseline_vdot": null,
+        "baseline_date": null,
+        "baseline_basis": null,
+        "delta_vdot": null,
+        "pred_5k": "—",
+        "pred_10k": "—",
+        "paces": {},
+        "percentile": null,
+        "caveat": "完成有效 5K 或 10K 测试后再估算跑力和同性别百分位。"
       }
     ]
   },
   "group_sessions": [
+    {
+      "date": "2026-12-27",
+      "planned_session_id": "wc90-20261227-035",
+      "title": "西岸 10K",
+      "details": "S+ 西岸 10K；二区 LSD / 稳态测试；未赛 10 点后 · 二区 60′；S 西岸 10K；二区 LSD / 稳态测试；未赛 10 点后 · 50–55′；A 西岸 10K；二区 LSD 完赛优先；未赛 10 点后 · 二区 45′；B 西岸 10K；跑走完赛 · 呼吸可控；未赛 10 点后 · 35–40′",
+      "participants": [
+        {
+          "member_id": "atang",
+          "alias": "阿汤",
+          "group": "A",
+          "records": [
+            {
+              "date": "2026-12-27",
+              "start_time_local": "2026-12-27T08:25:00+08:00",
+              "type": "running",
+              "name": "上海西岸 10K（1:09:40 · 连续两周参赛）",
+              "session_role": "race_10k_back_to_back",
+              "planned_session_id": "wc90-20261227-035",
+              "device": "HUAWEI WATCH GT 4",
+              "source": "队长上传辣堡 App 截图（HUAWEI WATCH GT 4，8 张）及范围说明",
+              "distance_m": 10000,
+              "actual_confirmed_distance_m": 10000,
+              "duration_sec": 4180,
+              "actual_confirmed_duration_sec": 4180,
+              "pace_sec_km": 418,
+              "fastest_km_pace_sec": 345,
+              "avg_hr_bpm": 179,
+              "max_hr_bpm": 194,
+              "avg_cadence_spm": 164,
+              "max_cadence_spm": 167,
+              "avg_stride_cm": 87,
+              "max_stride_cm": 131,
+              "avg_vertical_oscillation_mm": 95,
+              "avg_ground_contact_time_ms": 303,
+              "avg_flight_time_ms": 62,
+              "avg_power_w": null,
+              "power_status": "screenshot_displays_zero_unverified",
+              "elevation_gain_m": 36,
+              "elevation_loss_m": 37,
+              "calories_kcal": 721,
+              "temperature_c": 2,
+              "humidity_percent": 26,
+              "weather_condition": "晴天",
+              "training_effect": {
+                "vo2max_displayed": 33,
+                "aerobic": 4.2,
+                "anaerobic": 5.0
+              },
+              "zone_count": 6,
+              "zone2_comparable_to_team": true,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "label": "积极恢复",
+                  "range": "< 139",
+                  "duration_sec": 10,
+                  "share_percent": 0.2
+                },
+                {
+                  "zone": 2,
+                  "label": "有氧耐力",
+                  "range": "139~159",
+                  "duration_sec": 215,
+                  "share_percent": 5.2
+                },
+                {
+                  "zone": 3,
+                  "label": "有氧动力",
+                  "range": "160~173",
+                  "duration_sec": 1170,
+                  "share_percent": 28.1
+                },
+                {
+                  "zone": 4,
+                  "label": "乳酸阈值",
+                  "range": "174~178",
+                  "duration_sec": 210,
+                  "share_percent": 5.0
+                },
+                {
+                  "zone": 5,
+                  "label": "无氧耐力",
+                  "range": "179~187",
+                  "duration_sec": 690,
+                  "share_percent": 16.6
+                },
+                {
+                  "zone": 6,
+                  "label": "无氧动力",
+                  "range": "> 187",
+                  "duration_sec": 1870,
+                  "share_percent": 44.9
+                }
+              ],
+              "best_segments": [
+                {
+                  "distance_km": 1,
+                  "range": "9.00–10.00 km",
+                  "time_display": "05:45",
+                  "duration_sec": 345
+                },
+                {
+                  "distance_km": 3,
+                  "range": "7.00–10.00 km",
+                  "time_display": "18:50",
+                  "duration_sec": 1130
+                },
+                {
+                  "distance_km": 5,
+                  "range": "5.00–10.00 km",
+                  "time_display": "32:31",
+                  "duration_sec": 1951
+                },
+                {
+                  "distance_km": 10,
+                  "range": "0.00–10.00 km",
+                  "time_display": "1:09:40",
+                  "duration_sec": 4180
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "duration_sec": 441,
+                  "pace_sec": 441,
+                  "avg_hr_bpm": 152,
+                  "max_hr_bpm": 166,
+                  "elevation_gain_m": 0,
+                  "elevation_loss_m": 0,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 166,
+                  "avg_stride_cm": 81,
+                  "avg_vertical_oscillation_mm": 94,
+                  "avg_ground_contact_time_ms": 314,
+                  "avg_flight_time_ms": 46
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "duration_sec": 465,
+                  "pace_sec": 465,
+                  "avg_hr_bpm": 164,
+                  "max_hr_bpm": 168,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 2,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 78,
+                  "avg_vertical_oscillation_mm": 95,
+                  "avg_ground_contact_time_ms": 317,
+                  "avg_flight_time_ms": 47
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "duration_sec": 447,
+                  "pace_sec": 447,
+                  "avg_hr_bpm": 168,
+                  "max_hr_bpm": 174,
+                  "elevation_gain_m": 4,
+                  "elevation_loss_m": 5,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 161,
+                  "avg_stride_cm": 82,
+                  "avg_vertical_oscillation_mm": 97,
+                  "avg_ground_contact_time_ms": 313,
+                  "avg_flight_time_ms": 56
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "duration_sec": 441,
+                  "pace_sec": 441,
+                  "avg_hr_bpm": 177,
+                  "max_hr_bpm": 184,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 4,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 82,
+                  "avg_vertical_oscillation_mm": 95,
+                  "avg_ground_contact_time_ms": 312,
+                  "avg_flight_time_ms": 52
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 1.0,
+                  "duration_sec": 435,
+                  "pace_sec": 435,
+                  "avg_hr_bpm": 184,
+                  "max_hr_bpm": 188,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 8,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 165,
+                  "avg_stride_cm": 83,
+                  "avg_vertical_oscillation_mm": 93,
+                  "avg_ground_contact_time_ms": 309,
+                  "avg_flight_time_ms": 54
+                },
+                {
+                  "lap": 6,
+                  "distance_km": 1.0,
+                  "duration_sec": 418,
+                  "pace_sec": 418,
+                  "avg_hr_bpm": 188,
+                  "max_hr_bpm": 190,
+                  "elevation_gain_m": 8,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 165,
+                  "avg_stride_cm": 86,
+                  "avg_vertical_oscillation_mm": 94,
+                  "avg_ground_contact_time_ms": 302,
+                  "avg_flight_time_ms": 61
+                },
+                {
+                  "lap": 7,
+                  "distance_km": 1.0,
+                  "duration_sec": 403,
+                  "pace_sec": 403,
+                  "avg_hr_bpm": 190,
+                  "max_hr_bpm": 192,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 8,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 90,
+                  "avg_vertical_oscillation_mm": 95,
+                  "avg_ground_contact_time_ms": 298,
+                  "avg_flight_time_ms": 67
+                },
+                {
+                  "lap": 8,
+                  "distance_km": 1.0,
+                  "duration_sec": 398,
+                  "pace_sec": 398,
+                  "avg_hr_bpm": 191,
+                  "max_hr_bpm": 194,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 4,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 91,
+                  "avg_vertical_oscillation_mm": 97,
+                  "avg_ground_contact_time_ms": 293,
+                  "avg_flight_time_ms": 72
+                },
+                {
+                  "lap": 9,
+                  "distance_km": 1.0,
+                  "duration_sec": 387,
+                  "pace_sec": 387,
+                  "avg_hr_bpm": 191,
+                  "max_hr_bpm": 193,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 7,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 93,
+                  "avg_vertical_oscillation_mm": 97,
+                  "avg_ground_contact_time_ms": 289,
+                  "avg_flight_time_ms": 76
+                },
+                {
+                  "lap": 10,
+                  "distance_km": 1.0,
+                  "duration_sec": 345,
+                  "pace_sec": 345,
+                  "avg_hr_bpm": 190,
+                  "max_hr_bpm": 192,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 0,
+                  "avg_power_w": null,
+                  "avg_cadence_spm": 162,
+                  "avg_stride_cm": 107,
+                  "avg_vertical_oscillation_mm": 100,
+                  "avg_ground_contact_time_ms": 273,
+                  "avg_flight_time_ms": 98
+                }
+              ],
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-27/01-overview.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-27/02-pace-zones.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-27/03-laps-detail.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-27/04-laps-form.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-27/05-best-pace.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-27/06-heart-rate-training-effect.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-27/07-cadence-dynamics.png",
+                "Fitness/WinterCamp/Athletes/ATang/raw/2026-12-27/08-elevation-ground-contact.png"
+              ],
+              "five_k_splits": [
+                "0–5 km 37:09 (7'26\"/km)",
+                "5–10 km 32:31 (6'30\"/km)"
+              ],
+              "status": "observed_screenshot_activity",
+              "pain": null,
+              "split_duration_sum_sec": 4180,
+              "split_timing_note": "分段显示时长与累计时间分别保留，不从配速重建圈时。",
+              "hr_zone_source": "辣堡 App 截图",
+              "pain_feedback": null,
+              "timing_basis": "verified_screenshot_race_scope",
+              "event_name": "上海西岸 10K",
+              "official_chip_time_sec": null,
+              "raw_displayed_power_w": 0,
+              "rpe": null,
+              "notes": "HUAWEI 概览 1:09:43，最佳 10 km 1:09:40。保留原始 4,183 秒，以最佳段核定的 4,180 秒作为基准。 华为表功率显示 0 W，未核实，保存为空；未提供跨设备功率标定。",
+              "raw_recorded_duration_sec": 4183,
+              "start_time_precision": "minute",
+              "hr_zone_scheme": "HUAWEI_6_ZONE",
+              "zone2_share_percent": 5.2,
+              "_review_id": "atang-20261227-6a7d2a59e9"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        },
+        {
+          "member_id": "gaofei",
+          "alias": "高飞",
+          "group": "S",
+          "records": [
+            {
+              "date": "2026-12-27",
+              "start_time_local": "2026-12-27T08:21:00+08:00",
+              "type": "running",
+              "name": "上海西岸 10K（56:20 · 稳态完赛）",
+              "session_role": "race_10k_controlled",
+              "planned_session_id": "wc90-20261227-035",
+              "device": "Garmin Forerunner 955",
+              "source": "队长上传辣堡 App 截图（Garmin Forerunner 955，8 张）",
+              "distance_m": 10000,
+              "actual_confirmed_distance_m": 10000,
+              "duration_sec": 3380,
+              "actual_confirmed_duration_sec": 3380,
+              "pace_sec_km": 338,
+              "fastest_km_pace_sec": 313,
+              "avg_hr_bpm": 175,
+              "max_hr_bpm": 188,
+              "avg_cadence_spm": 180,
+              "max_cadence_spm": 189,
+              "avg_stride_cm": 97,
+              "max_stride_cm": 129,
+              "avg_vertical_oscillation_mm": 77,
+              "vertical_ratio_percent": 7.94,
+              "avg_ground_contact_time_ms": 247,
+              "avg_flight_time_ms": 88,
+              "avg_power_w": 344,
+              "max_power_w": 549,
+              "elevation_gain_m": 46,
+              "elevation_loss_m": 45,
+              "calories_kcal": 808,
+              "temperature_c": 0,
+              "humidity_percent": 41,
+              "weather_condition": "晴天",
+              "zone_count": 6,
+              "zone2_comparable_to_team": true,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "label": "积极恢复",
+                  "range": "< 146",
+                  "duration_sec": 50,
+                  "share_percent": 1.5
+                },
+                {
+                  "zone": 2,
+                  "label": "有氧耐力",
+                  "range": "146~168",
+                  "duration_sec": 226,
+                  "share_percent": 6.7
+                },
+                {
+                  "zone": 3,
+                  "label": "有氧动力",
+                  "range": "169~183",
+                  "duration_sec": 2968,
+                  "share_percent": 87.7
+                },
+                {
+                  "zone": 4,
+                  "label": "乳酸阈值",
+                  "range": "184~188",
+                  "duration_sec": 138,
+                  "share_percent": 4.1
+                },
+                {
+                  "zone": 5,
+                  "label": "无氧耐力",
+                  "range": "189~199",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 6,
+                  "label": "无氧动力",
+                  "range": "> 199",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                }
+              ],
+              "best_segments": [
+                {
+                  "distance_km": 0.4,
+                  "range": "9.55–9.95 km",
+                  "time_display": "01:56",
+                  "duration_sec": 116
+                },
+                {
+                  "distance_km": 0.8,
+                  "range": "6.46–7.26 km",
+                  "time_display": "04:09",
+                  "duration_sec": 249
+                },
+                {
+                  "distance_km": 1,
+                  "range": "6.29–7.29 km",
+                  "time_display": "05:13",
+                  "duration_sec": 313
+                },
+                {
+                  "distance_km": 3,
+                  "range": "4.62–7.62 km",
+                  "time_display": "16:22",
+                  "duration_sec": 982
+                },
+                {
+                  "distance_km": 5,
+                  "range": "2.62–7.62 km",
+                  "time_display": "27:39",
+                  "duration_sec": 1659
+                },
+                {
+                  "distance_km": 10,
+                  "range": "0.00–10.00 km",
+                  "time_display": "56:20",
+                  "duration_sec": 3380
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "duration_sec": 319,
+                  "pace_sec": 320,
+                  "avg_hr_bpm": 162,
+                  "max_hr_bpm": 173,
+                  "elevation_gain_m": 4,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 364,
+                  "calories_kcal": 74,
+                  "avg_cadence_spm": 186,
+                  "avg_stride_cm": 98,
+                  "avg_vertical_oscillation_mm": 75,
+                  "avg_ground_contact_time_ms": 241,
+                  "avg_flight_time_ms": 81
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "duration_sec": 336,
+                  "pace_sec": 337,
+                  "avg_hr_bpm": 172,
+                  "max_hr_bpm": 176,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 356,
+                  "calories_kcal": 80,
+                  "avg_cadence_spm": 184,
+                  "avg_stride_cm": 96,
+                  "avg_vertical_oscillation_mm": 76,
+                  "avg_ground_contact_time_ms": 246,
+                  "avg_flight_time_ms": 79
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "duration_sec": 334,
+                  "pace_sec": 335,
+                  "avg_hr_bpm": 174,
+                  "max_hr_bpm": 181,
+                  "elevation_gain_m": 3,
+                  "elevation_loss_m": 6,
+                  "avg_power_w": 334,
+                  "calories_kcal": 80,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 97,
+                  "avg_vertical_oscillation_mm": 77,
+                  "avg_ground_contact_time_ms": 246,
+                  "avg_flight_time_ms": 90
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "duration_sec": 337,
+                  "pace_sec": 337,
+                  "avg_hr_bpm": 174,
+                  "max_hr_bpm": 180,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 5,
+                  "avg_power_w": 331,
+                  "calories_kcal": 80,
+                  "avg_cadence_spm": 184,
+                  "avg_stride_cm": 95,
+                  "avg_vertical_oscillation_mm": 75,
+                  "avg_ground_contact_time_ms": 246,
+                  "avg_flight_time_ms": 79
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 1.0,
+                  "duration_sec": 343,
+                  "pace_sec": 344,
+                  "avg_hr_bpm": 174,
+                  "max_hr_bpm": 179,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 10,
+                  "avg_power_w": 327,
+                  "calories_kcal": 81,
+                  "avg_cadence_spm": 184,
+                  "avg_stride_cm": 93,
+                  "avg_vertical_oscillation_mm": 74,
+                  "avg_ground_contact_time_ms": 247,
+                  "avg_flight_time_ms": 78
+                },
+                {
+                  "lap": 6,
+                  "distance_km": 1.0,
+                  "duration_sec": 332,
+                  "pace_sec": 333,
+                  "avg_hr_bpm": 179,
+                  "max_hr_bpm": 183,
+                  "elevation_gain_m": 14,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 388,
+                  "calories_kcal": 82,
+                  "avg_cadence_spm": 182,
+                  "avg_stride_cm": 99,
+                  "avg_vertical_oscillation_mm": 77,
+                  "avg_ground_contact_time_ms": 244,
+                  "avg_flight_time_ms": 85
+                },
+                {
+                  "lap": 7,
+                  "distance_km": 1.0,
+                  "duration_sec": 320,
+                  "pace_sec": 321,
+                  "avg_hr_bpm": 178,
+                  "max_hr_bpm": 183,
+                  "elevation_gain_m": 0,
+                  "elevation_loss_m": 10,
+                  "avg_power_w": 358,
+                  "calories_kcal": 77,
+                  "avg_cadence_spm": 184,
+                  "avg_stride_cm": 100,
+                  "avg_vertical_oscillation_mm": 77,
+                  "avg_ground_contact_time_ms": 243,
+                  "avg_flight_time_ms": 82
+                },
+                {
+                  "lap": 8,
+                  "distance_km": 1.0,
+                  "duration_sec": 355,
+                  "pace_sec": 356,
+                  "avg_hr_bpm": 178,
+                  "max_hr_bpm": 185,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 5,
+                  "avg_power_w": 334,
+                  "calories_kcal": 85,
+                  "avg_cadence_spm": 162,
+                  "avg_stride_cm": 101,
+                  "avg_vertical_oscillation_mm": 80,
+                  "avg_ground_contact_time_ms": 250,
+                  "avg_flight_time_ms": 120
+                },
+                {
+                  "lap": 9,
+                  "distance_km": 1.0,
+                  "duration_sec": 348,
+                  "pace_sec": 349,
+                  "avg_hr_bpm": 176,
+                  "max_hr_bpm": 180,
+                  "elevation_gain_m": 3,
+                  "elevation_loss_m": 7,
+                  "avg_power_w": 315,
+                  "calories_kcal": 83,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 94,
+                  "avg_vertical_oscillation_mm": 78,
+                  "avg_ground_contact_time_ms": 254,
+                  "avg_flight_time_ms": 82
+                },
+                {
+                  "lap": 10,
+                  "distance_km": 1.0,
+                  "duration_sec": 348,
+                  "pace_sec": 349,
+                  "avg_hr_bpm": 182,
+                  "max_hr_bpm": 188,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 2,
+                  "avg_power_w": 341,
+                  "calories_kcal": 86,
+                  "avg_cadence_spm": 170,
+                  "avg_stride_cm": 101,
+                  "avg_vertical_oscillation_mm": 80,
+                  "avg_ground_contact_time_ms": 252,
+                  "avg_flight_time_ms": 100
+                }
+              ],
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-27/01-overview.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-27/02-laps-pace.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-27/03-heart-rate-cadence.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-27/04-running-dynamics.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-27/05-power-elevation.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-27/06-laps-detail.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-27/07-laps-form.png",
+                "Fitness/WinterCamp/Athletes/GaoFei/raw/2026-12-27/08-best-pace.png"
+              ],
+              "five_k_splits": [
+                "0–5 km 27:51 (5'34\"/km)",
+                "5–10 km 28:26 (5'41\"/km)"
+              ],
+              "status": "observed_screenshot_activity",
+              "pain": null,
+              "split_duration_sum_sec": 3372,
+              "split_timing_note": "分段显示时长与累计时间分别保留，不从配速重建圈时。",
+              "hr_zone_source": "辣堡 App 截图",
+              "pain_feedback": null,
+              "timing_basis": "verified_screenshot_race_scope",
+              "event_name": "上海西岸 10K",
+              "official_chip_time_sec": null,
+              "rpe": null,
+              "notes": "计时依据为最佳 10 km 与总览 56:20；5 km 页两段合计 56:17，相差 3 秒。第 8 圈 42:18 为定位提示，不是该圈结束时间。 第 8 圈 162 步/分是圈均值，不代表整圈都保持该频率。5.76 km 迎新与湖州赛前不从单次姿态数据倒推恢复。",
+              "start_time_precision": "minute",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "zone2_share_percent": 6.7,
+              "_review_id": "gaofei-20261227-5f3e0f4a58"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        },
+        {
+          "member_id": "huizi",
+          "alias": "晖子",
+          "group": "S+",
+          "records": [
+            {
+              "date": "2026-12-27",
+              "start_time_local": "2026-12-27T08:19:00+08:00",
+              "type": "running",
+              "name": "上海西岸 10K（48:53 · 前 10 公里控速）",
+              "session_role": "race_10k_controlled",
+              "planned_session_id": "wc90-20261227-035",
+              "device": "Garmin Forerunner 255",
+              "source": "队长上传辣堡 App 截图（Garmin Forerunner 255，8 张）及范围说明",
+              "scope_note": "本次数据处理范围为前 10.00 km 跑步（48:53 / 4'53\"/km，10 圈累计 48:52）；最后 0.72 km 走路段（11:28，16'02\"/km，82 spm）仅保留在原始截图（10.72 km / 1:00:21）中，不纳入本次主赛计算或看板统计。",
+              "distance_m": 10000,
+              "actual_confirmed_distance_m": 10000,
+              "raw_recorded_distance_m": 10720,
+              "duration_sec": 2933,
+              "actual_confirmed_duration_sec": 2933,
+              "raw_recorded_duration_sec": 3621,
+              "pace_sec_km": 293,
+              "fastest_km_pace_sec": 272,
+              "avg_hr_bpm": 141,
+              "max_hr_bpm": 169,
+              "hr_data_quality": "suspect_low_winter_optical_drop",
+              "avg_cadence_spm": 167,
+              "raw_overall_cadence_spm": 150,
+              "max_cadence_spm": 178,
+              "avg_stride_cm": 122,
+              "raw_overall_stride_cm": 116,
+              "max_stride_cm": 133,
+              "avg_vertical_oscillation_mm": 96.8,
+              "raw_overall_vertical_oscillation_mm": 91,
+              "vertical_ratio_percent": 8.04,
+              "avg_ground_contact_time_ms": 254,
+              "avg_power_w": 364,
+              "raw_overall_power_w": 308,
+              "max_power_w": 481,
+              "elevation_gain_m": 33,
+              "elevation_loss_m": 32,
+              "raw_overview_elevation_gain_m": 31,
+              "calories_kcal": 625,
+              "raw_overall_calories_kcal": 700,
+              "temperature_c": 0,
+              "humidity_percent": 37,
+              "weather_condition": "晴天",
+              "zone_count": 6,
+              "zone2_comparable_to_team": false,
+              "hr_zone_note": "心率区间截图包含末段 11:28 走路（全活动 1:00:21），且 0°C 冬季低温腕式光电心率早期读数偏低（前 2 km 仅 123–131 bpm），强度需结合配速与赛程上下文解读。",
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "label": "积极恢复",
+                  "range": "< 143",
+                  "duration_sec": 1962,
+                  "share_percent": 54.2
+                },
+                {
+                  "zone": 2,
+                  "label": "有氧耐力",
+                  "range": "143~164",
+                  "duration_sec": 1620,
+                  "share_percent": 44.7
+                },
+                {
+                  "zone": 3,
+                  "label": "有氧动力",
+                  "range": "165~178",
+                  "duration_sec": 40,
+                  "share_percent": 1.1
+                },
+                {
+                  "zone": 4,
+                  "label": "乳酸阈值",
+                  "range": "179~183",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 5,
+                  "label": "无氧耐力",
+                  "range": "184~193",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 6,
+                  "label": "无氧动力",
+                  "range": "> 193",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                }
+              ],
+              "best_segments": [
+                {
+                  "distance_km": 0.4,
+                  "range": "9.51–9.91 km",
+                  "time_display": "01:42",
+                  "duration_sec": 102
+                },
+                {
+                  "distance_km": 0.8,
+                  "range": "9.14–9.94 km",
+                  "time_display": "03:34",
+                  "duration_sec": 214
+                },
+                {
+                  "distance_km": 1,
+                  "range": "8.94–9.94 km",
+                  "time_display": "04:32",
+                  "duration_sec": 272
+                },
+                {
+                  "distance_km": 3,
+                  "range": "6.94–9.94 km",
+                  "time_display": "14:13",
+                  "duration_sec": 853
+                },
+                {
+                  "distance_km": 5,
+                  "range": "4.94–9.94 km",
+                  "time_display": "23:52",
+                  "duration_sec": 1432
+                },
+                {
+                  "distance_km": 10,
+                  "range": "0.00–10.00 km",
+                  "time_display": "48:53",
+                  "duration_sec": 2933
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "duration_sec": 310,
+                  "pace_sec": 311,
+                  "avg_hr_bpm": 123,
+                  "max_hr_bpm": 133,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 338,
+                  "calories_kcal": 60,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 116,
+                  "avg_vertical_oscillation_mm": 97,
+                  "avg_ground_contact_time_ms": 264,
+                  "avg_flight_time_ms": 101
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "duration_sec": 300,
+                  "pace_sec": 300,
+                  "avg_hr_bpm": 131,
+                  "max_hr_bpm": 140,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 368,
+                  "calories_kcal": 61,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 122,
+                  "avg_vertical_oscillation_mm": 100,
+                  "avg_ground_contact_time_ms": 261,
+                  "avg_flight_time_ms": 104
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "duration_sec": 290,
+                  "pace_sec": 290,
+                  "avg_hr_bpm": 134,
+                  "max_hr_bpm": 141,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 4,
+                  "avg_power_w": 363,
+                  "calories_kcal": 60,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 124,
+                  "avg_vertical_oscillation_mm": 100,
+                  "avg_ground_contact_time_ms": 258,
+                  "avg_flight_time_ms": 107
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "duration_sec": 283,
+                  "pace_sec": 284,
+                  "avg_hr_bpm": 139,
+                  "max_hr_bpm": 144,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 2,
+                  "avg_power_w": 358,
+                  "calories_kcal": 60,
+                  "avg_cadence_spm": 166,
+                  "avg_stride_cm": 127,
+                  "avg_vertical_oscillation_mm": 100,
+                  "avg_ground_contact_time_ms": 253,
+                  "avg_flight_time_ms": 107
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 1.0,
+                  "duration_sec": 288,
+                  "pace_sec": 288,
+                  "avg_hr_bpm": 144,
+                  "max_hr_bpm": 151,
+                  "elevation_gain_m": 7,
+                  "elevation_loss_m": 7,
+                  "avg_power_w": 358,
+                  "calories_kcal": 64,
+                  "avg_cadence_spm": 168,
+                  "avg_stride_cm": 123,
+                  "avg_vertical_oscillation_mm": 98,
+                  "avg_ground_contact_time_ms": 253,
+                  "avg_flight_time_ms": 103
+                },
+                {
+                  "lap": 6,
+                  "distance_km": 1.0,
+                  "duration_sec": 292,
+                  "pace_sec": 293,
+                  "avg_hr_bpm": 146,
+                  "max_hr_bpm": 155,
+                  "elevation_gain_m": 8,
+                  "elevation_loss_m": 2,
+                  "avg_power_w": 393,
+                  "calories_kcal": 65,
+                  "avg_cadence_spm": 168,
+                  "avg_stride_cm": 121,
+                  "avg_vertical_oscillation_mm": 96,
+                  "avg_ground_contact_time_ms": 252,
+                  "avg_flight_time_ms": 105
+                },
+                {
+                  "lap": 7,
+                  "distance_km": 1.0,
+                  "duration_sec": 286,
+                  "pace_sec": 287,
+                  "avg_hr_bpm": 146,
+                  "max_hr_bpm": 152,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 5,
+                  "avg_power_w": 380,
+                  "calories_kcal": 63,
+                  "avg_cadence_spm": 168,
+                  "avg_stride_cm": 123,
+                  "avg_vertical_oscillation_mm": 97,
+                  "avg_ground_contact_time_ms": 250,
+                  "avg_flight_time_ms": 107
+                },
+                {
+                  "lap": 8,
+                  "distance_km": 1.0,
+                  "duration_sec": 289,
+                  "pace_sec": 289,
+                  "avg_hr_bpm": 148,
+                  "max_hr_bpm": 155,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 3,
+                  "avg_power_w": 377,
+                  "calories_kcal": 63,
+                  "avg_cadence_spm": 170,
+                  "avg_stride_cm": 121,
+                  "avg_vertical_oscillation_mm": 94,
+                  "avg_ground_contact_time_ms": 248,
+                  "avg_flight_time_ms": 104
+                },
+                {
+                  "lap": 9,
+                  "distance_km": 1.0,
+                  "duration_sec": 291,
+                  "pace_sec": 292,
+                  "avg_hr_bpm": 146,
+                  "max_hr_bpm": 153,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 6,
+                  "avg_power_w": 345,
+                  "calories_kcal": 62,
+                  "avg_cadence_spm": 168,
+                  "avg_stride_cm": 121,
+                  "avg_vertical_oscillation_mm": 95,
+                  "avg_ground_contact_time_ms": 251,
+                  "avg_flight_time_ms": 105
+                },
+                {
+                  "lap": 10,
+                  "distance_km": 1.0,
+                  "duration_sec": 298,
+                  "pace_sec": 299,
+                  "avg_hr_bpm": 152,
+                  "max_hr_bpm": 169,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 355,
+                  "calories_kcal": 67,
+                  "avg_cadence_spm": 164,
+                  "avg_stride_cm": 121,
+                  "avg_vertical_oscillation_mm": 91,
+                  "avg_ground_contact_time_ms": 246,
+                  "avg_flight_time_ms": 118
+                }
+              ],
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-27/01-overview.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-27/02-pace-zones.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-27/03-heart-rate-cadence.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-27/04-running-dynamics.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-27/05-power-elevation.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-27/06-laps-detail.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-27/07-laps-form.png",
+                "Fitness/WinterCamp/Athletes/HuiZi/raw/2026-12-27/08-best-pace.png"
+              ],
+              "five_k_splits": [
+                "0–5 km 24:33 (4'55\"/km)",
+                "5–10 km 24:19 (4'52\"/km)"
+              ],
+              "status": "observed_screenshot_activity",
+              "pain": null,
+              "hr_zone_scope": "full_record_including_walk",
+              "split_duration_sum_sec": 2927,
+              "split_timing_note": "分段显示时长与累计时间分别保留，不从配速重建圈时。",
+              "hr_zone_source": "辣堡 App 截图",
+              "pain_feedback": null,
+              "timing_basis": "verified_screenshot_race_scope",
+              "event_name": "上海西岸 10K",
+              "official_chip_time_sec": null,
+              "raw_hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "label": "积极恢复",
+                  "range": "< 143",
+                  "duration_sec": 1962,
+                  "share_percent": 54.2
+                },
+                {
+                  "zone": 2,
+                  "label": "有氧耐力",
+                  "range": "143~164",
+                  "duration_sec": 1620,
+                  "share_percent": 44.7
+                },
+                {
+                  "zone": 3,
+                  "label": "有氧动力",
+                  "range": "165~178",
+                  "duration_sec": 40,
+                  "share_percent": 1.1
+                },
+                {
+                  "zone": 4,
+                  "label": "乳酸阈值",
+                  "range": "179~183",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 5,
+                  "label": "无氧耐力",
+                  "range": "184~193",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 6,
+                  "label": "无氧动力",
+                  "range": "> 193",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                }
+              ],
+              "rpe": null,
+              "notes": "只取前 10.00 km。10.72 km / 1:00:21 中第 11 圈 0.72 km、11:28、82 步/分是赛后步行，已剔除。第 10 圈累计 48:52，最佳 10 km 显示 48:53。 平均心率 141 及分区来自设备；全记录分区不可移作纯跑步，前段低读疑似低温光电偏差，不能据此认定低负荷。",
+              "start_time_precision": "minute",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "primary_hr_zone_label": "积极恢复",
+              "primary_hr_zone_share_percent": 54.2,
+              "_review_id": "huizi-20261227-63ef47f408"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        },
+        {
+          "member_id": "manzi",
+          "alias": "蛮子",
+          "group": "S+",
+          "records": [
+            {
+              "date": "2026-12-27",
+              "start_time_local": "2026-12-27T08:22:00+08:00",
+              "type": "running",
+              "name": "上海西岸 10K（50:50 · 后程提速 PB）",
+              "session_role": "race_10k_pb",
+              "planned_session_id": "wc90-20261227-035",
+              "device": "Garmin Forerunner 255",
+              "source": "队长上传辣堡 App 截图（Garmin Forerunner 255，9 张）及范围说明",
+              "scope_note": "10.00 km 正式赛事，概览显示 10.00 km / 50:50（5'05\"/km），保留 Garmin 分段合计原始距离 9.96 km / 50:53（5'06\"/km）。",
+              "distance_m": 10000,
+              "actual_confirmed_distance_m": 10000,
+              "raw_splits_distance_m": 9960,
+              "duration_sec": 3050,
+              "actual_confirmed_duration_sec": 3050,
+              "raw_splits_duration_sec": 3053,
+              "pace_sec_km": 305,
+              "fastest_km_pace_sec": 278,
+              "avg_hr_bpm": 180,
+              "max_hr_bpm": 194,
+              "avg_cadence_spm": 176,
+              "max_cadence_spm": 183,
+              "avg_stride_cm": 109,
+              "max_stride_cm": 131,
+              "avg_vertical_oscillation_mm": 86,
+              "vertical_ratio_percent": 7.95,
+              "avg_ground_contact_time_ms": 243,
+              "avg_flight_time_ms": 95,
+              "avg_power_w": 286,
+              "max_power_w": 510,
+              "elevation_gain_m": 27,
+              "elevation_loss_m": 28,
+              "calories_kcal": 611,
+              "temperature_c": 2,
+              "humidity_percent": 26,
+              "weather_condition": "晴天",
+              "zone_count": 6,
+              "zone2_comparable_to_team": true,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "label": "积极恢复",
+                  "range": "< 138",
+                  "duration_sec": 8,
+                  "share_percent": 0.3
+                },
+                {
+                  "zone": 2,
+                  "label": "有氧耐力",
+                  "range": "138~158",
+                  "duration_sec": 117,
+                  "share_percent": 3.8
+                },
+                {
+                  "zone": 3,
+                  "label": "有氧动力",
+                  "range": "159~172",
+                  "duration_sec": 562,
+                  "share_percent": 18.4
+                },
+                {
+                  "zone": 4,
+                  "label": "乳酸阈值",
+                  "range": "173~177",
+                  "duration_sec": 462,
+                  "share_percent": 15.1
+                },
+                {
+                  "zone": 5,
+                  "label": "无氧耐力",
+                  "range": "178~186",
+                  "duration_sec": 1041,
+                  "share_percent": 34.1
+                },
+                {
+                  "zone": 6,
+                  "label": "无氧动力",
+                  "range": "> 186",
+                  "duration_sec": 863,
+                  "share_percent": 28.3
+                }
+              ],
+              "best_segments": [
+                {
+                  "distance_km": 0.4,
+                  "range": "7.87–8.27 km",
+                  "time_display": "01:46",
+                  "duration_sec": 106
+                },
+                {
+                  "distance_km": 0.8,
+                  "range": "7.76–8.56 km",
+                  "time_display": "03:39",
+                  "duration_sec": 219
+                },
+                {
+                  "distance_km": 1,
+                  "range": "7.73–8.73 km",
+                  "time_display": "04:38",
+                  "duration_sec": 278
+                },
+                {
+                  "distance_km": 3,
+                  "range": "6.95–9.95 km",
+                  "time_display": "14:24",
+                  "duration_sec": 864
+                },
+                {
+                  "distance_km": 5,
+                  "range": "4.95–9.95 km",
+                  "time_display": "24:22",
+                  "duration_sec": 1462
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "duration_sec": 320,
+                  "pace_sec": 321,
+                  "avg_hr_bpm": 160,
+                  "max_hr_bpm": 172,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 0,
+                  "avg_power_w": 262,
+                  "calories_kcal": 58,
+                  "avg_cadence_spm": 174,
+                  "avg_stride_cm": 103,
+                  "avg_vertical_oscillation_mm": 83,
+                  "avg_ground_contact_time_ms": 247,
+                  "avg_flight_time_ms": 97
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "duration_sec": 333,
+                  "pace_sec": 334,
+                  "avg_hr_bpm": 173,
+                  "max_hr_bpm": 181,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 269,
+                  "calories_kcal": 63,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 100,
+                  "avg_vertical_oscillation_mm": 83,
+                  "avg_ground_contact_time_ms": 249,
+                  "avg_flight_time_ms": 87
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "duration_sec": 326,
+                  "pace_sec": 327,
+                  "avg_hr_bpm": 173,
+                  "max_hr_bpm": 181,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 5,
+                  "avg_power_w": 266,
+                  "calories_kcal": 62,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 101,
+                  "avg_vertical_oscillation_mm": 83,
+                  "avg_ground_contact_time_ms": 248,
+                  "avg_flight_time_ms": 88
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "duration_sec": 310,
+                  "pace_sec": 310,
+                  "avg_hr_bpm": 178,
+                  "max_hr_bpm": 187,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 3,
+                  "avg_power_w": 282,
+                  "calories_kcal": 61,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 108,
+                  "avg_vertical_oscillation_mm": 86,
+                  "avg_ground_contact_time_ms": 244,
+                  "avg_flight_time_ms": 92
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 1.0,
+                  "duration_sec": 311,
+                  "pace_sec": 312,
+                  "avg_hr_bpm": 179,
+                  "max_hr_bpm": 184,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 6,
+                  "avg_power_w": 283,
+                  "calories_kcal": 62,
+                  "avg_cadence_spm": 176,
+                  "avg_stride_cm": 107,
+                  "avg_vertical_oscillation_mm": 86,
+                  "avg_ground_contact_time_ms": 245,
+                  "avg_flight_time_ms": 95
+                },
+                {
+                  "lap": 6,
+                  "distance_km": 1.0,
+                  "duration_sec": 297,
+                  "pace_sec": 297,
+                  "avg_hr_bpm": 184,
+                  "max_hr_bpm": 188,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 306,
+                  "calories_kcal": 61,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 112,
+                  "avg_vertical_oscillation_mm": 87,
+                  "avg_ground_contact_time_ms": 239,
+                  "avg_flight_time_ms": 97
+                },
+                {
+                  "lap": 7,
+                  "distance_km": 1.0,
+                  "duration_sec": 298,
+                  "pace_sec": 299,
+                  "avg_hr_bpm": 183,
+                  "max_hr_bpm": 187,
+                  "elevation_gain_m": 0,
+                  "elevation_loss_m": 5,
+                  "avg_power_w": 288,
+                  "calories_kcal": 61,
+                  "avg_cadence_spm": 176,
+                  "avg_stride_cm": 113,
+                  "avg_vertical_oscillation_mm": 89,
+                  "avg_ground_contact_time_ms": 243,
+                  "avg_flight_time_ms": 97
+                },
+                {
+                  "lap": 8,
+                  "distance_km": 1.0,
+                  "duration_sec": 297,
+                  "pace_sec": 297,
+                  "avg_hr_bpm": 187,
+                  "max_hr_bpm": 191,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 4,
+                  "avg_power_w": 295,
+                  "calories_kcal": 62,
+                  "avg_cadence_spm": 172,
+                  "avg_stride_cm": 114,
+                  "avg_vertical_oscillation_mm": 87,
+                  "avg_ground_contact_time_ms": 242,
+                  "avg_flight_time_ms": 106
+                },
+                {
+                  "lap": 9,
+                  "distance_km": 1.0,
+                  "duration_sec": 283,
+                  "pace_sec": 283,
+                  "avg_hr_bpm": 191,
+                  "max_hr_bpm": 192,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 3,
+                  "avg_power_w": 308,
+                  "calories_kcal": 61,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 118,
+                  "avg_vertical_oscillation_mm": 90,
+                  "avg_ground_contact_time_ms": 235,
+                  "avg_flight_time_ms": 101
+                },
+                {
+                  "lap": 10,
+                  "distance_km": 0.96,
+                  "duration_sec": 272,
+                  "pace_sec": 284,
+                  "avg_hr_bpm": 192,
+                  "max_hr_bpm": 194,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 306,
+                  "calories_kcal": 60,
+                  "avg_cadence_spm": 178,
+                  "avg_stride_cm": 116,
+                  "avg_vertical_oscillation_mm": 88,
+                  "avg_ground_contact_time_ms": 235,
+                  "avg_flight_time_ms": 101
+                }
+              ],
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/01-overview.png",
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/02-best-pace.png",
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/03-laps-detail.png",
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/04-laps-form.png",
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/05-pace-heart-rate.png",
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/06-heart-rate-cadence.png",
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/07-running-dynamics.png",
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/08-power-elevation.png",
+                "Fitness/WinterCamp/Athletes/ManZi/raw/2026-12-27/09-ground-contact-flight.png"
+              ],
+              "five_k_splits": [
+                "0–5 km 26:43 (5'21\"/km)",
+                "5–9.96 km 24:09 (4'50\"/km)"
+              ],
+              "status": "observed_screenshot_activity",
+              "pain": null,
+              "split_duration_sum_sec": 3047,
+              "split_timing_note": "分段显示时长与累计时间分别保留，不从配速重建圈时。",
+              "hr_zone_source": "辣堡 App 截图",
+              "pain_feedback": null,
+              "timing_basis": "verified_screenshot_race_scope",
+              "event_name": "上海西岸 10K",
+              "official_chip_time_sec": null,
+              "rpe": null,
+              "notes": "概览 10.00 km / 50:50，分段页 9.96 km / 50:53；末圈 0.96 km 只展示。前后分段与概览并非同一计时口径。 Garmin 第 8 圈只有圈均值，约 40 分钟是定位区间，无法确认是转弯、拥堵还是短暂调整。",
+              "start_time_precision": "minute",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "zone2_share_percent": 3.8,
+              "_review_id": "manzi-20261227-8305e0043d"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        },
+        {
+          "member_id": "xiaozhu",
+          "alias": "小朱",
+          "group": "B",
+          "records": [
+            {
+              "date": "2026-12-27",
+              "start_time_local": "2026-12-27T08:25:00+08:00",
+              "type": "running",
+              "name": "上海西岸 10K（1:25:07 · 跑走完赛）",
+              "session_role": "race_10k_run_walk",
+              "planned_session_id": "wc90-20261227-035",
+              "device": "Garmin Forerunner 255",
+              "source": "队长上传辣堡 App 截图（Garmin Forerunner 255，9 张）及范围说明",
+              "scope_note": "10.00 km 正式赛事，完赛用时 1:25:07（8'31\"/km），保留 Garmin 分段原始距离 9.94 km（8'33\"/km），不将 9.94 km 视为未完成 10 公里。",
+              "distance_m": 10000,
+              "actual_confirmed_distance_m": 10000,
+              "raw_recorded_distance_m": 9940,
+              "duration_sec": 5107,
+              "actual_confirmed_duration_sec": 5107,
+              "pace_sec_km": 511,
+              "fastest_km_pace_sec": 447,
+              "avg_hr_bpm": 157,
+              "max_hr_bpm": 170,
+              "avg_cadence_spm": 140,
+              "max_cadence_spm": 164,
+              "avg_stride_cm": 81,
+              "max_stride_cm": 94,
+              "avg_vertical_oscillation_mm": 74,
+              "vertical_ratio_percent": 9.28,
+              "avg_ground_contact_time_ms": 306,
+              "avg_flight_time_ms": 107,
+              "avg_power_w": 242,
+              "max_power_w": 471,
+              "elevation_gain_m": 32,
+              "elevation_loss_m": 34,
+              "calories_kcal": 929,
+              "temperature_c": 2,
+              "humidity_percent": 36,
+              "weather_condition": "晴天",
+              "zone_count": 6,
+              "zone2_comparable_to_team": true,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "label": "积极恢复",
+                  "range": "< 124",
+                  "duration_sec": 0,
+                  "share_percent": 0.0
+                },
+                {
+                  "zone": 2,
+                  "label": "有氧耐力",
+                  "range": "124~140",
+                  "duration_sec": 127,
+                  "share_percent": 2.5
+                },
+                {
+                  "zone": 3,
+                  "label": "有氧动力",
+                  "range": "141~151",
+                  "duration_sec": 782,
+                  "share_percent": 15.3
+                },
+                {
+                  "zone": 4,
+                  "label": "乳酸阈值",
+                  "range": "152~155",
+                  "duration_sec": 1078,
+                  "share_percent": 21.1
+                },
+                {
+                  "zone": 5,
+                  "label": "无氧耐力",
+                  "range": "156~163",
+                  "duration_sec": 2510,
+                  "share_percent": 49.1
+                },
+                {
+                  "zone": 6,
+                  "label": "无氧动力",
+                  "range": "> 163",
+                  "duration_sec": 611,
+                  "share_percent": 12.0
+                }
+              ],
+              "best_segments": [
+                {
+                  "distance_km": 0.4,
+                  "range": "0.53–0.93 km",
+                  "time_display": "02:57",
+                  "duration_sec": 177
+                },
+                {
+                  "distance_km": 0.8,
+                  "range": "0.20–1.00 km",
+                  "time_display": "05:58",
+                  "duration_sec": 358
+                },
+                {
+                  "distance_km": 1,
+                  "range": "0.00–1.00 km",
+                  "time_display": "07:28",
+                  "duration_sec": 448
+                },
+                {
+                  "distance_km": 1.6,
+                  "range": "0.00–1.60 km",
+                  "time_display": "12:06",
+                  "duration_sec": 726
+                },
+                {
+                  "distance_km": 3,
+                  "range": "0.00–3.00 km",
+                  "time_display": "24:10",
+                  "duration_sec": 1450
+                },
+                {
+                  "distance_km": 5,
+                  "range": "0.00–5.00 km",
+                  "time_display": "41:42",
+                  "duration_sec": 2502
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "duration_sec": 447,
+                  "pace_sec": 447,
+                  "avg_hr_bpm": 150,
+                  "max_hr_bpm": 164,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 295,
+                  "calories_kcal": 85,
+                  "avg_cadence_spm": 158,
+                  "avg_stride_cm": 84,
+                  "avg_vertical_oscillation_mm": 82,
+                  "avg_ground_contact_time_ms": 296,
+                  "avg_flight_time_ms": 83
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "duration_sec": 487,
+                  "pace_sec": 488,
+                  "avg_hr_bpm": 162,
+                  "max_hr_bpm": 166,
+                  "elevation_gain_m": 4,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 277,
+                  "calories_kcal": 96,
+                  "avg_cadence_spm": 152,
+                  "avg_stride_cm": 80,
+                  "avg_vertical_oscillation_mm": 79,
+                  "avg_ground_contact_time_ms": 309,
+                  "avg_flight_time_ms": 85
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "duration_sec": 514,
+                  "pace_sec": 514,
+                  "avg_hr_bpm": 156,
+                  "max_hr_bpm": 164,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 6,
+                  "avg_power_w": 247,
+                  "calories_kcal": 97,
+                  "avg_cadence_spm": 142,
+                  "avg_stride_cm": 81,
+                  "avg_vertical_oscillation_mm": 75,
+                  "avg_ground_contact_time_ms": 314,
+                  "avg_flight_time_ms": 108
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "duration_sec": 523,
+                  "pace_sec": 524,
+                  "avg_hr_bpm": 154,
+                  "max_hr_bpm": 164,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 3,
+                  "avg_power_w": 225,
+                  "calories_kcal": 92,
+                  "avg_cadence_spm": 140,
+                  "avg_stride_cm": 79,
+                  "avg_vertical_oscillation_mm": 71,
+                  "avg_ground_contact_time_ms": 318,
+                  "avg_flight_time_ms": 109
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 1.0,
+                  "duration_sec": 529,
+                  "pace_sec": 529,
+                  "avg_hr_bpm": 152,
+                  "max_hr_bpm": 158,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 8,
+                  "avg_power_w": 227,
+                  "calories_kcal": 93,
+                  "avg_cadence_spm": 134,
+                  "avg_stride_cm": 80,
+                  "avg_vertical_oscillation_mm": 72,
+                  "avg_ground_contact_time_ms": 306,
+                  "avg_flight_time_ms": 141
+                },
+                {
+                  "lap": 6,
+                  "distance_km": 1.0,
+                  "duration_sec": 557,
+                  "pace_sec": 557,
+                  "avg_hr_bpm": 154,
+                  "max_hr_bpm": 163,
+                  "elevation_gain_m": 7,
+                  "elevation_loss_m": 2,
+                  "avg_power_w": 223,
+                  "calories_kcal": 97,
+                  "avg_cadence_spm": 126,
+                  "avg_stride_cm": 80,
+                  "avg_vertical_oscillation_mm": 71,
+                  "avg_ground_contact_time_ms": 305,
+                  "avg_flight_time_ms": 170
+                },
+                {
+                  "lap": 7,
+                  "distance_km": 1.0,
+                  "duration_sec": 497,
+                  "pace_sec": 497,
+                  "avg_hr_bpm": 160,
+                  "max_hr_bpm": 167,
+                  "elevation_gain_m": 3,
+                  "elevation_loss_m": 4,
+                  "avg_power_w": 257,
+                  "calories_kcal": 96,
+                  "avg_cadence_spm": 142,
+                  "avg_stride_cm": 83,
+                  "avg_vertical_oscillation_mm": 75,
+                  "avg_ground_contact_time_ms": 311,
+                  "avg_flight_time_ms": 110
+                },
+                {
+                  "lap": 8,
+                  "distance_km": 1.0,
+                  "duration_sec": 537,
+                  "pace_sec": 538,
+                  "avg_hr_bpm": 161,
+                  "max_hr_bpm": 170,
+                  "elevation_gain_m": 9,
+                  "elevation_loss_m": 4,
+                  "avg_power_w": 228,
+                  "calories_kcal": 99,
+                  "avg_cadence_spm": 130,
+                  "avg_stride_cm": 82,
+                  "avg_vertical_oscillation_mm": 71,
+                  "avg_ground_contact_time_ms": 300,
+                  "avg_flight_time_ms": 161
+                },
+                {
+                  "lap": 9,
+                  "distance_km": 1.0,
+                  "duration_sec": 531,
+                  "pace_sec": 531,
+                  "avg_hr_bpm": 156,
+                  "max_hr_bpm": 164,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 6,
+                  "avg_power_w": 210,
+                  "calories_kcal": 81,
+                  "avg_cadence_spm": 134,
+                  "avg_stride_cm": 77,
+                  "avg_vertical_oscillation_mm": 69,
+                  "avg_ground_contact_time_ms": 299,
+                  "avg_flight_time_ms": 148
+                },
+                {
+                  "lap": 10,
+                  "distance_km": 0.94,
+                  "duration_sec": 482,
+                  "pace_sec": 511,
+                  "avg_hr_bpm": 164,
+                  "max_hr_bpm": 170,
+                  "elevation_gain_m": 4,
+                  "elevation_loss_m": 3,
+                  "avg_power_w": 248,
+                  "calories_kcal": 93,
+                  "avg_cadence_spm": 144,
+                  "avg_stride_cm": 81,
+                  "avg_vertical_oscillation_mm": 72,
+                  "avg_ground_contact_time_ms": 295,
+                  "avg_flight_time_ms": 120
+                }
+              ],
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/01-overview.png",
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/02-laps-pace.png",
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/03-heart-rate-cadence.png",
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/04-running-dynamics.png",
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/05-power-elevation.png",
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/06-ground-contact-flight.png",
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/07-laps-detail.png",
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/08-laps-form.png",
+                "Fitness/WinterCamp/Athletes/XiaoZhu/raw/2026-12-27/09-best-pace.png"
+              ],
+              "five_k_splits": [
+                "0–5 km 41:42 (8'20\"/km)",
+                "5–9.94 km 43:25 (8'45\"/km)"
+              ],
+              "status": "observed_screenshot_activity",
+              "pain": null,
+              "mixed_activity": true,
+              "split_duration_sum_sec": 5104,
+              "split_timing_note": "分段显示时长与累计时间分别保留，不从配速重建圈时。",
+              "hr_zone_source": "辣堡 App 截图",
+              "pain_feedback": null,
+              "timing_basis": "verified_screenshot_race_scope",
+              "event_name": "上海西岸 10K",
+              "official_chip_time_sec": null,
+              "segment_modes": [
+                {
+                  "laps": [
+                    1,
+                    2
+                  ],
+                  "mode": "jog"
+                },
+                {
+                  "laps": [
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "mode": "run_walk"
+                }
+              ],
+              "rpe": null,
+              "notes": "赛事 10.00 km，Garmin 分段 9.94 km，尾圈 0.94 km 只展示。41:42 与 43:25 不等距，不据此判定连续跑耐力下降。 第 1–2 圈以慢跑为主、第 3–10 圈为跑走交替，依据为截图和范围说明；没有逐秒切换点，不填每圈具体走路时长。",
+              "start_time_precision": "minute",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "zone2_share_percent": 2.5,
+              "_review_id": "xiaozhu-20261227-780b05f7cc"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        },
+        {
+          "member_id": "yangbin",
+          "alias": "杨斌",
+          "group": "S",
+          "records": [
+            {
+              "date": "2026-12-27",
+              "start_time_local": "2026-12-27T08:21:00+08:00",
+              "type": "running",
+              "name": "上海西岸 10K（53:44 · 单场 6 项 PB）",
+              "session_role": "race_10k_pb",
+              "planned_session_id": "wc90-20261227-035",
+              "device": "Garmin Forerunner 255",
+              "source": "队长上传辣堡 App 截图（Garmin Forerunner 255，9 张）及范围说明",
+              "scope_note": "10.00 km 正式赛事，完赛用时 53:44（5'24\"/km），保留 Garmin 原始距离 9.96 km（分段均速 5'23\"/km）。",
+              "distance_m": 10000,
+              "actual_confirmed_distance_m": 10000,
+              "raw_recorded_distance_m": 9960,
+              "duration_sec": 3224,
+              "actual_confirmed_duration_sec": 3224,
+              "pace_sec_km": 324,
+              "fastest_km_pace_sec": 292,
+              "avg_hr_bpm": 185,
+              "max_hr_bpm": 198,
+              "lap_max_hr_bpm": 199,
+              "avg_cadence_spm": 190,
+              "max_cadence_spm": 197,
+              "avg_stride_cm": 96,
+              "max_stride_cm": 114,
+              "avg_vertical_oscillation_mm": 73,
+              "vertical_ratio_percent": 7.61,
+              "avg_ground_contact_time_ms": 237,
+              "avg_flight_time_ms": 74,
+              "avg_power_w": 303,
+              "max_power_w": 393,
+              "elevation_gain_m": 34,
+              "elevation_loss_m": 34,
+              "calories_kcal": 628,
+              "temperature_c": 0,
+              "humidity_percent": 37,
+              "weather_condition": "晴天",
+              "zone_count": 6,
+              "zone2_comparable_to_team": true,
+              "hr_zone_summary": [
+                {
+                  "zone": 1,
+                  "label": "积极恢复",
+                  "range": "< 144",
+                  "duration_sec": 32,
+                  "share_percent": 1.0
+                },
+                {
+                  "zone": 2,
+                  "label": "有氧耐力",
+                  "range": "144~165",
+                  "duration_sec": 20,
+                  "share_percent": 0.6
+                },
+                {
+                  "zone": 3,
+                  "label": "有氧动力",
+                  "range": "166~179",
+                  "duration_sec": 292,
+                  "share_percent": 9.1
+                },
+                {
+                  "zone": 4,
+                  "label": "乳酸阈值",
+                  "range": "180~185",
+                  "duration_sec": 1434,
+                  "share_percent": 44.4
+                },
+                {
+                  "zone": 5,
+                  "label": "无氧耐力",
+                  "range": "186~195",
+                  "duration_sec": 1306,
+                  "share_percent": 40.5
+                },
+                {
+                  "zone": 6,
+                  "label": "无氧动力",
+                  "range": "> 195",
+                  "duration_sec": 141,
+                  "share_percent": 4.4
+                }
+              ],
+              "best_segments": [
+                {
+                  "distance_km": 0.4,
+                  "range": "9.53–9.93 km",
+                  "time_display": "01:53",
+                  "duration_sec": 113
+                },
+                {
+                  "distance_km": 0.8,
+                  "range": "9.15–9.95 km",
+                  "time_display": "03:50",
+                  "duration_sec": 230
+                },
+                {
+                  "distance_km": 1,
+                  "range": "8.95–9.95 km",
+                  "time_display": "04:52",
+                  "duration_sec": 292
+                },
+                {
+                  "distance_km": 1.2,
+                  "range": "8.75–9.95 km",
+                  "time_display": "05:54",
+                  "duration_sec": 354
+                },
+                {
+                  "distance_km": 1.6,
+                  "range": "8.35–9.95 km",
+                  "time_display": "07:55",
+                  "duration_sec": 475
+                },
+                {
+                  "distance_km": 3,
+                  "range": "6.95–9.95 km",
+                  "time_display": "15:05",
+                  "duration_sec": 905
+                },
+                {
+                  "distance_km": 5,
+                  "range": "4.95–9.95 km",
+                  "time_display": "25:59",
+                  "duration_sec": 1559
+                }
+              ],
+              "splits": [
+                {
+                  "lap": 1,
+                  "distance_km": 1.0,
+                  "duration_sec": 326,
+                  "pace_sec": 326,
+                  "avg_hr_bpm": 175,
+                  "max_hr_bpm": 190,
+                  "elevation_gain_m": 2,
+                  "elevation_loss_m": 0,
+                  "avg_power_w": 296,
+                  "calories_kcal": 60,
+                  "avg_cadence_spm": 194,
+                  "avg_stride_cm": 94,
+                  "avg_vertical_oscillation_mm": 70,
+                  "avg_ground_contact_time_ms": 234,
+                  "avg_flight_time_ms": 74
+                },
+                {
+                  "lap": 2,
+                  "distance_km": 1.0,
+                  "duration_sec": 336,
+                  "pace_sec": 337,
+                  "avg_hr_bpm": 184,
+                  "max_hr_bpm": 190,
+                  "elevation_gain_m": 5,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 293,
+                  "calories_kcal": 65,
+                  "avg_cadence_spm": 192,
+                  "avg_stride_cm": 91,
+                  "avg_vertical_oscillation_mm": 71,
+                  "avg_ground_contact_time_ms": 240,
+                  "avg_flight_time_ms": 71
+                },
+                {
+                  "lap": 3,
+                  "distance_km": 1.0,
+                  "duration_sec": 334,
+                  "pace_sec": 335,
+                  "avg_hr_bpm": 185,
+                  "max_hr_bpm": 192,
+                  "elevation_gain_m": 4,
+                  "elevation_loss_m": 5,
+                  "avg_power_w": 291,
+                  "calories_kcal": 65,
+                  "avg_cadence_spm": 190,
+                  "avg_stride_cm": 93,
+                  "avg_vertical_oscillation_mm": 72,
+                  "avg_ground_contact_time_ms": 240,
+                  "avg_flight_time_ms": 75
+                },
+                {
+                  "lap": 4,
+                  "distance_km": 1.0,
+                  "duration_sec": 336,
+                  "pace_sec": 337,
+                  "avg_hr_bpm": 181,
+                  "max_hr_bpm": 188,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 5,
+                  "avg_power_w": 275,
+                  "calories_kcal": 64,
+                  "avg_cadence_spm": 192,
+                  "avg_stride_cm": 92,
+                  "avg_vertical_oscillation_mm": 71,
+                  "avg_ground_contact_time_ms": 240,
+                  "avg_flight_time_ms": 71
+                },
+                {
+                  "lap": 5,
+                  "distance_km": 1.0,
+                  "duration_sec": 344,
+                  "pace_sec": 344,
+                  "avg_hr_bpm": 182,
+                  "max_hr_bpm": 186,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 8,
+                  "avg_power_w": 271,
+                  "calories_kcal": 65,
+                  "avg_cadence_spm": 186,
+                  "avg_stride_cm": 91,
+                  "avg_vertical_oscillation_mm": 71,
+                  "avg_ground_contact_time_ms": 242,
+                  "avg_flight_time_ms": 80
+                },
+                {
+                  "lap": 6,
+                  "distance_km": 1.0,
+                  "duration_sec": 331,
+                  "pace_sec": 332,
+                  "avg_hr_bpm": 186,
+                  "max_hr_bpm": 190,
+                  "elevation_gain_m": 10,
+                  "elevation_loss_m": 1,
+                  "avg_power_w": 326,
+                  "calories_kcal": 64,
+                  "avg_cadence_spm": 192,
+                  "avg_stride_cm": 94,
+                  "avg_vertical_oscillation_mm": 72,
+                  "avg_ground_contact_time_ms": 238,
+                  "avg_flight_time_ms": 74
+                },
+                {
+                  "lap": 7,
+                  "distance_km": 1.0,
+                  "duration_sec": 320,
+                  "pace_sec": 320,
+                  "avg_hr_bpm": 185,
+                  "max_hr_bpm": 190,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 7,
+                  "avg_power_w": 309,
+                  "calories_kcal": 62,
+                  "avg_cadence_spm": 192,
+                  "avg_stride_cm": 96,
+                  "avg_vertical_oscillation_mm": 72,
+                  "avg_ground_contact_time_ms": 236,
+                  "avg_flight_time_ms": 75
+                },
+                {
+                  "lap": 8,
+                  "distance_km": 1.0,
+                  "duration_sec": 314,
+                  "pace_sec": 314,
+                  "avg_hr_bpm": 190,
+                  "max_hr_bpm": 196,
+                  "elevation_gain_m": 6,
+                  "elevation_loss_m": 3,
+                  "avg_power_w": 329,
+                  "calories_kcal": 63,
+                  "avg_cadence_spm": 190,
+                  "avg_stride_cm": 101,
+                  "avg_vertical_oscillation_mm": 75,
+                  "avg_ground_contact_time_ms": 235,
+                  "avg_flight_time_ms": 80
+                },
+                {
+                  "lap": 9,
+                  "distance_km": 1.0,
+                  "duration_sec": 300,
+                  "pace_sec": 300,
+                  "avg_hr_bpm": 194,
+                  "max_hr_bpm": 197,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 4,
+                  "avg_power_w": 314,
+                  "calories_kcal": 61,
+                  "avg_cadence_spm": 190,
+                  "avg_stride_cm": 104,
+                  "avg_vertical_oscillation_mm": 76,
+                  "avg_ground_contact_time_ms": 233,
+                  "avg_flight_time_ms": 82
+                },
+                {
+                  "lap": 10,
+                  "distance_km": 0.96,
+                  "duration_sec": 279,
+                  "pace_sec": 291,
+                  "avg_hr_bpm": 195,
+                  "max_hr_bpm": 199,
+                  "elevation_gain_m": 1,
+                  "elevation_loss_m": 2,
+                  "avg_power_w": 337,
+                  "calories_kcal": 58,
+                  "avg_cadence_spm": 190,
+                  "avg_stride_cm": 107,
+                  "avg_vertical_oscillation_mm": 78,
+                  "avg_ground_contact_time_ms": 231,
+                  "avg_flight_time_ms": 84
+                }
+              ],
+              "source_paths": [
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/01-overview.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/02-best-pace.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/03-laps-detail.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/04-laps-form.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/05-pace-heart-rate.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/06-heart-rate-cadence.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/07-running-dynamics.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/08-power-elevation.png",
+                "Fitness/WinterCamp/Athletes/YangBin/raw/2026-12-27/09-ground-contact-flight.png"
+              ],
+              "five_k_splits": [
+                "0–5 km 27:58 (5'36\"/km)",
+                "5–9.96 km 25:46 (5'12\"/km 最佳 5K 25:59)"
+              ],
+              "status": "observed_screenshot_activity",
+              "pain": null,
+              "split_duration_sum_sec": 3220,
+              "split_timing_note": "分段显示时长与累计时间分别保留，不从配速重建圈时。",
+              "hr_zone_source": "辣堡 App 截图",
+              "pain_feedback": null,
+              "timing_basis": "verified_screenshot_race_scope",
+              "event_name": "上海西岸 10K",
+              "official_chip_time_sec": null,
+              "rpe": null,
+              "notes": "赛事按 10.00 km / 53:44，Garmin 原录 9.96 km。第 10 圈 0.96 km 不进整公里对照；最佳 5 km 和屏显后段需分列。 6 项 PB 按截图与本批核录记载，未用不同日期的轨迹补齐 40 m；步频高低也不是技术等级。",
+              "start_time_precision": "minute",
+              "hr_zone_scheme": "GARMIN_6_ZONE",
+              "zone2_share_percent": 0.6,
+              "_review_id": "yangbin-20261227-198d525423"
+            }
+          ],
+          "recorded": true,
+          "data_recorded": true,
+          "completion_confirmed": true
+        }
+      ],
+      "source_notes": "晖子 48:53，前 10 km 后半快 14 秒；蛮子 50:50，分段差 −2:34，升 S+；杨斌 53:44，6 项 PB，190 步/分，最佳 5 km 25:59；高飞 56:20，三区 87.7%，180 步/分；阿汤 1:09:40，连续两周参赛，后半快 4:38，末公里 5:45；小朱 1:25:07，B 组跑走，手表记录完赛。"
+    },
     {
       "date": "2026-12-22",
       "planned_session_id": "wc90-20261222-030",
@@ -1839,7 +3980,7 @@
         {
           "member_id": "manzi",
           "alias": "蛮子",
-          "group": "S",
+          "group": "S+",
           "records": [
             {
               "date": "2026-12-22",
@@ -4657,7 +6798,7 @@
         {
           "member_id": "manzi",
           "alias": "蛮子",
-          "group": "S",
+          "group": "S+",
           "records": [
             {
               "date": "2026-12-12",
@@ -6088,7 +8229,7 @@
         {
           "member_id": "manzi",
           "alias": "蛮子",
-          "group": "S",
+          "group": "S+",
           "records": [
             {
               "date": "2026-12-09",
@@ -6964,7 +9105,7 @@
         {
           "member_id": "manzi",
           "alias": "蛮子",
-          "group": "S",
+          "group": "S+",
           "records": [
             {
               "date": "2026-12-06",
@@ -7651,7 +9792,7 @@
         {
           "member_id": "manzi",
           "alias": "蛮子",
-          "group": "S",
+          "group": "S+",
           "records": [
             {
               "date": "2026-12-02",
@@ -20832,6 +22973,1748 @@
           "HIT": {
             "seconds": 0.0,
             "percent": 0.0
+          }
+        }
+      },
+      "quality_flags": []
+    },
+    {
+      "review_id": "atang-20261227-6a7d2a59e9",
+      "member_id": "atang",
+      "date": "2026-12-27",
+      "plan_id": "wc90-20261227-035",
+      "review_url": "reviews/atang-20261227-6a7d2a59e9.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/ATang/reviews/atang-20261227-6a7d2a59e9.md",
+      "summary": "10.00 km · 69:40 · 6:58/km · HR 179/194；计划：西岸 10K；二区 5.2%",
+      "curated": true,
+      "dynamics_analysis": [
+        "华为前 5 圈平均触地 313 ms，末公里缩到 273 ms；第 9 到第 10 圈步幅 93 → 107 cm、步频 164 → 162、腾空 76 → 98 ms。收尾主要靠步幅放大。平日不需要故意跨大步模仿最后一圈。",
+        "第 1–5 圈与第 6–10 圈各取 5 个整公里。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
+        "步频（步/分） 164 → 163.8（-0.1%）；步幅（cm） 81.2 → 93.4（+15.0%）；垂直振幅（mm） 94.8 → 96.6（+1.9%）。",
+        "触地（ms） 313 → 291（-7.0%）；腾空（ms） 51 → 74.8（+46.7%）。",
+        "华为功率页显示 0 W，但没有有效功率采样，均值与逐圈功率均留空，不据此计算输出变化。",
+        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
+        "第 1 圈：166 / 81 / 94 / 314 / 46；第 2 圈：164 / 78 / 95 / 317 / 47。",
+        "第 3 圈：161 / 82 / 97 / 313 / 56；第 4 圈：164 / 82 / 95 / 312 / 52。",
+        "第 5 圈：165 / 83 / 93 / 309 / 54；第 6 圈：165 / 86 / 94 / 302 / 61。",
+        "第 7 圈：164 / 90 / 95 / 298 / 67；第 8 圈：164 / 91 / 97 / 293 / 72。",
+        "第 9 圈：164 / 93 / 97 / 289 / 76；第 10 圈：162 / 107 / 100 / 273 / 98。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 10000.0,
+          "raw_duration_sec": 4180.0,
+          "clean_distance_m": 10000.0,
+          "clean_duration_sec": 4180.0,
+          "pause_loss_percent": 0.0,
+          "raw_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 441.0,
+              "duration_sec": 441.0,
+              "avg_hr_bpm": 152.0,
+              "avg_cadence_spm": 166.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 465.0,
+              "duration_sec": 465.0,
+              "avg_hr_bpm": 164.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 447.0,
+              "duration_sec": 447.0,
+              "avg_hr_bpm": 168.0,
+              "avg_cadence_spm": 161.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 441.0,
+              "duration_sec": 441.0,
+              "avg_hr_bpm": 177.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 435.0,
+              "duration_sec": 435.0,
+              "avg_hr_bpm": 184.0,
+              "avg_cadence_spm": 165.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 418.0,
+              "duration_sec": 418.0,
+              "avg_hr_bpm": 188.0,
+              "avg_cadence_spm": 165.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 403.0,
+              "duration_sec": 403.0,
+              "avg_hr_bpm": 190.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 398.0,
+              "duration_sec": 398.0,
+              "avg_hr_bpm": 191.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 387.0,
+              "duration_sec": 387.0,
+              "avg_hr_bpm": 191.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 10,
+              "distance_m": 1000.0,
+              "pace_sec_km": 345.0,
+              "duration_sec": 345.0,
+              "avg_hr_bpm": 190.0,
+              "avg_cadence_spm": 162.0
+            }
+          ],
+          "clean_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 441.0,
+              "duration_sec": 441.0,
+              "avg_hr_bpm": 152.0,
+              "avg_cadence_spm": 166.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 465.0,
+              "duration_sec": 465.0,
+              "avg_hr_bpm": 164.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 447.0,
+              "duration_sec": 447.0,
+              "avg_hr_bpm": 168.0,
+              "avg_cadence_spm": 161.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 441.0,
+              "duration_sec": 441.0,
+              "avg_hr_bpm": 177.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 435.0,
+              "duration_sec": 435.0,
+              "avg_hr_bpm": 184.0,
+              "avg_cadence_spm": 165.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 418.0,
+              "duration_sec": 418.0,
+              "avg_hr_bpm": 188.0,
+              "avg_cadence_spm": 165.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 403.0,
+              "duration_sec": 403.0,
+              "avg_hr_bpm": 190.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 398.0,
+              "duration_sec": 398.0,
+              "avg_hr_bpm": 191.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 387.0,
+              "duration_sec": 387.0,
+              "avg_hr_bpm": 191.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 10,
+              "distance_m": 1000.0,
+              "pace_sec_km": 345.0,
+              "duration_sec": 345.0,
+              "avg_hr_bpm": 190.0,
+              "avg_cadence_spm": 162.0
+            }
+          ],
+          "median_pace_sec_km": 426.5,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": false
+        },
+        "quality_flags": [],
+        "efficiency_factor": {
+          "value": 0.8019,
+          "status": "computed",
+          "unit": "m/min/bpm"
+        },
+        "efficiency_factor_value": 0.8019,
+        "aerobic_decoupling": {
+          "value": null,
+          "status": "pace_shift",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": null,
+        "pace_shift_efficiency_ratio": {
+          "value": 1.0162,
+          "status": "computed",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 225.0,
+            "percent": 5.402
+          },
+          "MIT": {
+            "seconds": 1380.0,
+            "percent": 33.133
+          },
+          "HIT": {
+            "seconds": 2560.0,
+            "percent": 61.465
+          }
+        }
+      },
+      "quality_flags": []
+    },
+    {
+      "review_id": "gaofei-20261227-5f3e0f4a58",
+      "member_id": "gaofei",
+      "date": "2026-12-27",
+      "plan_id": "wc90-20261227-035",
+      "review_url": "reviews/gaofei-20261227-5f3e0f4a58.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/GaoFei/reviews/gaofei-20261227-5f3e0f4a58.md",
+      "summary": "10.00 km · 56:20 · 5:38/km · HR 175/188；计划：西岸 10K；二区 6.7%",
+      "curated": true,
+      "dynamics_analysis": [
+        "第 8 圈约 42:18 附近有短时变化：圈均 162 步/分，前后分别 184、178；腾空 82 → 120 → 82 ms，功率 358 → 334 → 315 W。第 9 圈频率回升、步幅却由 101 降到 94 cm。先问当时发生了什么，不把它写成一次确认停表。",
+        "第 1–5 圈与第 6–10 圈各取 5 个整公里。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
+        "步频（步/分） 183.2 → 175.2（-4.4%）；步幅（cm） 95.8 → 99（+3.3%）；垂直振幅（mm） 75.4 → 78.4（+4.0%）。",
+        "触地（ms） 245.2 → 248.6（+1.4%）；腾空（ms） 81.4 → 93.8（+15.2%）；功率（W） 342.4 → 347.2（+1.4%）。",
+        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
+        "第 1 圈：186 / 98 / 75 / 241 / 81 / 364；第 2 圈：184 / 96 / 76 / 246 / 79 / 356。",
+        "第 3 圈：178 / 97 / 77 / 246 / 90 / 334；第 4 圈：184 / 95 / 75 / 246 / 79 / 331。",
+        "第 5 圈：184 / 93 / 74 / 247 / 78 / 327；第 6 圈：182 / 99 / 77 / 244 / 85 / 388。",
+        "第 7 圈：184 / 100 / 77 / 243 / 82 / 358；第 8 圈：162 / 101 / 80 / 250 / 120 / 334。",
+        "第 9 圈：178 / 94 / 78 / 254 / 82 / 315；第 10 圈：170 / 101 / 80 / 252 / 100 / 341。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 10000.0,
+          "raw_duration_sec": 3380.0,
+          "clean_distance_m": 10000.0,
+          "clean_duration_sec": 3372.0,
+          "pause_loss_percent": 0.2366863905325444,
+          "raw_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 320.0,
+              "duration_sec": 319.0,
+              "avg_hr_bpm": 162.0,
+              "avg_cadence_spm": 186.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 336.0,
+              "avg_hr_bpm": 172.0,
+              "avg_cadence_spm": 184.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 335.0,
+              "duration_sec": 334.0,
+              "avg_hr_bpm": 174.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 337.0,
+              "avg_hr_bpm": 174.0,
+              "avg_cadence_spm": 184.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 344.0,
+              "duration_sec": 343.0,
+              "avg_hr_bpm": 174.0,
+              "avg_cadence_spm": 184.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 333.0,
+              "duration_sec": 332.0,
+              "avg_hr_bpm": 179.0,
+              "avg_cadence_spm": 182.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 321.0,
+              "duration_sec": 320.0,
+              "avg_hr_bpm": 178.0,
+              "avg_cadence_spm": 184.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 356.0,
+              "duration_sec": 355.0,
+              "avg_hr_bpm": 178.0,
+              "avg_cadence_spm": 162.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 349.0,
+              "duration_sec": 348.0,
+              "avg_hr_bpm": 176.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 10,
+              "distance_m": 1000.0,
+              "pace_sec_km": 349.0,
+              "duration_sec": 348.0,
+              "avg_hr_bpm": 182.0,
+              "avg_cadence_spm": 170.0
+            }
+          ],
+          "clean_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 320.0,
+              "duration_sec": 319.0,
+              "avg_hr_bpm": 162.0,
+              "avg_cadence_spm": 186.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 336.0,
+              "avg_hr_bpm": 172.0,
+              "avg_cadence_spm": 184.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 335.0,
+              "duration_sec": 334.0,
+              "avg_hr_bpm": 174.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 337.0,
+              "avg_hr_bpm": 174.0,
+              "avg_cadence_spm": 184.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 344.0,
+              "duration_sec": 343.0,
+              "avg_hr_bpm": 174.0,
+              "avg_cadence_spm": 184.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 333.0,
+              "duration_sec": 332.0,
+              "avg_hr_bpm": 179.0,
+              "avg_cadence_spm": 182.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 321.0,
+              "duration_sec": 320.0,
+              "avg_hr_bpm": 178.0,
+              "avg_cadence_spm": 184.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 356.0,
+              "duration_sec": 355.0,
+              "avg_hr_bpm": 178.0,
+              "avg_cadence_spm": 162.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 349.0,
+              "duration_sec": 348.0,
+              "avg_hr_bpm": 176.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 10,
+              "distance_m": 1000.0,
+              "pace_sec_km": 349.0,
+              "duration_sec": 348.0,
+              "avg_hr_bpm": 182.0,
+              "avg_cadence_spm": 170.0
+            }
+          ],
+          "median_pace_sec_km": 337.0,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": false
+        },
+        "quality_flags": [],
+        "efficiency_factor": {
+          "value": 1.0168,
+          "status": "computed",
+          "unit": "m/min/bpm"
+        },
+        "efficiency_factor_value": 1.0168,
+        "aerobic_decoupling": {
+          "value": 6.0571,
+          "status": "computed",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": 6.0571,
+        "pace_shift_efficiency_ratio": {
+          "value": null,
+          "status": "not_applicable",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 276.0,
+            "percent": 8.161
+          },
+          "MIT": {
+            "seconds": 3106.0,
+            "percent": 91.839
+          },
+          "HIT": {
+            "seconds": 0.0,
+            "percent": 0.0
+          }
+        }
+      },
+      "quality_flags": []
+    },
+    {
+      "review_id": "huizi-20261227-63ef47f408",
+      "member_id": "huizi",
+      "date": "2026-12-27",
+      "plan_id": "wc90-20261227-035",
+      "review_url": "reviews/huizi-20261227-63ef47f408.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/HuiZi/reviews/huizi-20261227-63ef47f408.md",
+      "summary": "10.00 km · 48:53 · 4:53/km · HR 141/169；计划：西岸 10K",
+      "curated": true,
+      "dynamics_analysis": [
+        "第 1 圈 164 步/分、116 cm、触地 264 ms，到第 4 圈 166、127、253；后半步幅没有继续拉长。第 8 圈到 170 步/分，第 10 圈回到 164，触地仍为 246 ms。最后放缓不能简单归咎于触地变长。",
+        "第 1–5 圈与第 6–10 圈各取 5 个整公里。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
+        "步频（步/分） 165.2 → 167.6（+1.5%）；步幅（cm） 122.4 → 121.4（-0.8%）；垂直振幅（mm） 99 → 94.6（-4.4%）。",
+        "触地（ms） 257.8 → 249.4（-3.3%）；腾空（ms） 104.4 → 107.8（+3.3%）；功率（W） 357 → 370（+3.6%）。",
+        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
+        "第 1 圈：164 / 116 / 97 / 264 / 101 / 338；第 2 圈：164 / 122 / 100 / 261 / 104 / 368。",
+        "第 3 圈：164 / 124 / 100 / 258 / 107 / 363；第 4 圈：166 / 127 / 100 / 253 / 107 / 358。",
+        "第 5 圈：168 / 123 / 98 / 253 / 103 / 358；第 6 圈：168 / 121 / 96 / 252 / 105 / 393。",
+        "第 7 圈：168 / 123 / 97 / 250 / 107 / 380；第 8 圈：170 / 121 / 94 / 248 / 104 / 377。",
+        "第 9 圈：168 / 121 / 95 / 251 / 105 / 345；第 10 圈：164 / 121 / 91 / 246 / 118 / 355。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 10000.0,
+          "raw_duration_sec": 2933.0,
+          "clean_distance_m": 10000.0,
+          "clean_duration_sec": 2927.0,
+          "pause_loss_percent": 0.20456870098874871,
+          "raw_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 311.0,
+              "duration_sec": 310.0,
+              "avg_hr_bpm": 123.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 300.0,
+              "duration_sec": 300.0,
+              "avg_hr_bpm": 131.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 290.0,
+              "duration_sec": 290.0,
+              "avg_hr_bpm": 134.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 284.0,
+              "duration_sec": 283.0,
+              "avg_hr_bpm": 139.0,
+              "avg_cadence_spm": 166.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 288.0,
+              "duration_sec": 288.0,
+              "avg_hr_bpm": 144.0,
+              "avg_cadence_spm": 168.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 293.0,
+              "duration_sec": 292.0,
+              "avg_hr_bpm": 146.0,
+              "avg_cadence_spm": 168.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 287.0,
+              "duration_sec": 286.0,
+              "avg_hr_bpm": 146.0,
+              "avg_cadence_spm": 168.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 289.0,
+              "duration_sec": 289.0,
+              "avg_hr_bpm": 148.0,
+              "avg_cadence_spm": 170.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 292.0,
+              "duration_sec": 291.0,
+              "avg_hr_bpm": 146.0,
+              "avg_cadence_spm": 168.0
+            },
+            {
+              "index": 10,
+              "distance_m": 1000.0,
+              "pace_sec_km": 299.0,
+              "duration_sec": 298.0,
+              "avg_hr_bpm": 152.0,
+              "avg_cadence_spm": 164.0
+            }
+          ],
+          "clean_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 311.0,
+              "duration_sec": 310.0,
+              "avg_hr_bpm": 123.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 300.0,
+              "duration_sec": 300.0,
+              "avg_hr_bpm": 131.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 290.0,
+              "duration_sec": 290.0,
+              "avg_hr_bpm": 134.0,
+              "avg_cadence_spm": 164.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 284.0,
+              "duration_sec": 283.0,
+              "avg_hr_bpm": 139.0,
+              "avg_cadence_spm": 166.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 288.0,
+              "duration_sec": 288.0,
+              "avg_hr_bpm": 144.0,
+              "avg_cadence_spm": 168.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 293.0,
+              "duration_sec": 292.0,
+              "avg_hr_bpm": 146.0,
+              "avg_cadence_spm": 168.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 287.0,
+              "duration_sec": 286.0,
+              "avg_hr_bpm": 146.0,
+              "avg_cadence_spm": 168.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 289.0,
+              "duration_sec": 289.0,
+              "avg_hr_bpm": 148.0,
+              "avg_cadence_spm": 170.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 292.0,
+              "duration_sec": 291.0,
+              "avg_hr_bpm": 146.0,
+              "avg_cadence_spm": 168.0
+            },
+            {
+              "index": 10,
+              "distance_m": 1000.0,
+              "pace_sec_km": 299.0,
+              "duration_sec": 298.0,
+              "avg_hr_bpm": 152.0,
+              "avg_cadence_spm": 164.0
+            }
+          ],
+          "median_pace_sec_km": 291.0,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": false
+        },
+        "quality_flags": [
+          "suspect_optical_drop_or_flatline"
+        ],
+        "efficiency_factor": {
+          "value": null,
+          "status": "sensor_suspect",
+          "unit": "m/min/bpm",
+          "suspect_marker": 1.4538
+        },
+        "efficiency_factor_value": null,
+        "aerobic_decoupling": {
+          "value": null,
+          "status": "sensor_suspect",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": null,
+        "pace_shift_efficiency_ratio": {
+          "value": null,
+          "status": "not_applicable",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 3582.0,
+            "percent": 98.896
+          },
+          "MIT": {
+            "seconds": 40.0,
+            "percent": 1.104
+          },
+          "HIT": {
+            "seconds": 0.0,
+            "percent": 0.0
+          }
+        }
+      },
+      "quality_flags": [
+        "suspect_optical_drop_or_flatline"
+      ]
+    },
+    {
+      "review_id": "manzi-20261227-8305e0043d",
+      "member_id": "manzi",
+      "date": "2026-12-27",
+      "plan_id": "wc90-20261227-035",
+      "review_url": "reviews/manzi-20261227-8305e0043d.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/ManZi/reviews/manzi-20261227-8305e0043d.md",
+      "summary": "10.00 km · 50:50 · 5:05/km · HR 180/194；计划：西岸 10K；二区 3.8%",
+      "curated": true,
+      "dynamics_analysis": [
+        "第 8 圈约 40 分钟处步频降至 172 步/分，步幅 114 cm、腾空 106 ms，配速仍是 4′57″。第 9 圈回到 178，触地降到 235 ms。后程加速主要伴随步幅增长和功率增加，不靠强抬步频。",
+        "取第 1–4 圈与第 6–9 圈；第 5 圈居中，第 10 圈仅 0.96 km，均不进两组。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
+        "步频（步/分） 177 → 176（-0.6%）；步幅（cm） 103 → 114.25（+10.9%）；垂直振幅（mm） 83.75 → 88.25（+5.4%）。",
+        "触地（ms） 247 → 239.75（-2.9%）；腾空（ms） 91 → 100.25（+10.2%）；功率（W） 269.75 → 299.25（+10.9%）。",
+        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
+        "第 1 圈：174 / 103 / 83 / 247 / 97 / 262；第 2 圈：178 / 100 / 83 / 249 / 87 / 269。",
+        "第 3 圈：178 / 101 / 83 / 248 / 88 / 266；第 4 圈：178 / 108 / 86 / 244 / 92 / 282。",
+        "第 5 圈：176 / 107 / 86 / 245 / 95 / 283；第 6 圈：178 / 112 / 87 / 239 / 97 / 306。",
+        "第 7 圈：176 / 113 / 89 / 243 / 97 / 288；第 8 圈：172 / 114 / 87 / 242 / 106 / 295。",
+        "第 9 圈：178 / 118 / 90 / 235 / 101 / 308；第 10 圈（0.96 km）：178 / 116 / 88 / 235 / 101 / 306。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 10000.0,
+          "raw_duration_sec": 3050.0,
+          "clean_distance_m": 9960.0,
+          "clean_duration_sec": 3047.0,
+          "pause_loss_percent": 0.09836065573770492,
+          "raw_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 321.0,
+              "duration_sec": 320.0,
+              "avg_hr_bpm": 160.0,
+              "avg_cadence_spm": 174.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 334.0,
+              "duration_sec": 333.0,
+              "avg_hr_bpm": 173.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 327.0,
+              "duration_sec": 326.0,
+              "avg_hr_bpm": 173.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 310.0,
+              "duration_sec": 310.0,
+              "avg_hr_bpm": 178.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 312.0,
+              "duration_sec": 311.0,
+              "avg_hr_bpm": 179.0,
+              "avg_cadence_spm": 176.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 297.0,
+              "duration_sec": 297.0,
+              "avg_hr_bpm": 184.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 299.0,
+              "duration_sec": 298.0,
+              "avg_hr_bpm": 183.0,
+              "avg_cadence_spm": 176.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 297.0,
+              "duration_sec": 297.0,
+              "avg_hr_bpm": 187.0,
+              "avg_cadence_spm": 172.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 283.0,
+              "duration_sec": 283.0,
+              "avg_hr_bpm": 191.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 10,
+              "distance_m": 960.0,
+              "pace_sec_km": 284.0,
+              "duration_sec": 272.0,
+              "avg_hr_bpm": 192.0,
+              "avg_cadence_spm": 178.0
+            }
+          ],
+          "clean_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 321.0,
+              "duration_sec": 320.0,
+              "avg_hr_bpm": 160.0,
+              "avg_cadence_spm": 174.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 334.0,
+              "duration_sec": 333.0,
+              "avg_hr_bpm": 173.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 327.0,
+              "duration_sec": 326.0,
+              "avg_hr_bpm": 173.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 310.0,
+              "duration_sec": 310.0,
+              "avg_hr_bpm": 178.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 312.0,
+              "duration_sec": 311.0,
+              "avg_hr_bpm": 179.0,
+              "avg_cadence_spm": 176.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 297.0,
+              "duration_sec": 297.0,
+              "avg_hr_bpm": 184.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 299.0,
+              "duration_sec": 298.0,
+              "avg_hr_bpm": 183.0,
+              "avg_cadence_spm": 176.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 297.0,
+              "duration_sec": 297.0,
+              "avg_hr_bpm": 187.0,
+              "avg_cadence_spm": 172.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 283.0,
+              "duration_sec": 283.0,
+              "avg_hr_bpm": 191.0,
+              "avg_cadence_spm": 178.0
+            },
+            {
+              "index": 10,
+              "distance_m": 960.0,
+              "pace_sec_km": 284.0,
+              "duration_sec": 272.0,
+              "avg_hr_bpm": 192.0,
+              "avg_cadence_spm": 178.0
+            }
+          ],
+          "median_pace_sec_km": 304.5,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": false
+        },
+        "quality_flags": [],
+        "efficiency_factor": {
+          "value": 1.0896,
+          "status": "computed",
+          "unit": "m/min/bpm"
+        },
+        "efficiency_factor_value": 1.0896,
+        "aerobic_decoupling": {
+          "value": null,
+          "status": "pace_shift",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": null,
+        "pace_shift_efficiency_ratio": {
+          "value": 1.0103,
+          "status": "computed",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 125.0,
+            "percent": 4.094
+          },
+          "MIT": {
+            "seconds": 1024.0,
+            "percent": 33.541
+          },
+          "HIT": {
+            "seconds": 1904.0,
+            "percent": 62.365
+          }
+        }
+      },
+      "quality_flags": []
+    },
+    {
+      "review_id": "wencong-20261227-b1758afd5e",
+      "member_id": "wencong",
+      "date": "2026-12-27",
+      "plan_id": null,
+      "review_url": "reviews/wencong-20261227-b1758afd5e.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/WenCong/reviews/wencong-20261227-b1758afd5e.md",
+      "summary": "3.13 km · 17:23 · 5:33/km · HR 183/192；二区 1.3%",
+      "curated": true,
+      "dynamics_analysis": [
+        "整节跑姿基线亮眼：平均步频 170 spm（良好，其中 176–185 spm 合计占 51.7%）、平均步幅 106 cm、垂直振幅 88 mm（良好，按 88/1060 粗核垂直步幅比约 8.30%，非设备直出）、触地时间 236 ms（优秀，前两公里 231–234 ms，疲劳后第 3–4 圈拉长至 240–249 ms）。",
+        "因完整连续 1 km 圈数仅 3 圈（不足 4 个完整公里），不做前后配对段比率外推；单看第 2 圈与第 3 圈过渡，步频由 175 降至 170 spm、步幅由 109 缩至 101 cm、触地由 234 升至 240 ms、功率由 197 降至 175 W，呈现高心率透支后的神经肌肉降频缩步。",
+        "下一次起跑前先预热 5–8 分钟并确认手表 GPS/光学心率稳定，减少起跑前 3 分钟曲线平台；平时慢跑无需刻意拉大步幅，重点保持 172–176 spm 轻快小步。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 3130.0,
+          "raw_duration_sec": 1043.0,
+          "clean_distance_m": 3150.0,
+          "clean_duration_sec": 1036.0,
+          "pause_loss_percent": 0.6711409395973155,
+          "raw_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 318.0,
+              "duration_sec": 317.0,
+              "avg_hr_bpm": 175.0,
+              "avg_cadence_spm": 171.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 313.0,
+              "duration_sec": 312.0,
+              "avg_hr_bpm": 190.0,
+              "avg_cadence_spm": 175.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 349.0,
+              "duration_sec": 348.0,
+              "avg_hr_bpm": 185.0,
+              "avg_cadence_spm": 170.0
+            },
+            {
+              "index": 4,
+              "distance_m": 150.0,
+              "pace_sec_km": 401.0,
+              "duration_sec": 59.0,
+              "avg_hr_bpm": 181.0,
+              "avg_cadence_spm": 157.0
+            }
+          ],
+          "clean_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 318.0,
+              "duration_sec": 317.0,
+              "avg_hr_bpm": 175.0,
+              "avg_cadence_spm": 171.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 313.0,
+              "duration_sec": 312.0,
+              "avg_hr_bpm": 190.0,
+              "avg_cadence_spm": 175.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 349.0,
+              "duration_sec": 348.0,
+              "avg_hr_bpm": 185.0,
+              "avg_cadence_spm": 170.0
+            },
+            {
+              "index": 4,
+              "distance_m": 150.0,
+              "pace_sec_km": 401.0,
+              "duration_sec": 59.0,
+              "avg_hr_bpm": 181.0,
+              "avg_cadence_spm": 157.0
+            }
+          ],
+          "median_pace_sec_km": 333.5,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": true
+        },
+        "quality_flags": [
+          "mid_run_stop_lap"
+        ],
+        "efficiency_factor": {
+          "value": null,
+          "status": "insufficient",
+          "unit": "m/min/bpm"
+        },
+        "efficiency_factor_value": null,
+        "aerobic_decoupling": {
+          "value": null,
+          "status": "insufficient",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": null,
+        "pace_shift_efficiency_ratio": {
+          "value": null,
+          "status": "not_applicable",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 13.0,
+            "percent": 1.255
+          },
+          "MIT": {
+            "seconds": 135.0,
+            "percent": 13.031
+          },
+          "HIT": {
+            "seconds": 888.0,
+            "percent": 85.714
+          }
+        }
+      },
+      "quality_flags": [
+        "mid_run_stop_lap"
+      ]
+    },
+    {
+      "review_id": "xiaozhu-20261227-780b05f7cc",
+      "member_id": "xiaozhu",
+      "date": "2026-12-27",
+      "plan_id": "wc90-20261227-035",
+      "review_url": "reviews/xiaozhu-20261227-780b05f7cc.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/XiaoZhu/reviews/xiaozhu-20261227-780b05f7cc.md",
+      "summary": "10.00 km · 85:07 · 8:31/km · HR 157/170；计划：西岸 10K；二区 2.5%",
+      "curated": true,
+      "dynamics_analysis": [
+        "前两圈步频 158、152，步幅 84、80 cm；第 3–10 圈跑走，频率在 126–144 之间变化。第 6 圈腾空 170 ms、第 7 圈 110 ms；跑与走混合时，设备算法和两种动作占比都在变，不能当作弹性提高。",
+        "取第 1–4 圈与第 6–9 圈；第 5 圈居中，第 10 圈仅 0.94 km，均不进两组。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
+        "步频（步/分） 148 → 133（-10.1%）；步幅（cm） 81 → 80.5（-0.6%）；垂直振幅（mm） 76.75 → 71.5（-6.8%）。",
+        "触地（ms） 309.25 → 303.75（-1.8%）；腾空（ms） 96.25 → 147.25（+53.0%）；功率（W） 261 → 229.5（-12.1%）。",
+        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
+        "第 1 圈：158 / 84 / 82 / 296 / 83 / 295；第 2 圈：152 / 80 / 79 / 309 / 85 / 277。",
+        "第 3 圈：142 / 81 / 75 / 314 / 108 / 247；第 4 圈：140 / 79 / 71 / 318 / 109 / 225。",
+        "第 5 圈：134 / 80 / 72 / 306 / 141 / 227；第 6 圈：126 / 80 / 71 / 305 / 170 / 223。",
+        "第 7 圈：142 / 83 / 75 / 311 / 110 / 257；第 8 圈：130 / 82 / 71 / 300 / 161 / 228。",
+        "第 9 圈：134 / 77 / 69 / 299 / 148 / 210；第 10 圈（0.94 km）：144 / 81 / 72 / 295 / 120 / 248。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 10000.0,
+          "raw_duration_sec": 5107.0,
+          "clean_distance_m": 9940.0,
+          "clean_duration_sec": 5104.0,
+          "pause_loss_percent": 0.05874290189935383,
+          "raw_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 447.0,
+              "duration_sec": 447.0,
+              "avg_hr_bpm": 150.0,
+              "avg_cadence_spm": 158.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 488.0,
+              "duration_sec": 487.0,
+              "avg_hr_bpm": 162.0,
+              "avg_cadence_spm": 152.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 514.0,
+              "duration_sec": 514.0,
+              "avg_hr_bpm": 156.0,
+              "avg_cadence_spm": 142.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 524.0,
+              "duration_sec": 523.0,
+              "avg_hr_bpm": 154.0,
+              "avg_cadence_spm": 140.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 529.0,
+              "duration_sec": 529.0,
+              "avg_hr_bpm": 152.0,
+              "avg_cadence_spm": 134.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 557.0,
+              "duration_sec": 557.0,
+              "avg_hr_bpm": 154.0,
+              "avg_cadence_spm": 126.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 497.0,
+              "duration_sec": 497.0,
+              "avg_hr_bpm": 160.0,
+              "avg_cadence_spm": 142.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 538.0,
+              "duration_sec": 537.0,
+              "avg_hr_bpm": 161.0,
+              "avg_cadence_spm": 130.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 531.0,
+              "duration_sec": 531.0,
+              "avg_hr_bpm": 156.0,
+              "avg_cadence_spm": 134.0
+            },
+            {
+              "index": 10,
+              "distance_m": 940.0,
+              "pace_sec_km": 511.0,
+              "duration_sec": 482.0,
+              "avg_hr_bpm": 164.0,
+              "avg_cadence_spm": 144.0
+            }
+          ],
+          "clean_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 447.0,
+              "duration_sec": 447.0,
+              "avg_hr_bpm": 150.0,
+              "avg_cadence_spm": 158.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 488.0,
+              "duration_sec": 487.0,
+              "avg_hr_bpm": 162.0,
+              "avg_cadence_spm": 152.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 514.0,
+              "duration_sec": 514.0,
+              "avg_hr_bpm": 156.0,
+              "avg_cadence_spm": 142.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 524.0,
+              "duration_sec": 523.0,
+              "avg_hr_bpm": 154.0,
+              "avg_cadence_spm": 140.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 529.0,
+              "duration_sec": 529.0,
+              "avg_hr_bpm": 152.0,
+              "avg_cadence_spm": 134.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 557.0,
+              "duration_sec": 557.0,
+              "avg_hr_bpm": 154.0,
+              "avg_cadence_spm": 126.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 497.0,
+              "duration_sec": 497.0,
+              "avg_hr_bpm": 160.0,
+              "avg_cadence_spm": 142.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 538.0,
+              "duration_sec": 537.0,
+              "avg_hr_bpm": 161.0,
+              "avg_cadence_spm": 130.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 531.0,
+              "duration_sec": 531.0,
+              "avg_hr_bpm": 156.0,
+              "avg_cadence_spm": 134.0
+            },
+            {
+              "index": 10,
+              "distance_m": 940.0,
+              "pace_sec_km": 511.0,
+              "duration_sec": 482.0,
+              "avg_hr_bpm": 164.0,
+              "avg_cadence_spm": 144.0
+            }
+          ],
+          "median_pace_sec_km": 519.0,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": false
+        },
+        "quality_flags": [],
+        "efficiency_factor": {
+          "value": null,
+          "status": "mixed_session",
+          "unit": "m/min/bpm"
+        },
+        "efficiency_factor_value": null,
+        "aerobic_decoupling": {
+          "value": null,
+          "status": "mixed_session",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": null,
+        "pace_shift_efficiency_ratio": {
+          "value": null,
+          "status": "not_applicable",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 127.0,
+            "percent": 2.486
+          },
+          "MIT": {
+            "seconds": 1860.0,
+            "percent": 36.413
+          },
+          "HIT": {
+            "seconds": 3121.0,
+            "percent": 61.1
+          }
+        }
+      },
+      "quality_flags": []
+    },
+    {
+      "review_id": "yangbin-20261227-198d525423",
+      "member_id": "yangbin",
+      "date": "2026-12-27",
+      "plan_id": "wc90-20261227-035",
+      "review_url": "reviews/yangbin-20261227-198d525423.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/YangBin/reviews/yangbin-20261227-198d525423.md",
+      "summary": "10.00 km · 53:44 · 5:24/km · HR 185/198；计划：西岸 10K；二区 0.6%",
+      "curated": true,
+      "dynamics_analysis": [
+        "第 5 圈累计约 26:54，步频短降至 186，步幅 91 cm、功率 271 W；第 6 圈回到 192、94 cm、326 W。第 9 圈步频 190，步幅 104 cm、触地 233 ms。后程主要靠每步走得更远，不要再刻意把 190 往上顶。",
+        "取第 1–4 圈与第 6–9 圈；第 5 圈居中，第 10 圈仅 0.96 km，均不进两组。各项按圈等权，变化率为（后组均值 ÷ 前组均值 − 1）× 100%。",
+        "步频（步/分） 192 → 191（-0.5%）；步幅（cm） 92.5 → 98.75（+6.8%）；垂直振幅（mm） 71 → 73.75（+3.9%）。",
+        "触地（ms） 238.5 → 235.5（-1.3%）；腾空（ms） 72.75 → 77.75（+6.9%）；功率（W） 288.75 → 319.5（+10.6%）。",
+        "逐圈核对：依次为步频（步/分）、步幅（cm）、垂直振幅（mm）、触地与腾空（ms）、功率（W）。分段均值会把圈内的变化合并，不能据此判断瞬时动作。",
+        "第 1 圈：194 / 94 / 70 / 234 / 74 / 296；第 2 圈：192 / 91 / 71 / 240 / 71 / 293。",
+        "第 3 圈：190 / 93 / 72 / 240 / 75 / 291；第 4 圈：192 / 92 / 71 / 240 / 71 / 275。",
+        "第 5 圈：186 / 91 / 71 / 242 / 80 / 271；第 6 圈：192 / 94 / 72 / 238 / 74 / 326。",
+        "第 7 圈：192 / 96 / 72 / 236 / 75 / 309；第 8 圈：190 / 101 / 75 / 235 / 80 / 329。",
+        "第 9 圈：190 / 104 / 76 / 233 / 82 / 314；第 10 圈（0.96 km）：190 / 107 / 78 / 231 / 84 / 337。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 10000.0,
+          "raw_duration_sec": 3224.0,
+          "clean_distance_m": 9960.0,
+          "clean_duration_sec": 3220.0,
+          "pause_loss_percent": 0.12406947890818859,
+          "raw_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 326.0,
+              "duration_sec": 326.0,
+              "avg_hr_bpm": 175.0,
+              "avg_cadence_spm": 194.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 336.0,
+              "avg_hr_bpm": 184.0,
+              "avg_cadence_spm": 192.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 335.0,
+              "duration_sec": 334.0,
+              "avg_hr_bpm": 185.0,
+              "avg_cadence_spm": 190.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 336.0,
+              "avg_hr_bpm": 181.0,
+              "avg_cadence_spm": 192.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 344.0,
+              "duration_sec": 344.0,
+              "avg_hr_bpm": 182.0,
+              "avg_cadence_spm": 186.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 332.0,
+              "duration_sec": 331.0,
+              "avg_hr_bpm": 186.0,
+              "avg_cadence_spm": 192.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 320.0,
+              "duration_sec": 320.0,
+              "avg_hr_bpm": 185.0,
+              "avg_cadence_spm": 192.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 314.0,
+              "duration_sec": 314.0,
+              "avg_hr_bpm": 190.0,
+              "avg_cadence_spm": 190.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 300.0,
+              "duration_sec": 300.0,
+              "avg_hr_bpm": 194.0,
+              "avg_cadence_spm": 190.0
+            },
+            {
+              "index": 10,
+              "distance_m": 960.0,
+              "pace_sec_km": 291.0,
+              "duration_sec": 279.0,
+              "avg_hr_bpm": 195.0,
+              "avg_cadence_spm": 190.0
+            }
+          ],
+          "clean_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 326.0,
+              "duration_sec": 326.0,
+              "avg_hr_bpm": 175.0,
+              "avg_cadence_spm": 194.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 336.0,
+              "avg_hr_bpm": 184.0,
+              "avg_cadence_spm": 192.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 335.0,
+              "duration_sec": 334.0,
+              "avg_hr_bpm": 185.0,
+              "avg_cadence_spm": 190.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 336.0,
+              "avg_hr_bpm": 181.0,
+              "avg_cadence_spm": 192.0
+            },
+            {
+              "index": 5,
+              "distance_m": 1000.0,
+              "pace_sec_km": 344.0,
+              "duration_sec": 344.0,
+              "avg_hr_bpm": 182.0,
+              "avg_cadence_spm": 186.0
+            },
+            {
+              "index": 6,
+              "distance_m": 1000.0,
+              "pace_sec_km": 332.0,
+              "duration_sec": 331.0,
+              "avg_hr_bpm": 186.0,
+              "avg_cadence_spm": 192.0
+            },
+            {
+              "index": 7,
+              "distance_m": 1000.0,
+              "pace_sec_km": 320.0,
+              "duration_sec": 320.0,
+              "avg_hr_bpm": 185.0,
+              "avg_cadence_spm": 192.0
+            },
+            {
+              "index": 8,
+              "distance_m": 1000.0,
+              "pace_sec_km": 314.0,
+              "duration_sec": 314.0,
+              "avg_hr_bpm": 190.0,
+              "avg_cadence_spm": 190.0
+            },
+            {
+              "index": 9,
+              "distance_m": 1000.0,
+              "pace_sec_km": 300.0,
+              "duration_sec": 300.0,
+              "avg_hr_bpm": 194.0,
+              "avg_cadence_spm": 190.0
+            },
+            {
+              "index": 10,
+              "distance_m": 960.0,
+              "pace_sec_km": 291.0,
+              "duration_sec": 279.0,
+              "avg_hr_bpm": 195.0,
+              "avg_cadence_spm": 190.0
+            }
+          ],
+          "median_pace_sec_km": 329.0,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": false
+        },
+        "quality_flags": [],
+        "efficiency_factor": {
+          "value": 1.0032,
+          "status": "computed",
+          "unit": "m/min/bpm"
+        },
+        "efficiency_factor_value": 1.0032,
+        "aerobic_decoupling": {
+          "value": null,
+          "status": "pace_shift",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": null,
+        "pace_shift_efficiency_ratio": {
+          "value": 1.0281,
+          "status": "computed",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 52.0,
+            "percent": 1.612
+          },
+          "MIT": {
+            "seconds": 1726.0,
+            "percent": 53.519
+          },
+          "HIT": {
+            "seconds": 1447.0,
+            "percent": 44.868
+          }
+        }
+      },
+      "quality_flags": []
+    },
+    {
+      "review_id": "dulaoshi-20261228-8590b2cf11",
+      "member_id": "dulaoshi",
+      "date": "2026-12-28",
+      "plan_id": null,
+      "review_url": "reviews/dulaoshi-20261228-8590b2cf11.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/DuLaoShi/reviews/dulaoshi-20261228-8590b2cf11.md",
+      "summary": "3.00 km · 76:26 · HR 129/153",
+      "curated": true,
+      "dynamics_analysis": [
+        "设备把平均划频、平均划距和总划数都显示为 0，图上却有 25 次/分与 248 cm 的峰值。三项均记为未核实，两个峰值也未必同时出现，不能相乘估算速度。",
+        "缺逐趟计时、池长与有效划数，无法分开转身、滑行和游进；不估算 SWOLF，也不套用跑步触地、功率或前后半程漂移。下次优先记同泳姿的首尾各一组 100 m 与组间休息。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 3000.0,
+          "raw_duration_sec": 4586.0,
+          "clean_distance_m": 3000.0,
+          "clean_duration_sec": 4586.0,
+          "pause_loss_percent": 0.0,
+          "raw_laps": [],
+          "clean_laps": [],
+          "median_pace_sec_km": null,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": false
+        },
+        "quality_flags": [
+          "suspect_optical_drop_or_flatline"
+        ],
+        "efficiency_factor": {
+          "value": null,
+          "status": "mixed_session",
+          "unit": "m/min/bpm"
+        },
+        "efficiency_factor_value": null,
+        "aerobic_decoupling": {
+          "value": null,
+          "status": "mixed_session",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": null,
+        "pace_shift_efficiency_ratio": {
+          "value": null,
+          "status": "not_applicable",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 3653.0,
+            "percent": 100.0
+          },
+          "MIT": {
+            "seconds": 0.0,
+            "percent": 0.0
+          },
+          "HIT": {
+            "seconds": 0.0,
+            "percent": 0.0
+          }
+        }
+      },
+      "quality_flags": [
+        "suspect_optical_drop_or_flatline"
+      ]
+    },
+    {
+      "review_id": "wencong-20261228-cb36a6f3c0",
+      "member_id": "wencong",
+      "date": "2026-12-28",
+      "plan_id": null,
+      "review_url": "reviews/wencong-20261228-cb36a6f3c0.html",
+      "archive_path": "Fitness/WinterCamp/Athletes/WenCong/reviews/wencong-20261228-cb36a6f3c0.md",
+      "summary": "4.09 km · 22:26 · 5:29/km · HR 187/200；二区 4.9%",
+      "curated": true,
+      "dynamics_analysis": [
+        "按连续完整 1–2 圈对比 3–4 圈（各 2 个完整公里，逐圈均值）：配速由 5'24.5\"（324.5 s）略慢至 5'30.0\"（330.0 s，+1.7%），功率由 192.5 W 降至 184.5 W（-4.2%），步幅维持 105.0 cm（0.0%），步频由 175.5 降至 172.5 spm（-1.7%），但心率却由 178.5 跳升至 194.5 bpm（+9.0%），触地时间由 229.5 ms 拉长至 235.5 ms（+2.6%，其中第 4 圈单圈跳至 241 ms）。",
+        "“输出微降但心率大升、末圈步频下滑且触地变长”提示后半程出现明显心肺与下肢神经肌肉疲劳；全节触地均值 232 ms（优秀）与垂直振幅 90 mm（良好，粗核垂直步幅比约 8.49%，非设备直出）说明基础力学形态良好，无需刻意改造跑姿，只需通过降速减少疲劳失形。",
+        "下一次同类平路跑建议取消最后 100 米的极限冲刺，保持最后 3 分钟放松收操，并避免在连续两天里叠加两次高心率跑。"
+      ],
+      "metrics_v2": {
+        "clean_run_summary": {
+          "raw_distance_m": 4090.0,
+          "raw_duration_sec": 1346.0,
+          "clean_distance_m": 4100.0,
+          "clean_duration_sec": 1332.0,
+          "pause_loss_percent": 1.040118870728083,
+          "raw_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 327.0,
+              "duration_sec": 327.0,
+              "avg_hr_bpm": 166.0,
+              "avg_cadence_spm": 176.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 322.0,
+              "duration_sec": 321.0,
+              "avg_hr_bpm": 191.0,
+              "avg_cadence_spm": 175.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 323.0,
+              "duration_sec": 322.0,
+              "avg_hr_bpm": 195.0,
+              "avg_cadence_spm": 175.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 337.0,
+              "avg_hr_bpm": 194.0,
+              "avg_cadence_spm": 170.0
+            },
+            {
+              "index": 5,
+              "distance_m": 100.0,
+              "pace_sec_km": 269.0,
+              "duration_sec": 25.0,
+              "avg_hr_bpm": 195.0,
+              "avg_cadence_spm": 177.0
+            }
+          ],
+          "clean_laps": [
+            {
+              "index": 1,
+              "distance_m": 1000.0,
+              "pace_sec_km": 327.0,
+              "duration_sec": 327.0,
+              "avg_hr_bpm": 166.0,
+              "avg_cadence_spm": 176.0
+            },
+            {
+              "index": 2,
+              "distance_m": 1000.0,
+              "pace_sec_km": 322.0,
+              "duration_sec": 321.0,
+              "avg_hr_bpm": 191.0,
+              "avg_cadence_spm": 175.0
+            },
+            {
+              "index": 3,
+              "distance_m": 1000.0,
+              "pace_sec_km": 323.0,
+              "duration_sec": 322.0,
+              "avg_hr_bpm": 195.0,
+              "avg_cadence_spm": 175.0
+            },
+            {
+              "index": 4,
+              "distance_m": 1000.0,
+              "pace_sec_km": 337.0,
+              "duration_sec": 337.0,
+              "avg_hr_bpm": 194.0,
+              "avg_cadence_spm": 170.0
+            },
+            {
+              "index": 5,
+              "distance_m": 100.0,
+              "pace_sec_km": 269.0,
+              "duration_sec": 25.0,
+              "avg_hr_bpm": 195.0,
+              "avg_cadence_spm": 177.0
+            }
+          ],
+          "median_pace_sec_km": 323.0,
+          "trailing_cooldown_walk_lap": false,
+          "mid_run_stop_lap": false
+        },
+        "quality_flags": [],
+        "efficiency_factor": {
+          "value": 0.9876,
+          "status": "computed",
+          "unit": "m/min/bpm"
+        },
+        "efficiency_factor_value": 0.9876,
+        "aerobic_decoupling": {
+          "value": null,
+          "status": "insufficient",
+          "unit": "percent"
+        },
+        "aerobic_decoupling_value": null,
+        "pace_shift_efficiency_ratio": {
+          "value": null,
+          "status": "not_applicable",
+          "unit": "ratio"
+        },
+        "seiler_3_zone_split": {
+          "zone_scheme": "6-zone",
+          "LIT": {
+            "seconds": 105.0,
+            "percent": 7.865
+          },
+          "MIT": {
+            "seconds": 189.0,
+            "percent": 14.157
+          },
+          "HIT": {
+            "seconds": 1041.0,
+            "percent": 77.978
           }
         }
       },
